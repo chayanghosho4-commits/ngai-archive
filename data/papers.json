@@ -1,5 +1,103 @@
 [
  {
+  "date": "2026-12-02",
+  "j": "Nature Communications",
+  "t": "Identification of inhibitors of the Pseudomonas aeruginosa NADH:ubiquinone oxidoreductase (NQR) that hinder virulence factors",
+  "au": "Sandaru M. Ileperuma … Justin M. Di Trani",
+  "tag": "Synthetic methodology",
+  "ab": "The growing threat of antimicrobial resistance has created an urgent need to identify novel therapeutic targets in bacteria. The NADH:ubiquinone oxidoreductase (NQR) is a potential target in a number of bacteria that transfers electrons from NADH to ubiquinone while pumping ions from the cytoplasm to the periplasm. Using a Pseudomonas aeruginosa NQR knock-out strain, we demonstrate that the NQR complex plays a crucial role in the motility and biofilm development virulence factors in P. aeruginosa . We develop and execute a high-throughput inhibitor screen to identify and confirm compounds that inhibit this complex and determine high-resolution cryogenic electron microscopy (cryoEM) structures, both inhibitor-free and bound to one of the confirmed hits from our screen. These structures provide insight into conformational dynamics controlled by binding at the ubiquinone site. Biofilm development and motility assays with selected compounds from the screen show that the compounds affect these virulence factors.",
+  "doi": "10.1038/s41467-026-79820-y",
+  "ab_full": true,
+  "score": -1.4,
+  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79820-y/MediaObjects/41467_2026_79820_Fig1_HTML.png"
+ },
+ {
+  "date": "2026-12-01",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Tuning Forward and Reverse Intersystem Crossing via Reorganization Energy in Asymmetric Heteroatom Systems",
+  "au": "Zicong Situ … Andong Xia",
+  "tag": "Asymmetric catalysis",
+  "ab": "Within the framework of semiclassical Marcus theory, minimizing the singlet–triplet energy gap (ΔEST) and enhancing the spin–orbit coupling (SOC) constant are well established strategies for accelerating forward intersystem crossing (ISC) and reverse ISC (RISC) rate constants (kISC and kRISC) in rigid multiresonance thermally activated delayed fluorescence (MR-TADF) materials. However, the influence of reorganization energy (λ) on these processes is often overlooked. To address this gap, we propose a design strategy that exploits λ by introducing heteroatoms in a symmetric or asymmetric arrangement into rigid MR-TADF emitters to modulate kISC and kRISC, and demonstrate it by comparing an emitter bearing an asymmetric B/O/S skeleton (TSOBA) with its symmetric B/S analogue (TSBA). Relative to its symmetric analogue TSBA, the asymmetric TSOBA exhibits more pronounced excited-state structural reorganization, resulting in significantly accelerated kISC and kRISC in solution, even though TSBA possesses the smaller ΔEST and the larger SOC matrix element. Theoretical calculations attribute the increased λ primarily to vibrational modes involving the asymmetric heteroatoms (O and S). This mechanism is further validated via suppressing structural reorganization in doped film, where ΔEST and SOC reemerge as the dominant factors governing ISC and RISC. These insights advance the understanding of how reorganization energy governs ISC and RISC dynamics in polycyclic aromatic hydrocarbon materials.",
+  "doi": "10.1021/jacs.6c19929",
+  "ab_full": true,
+  "score": -2.8,
+  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c19929/asset/images/medium/ja6c19929_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-02",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-01",
+  "j": "ACS Catal.",
+  "t": "Dinuclear Gold-Photocatalyzed Atom-Transfer σ-Bond Metathesis and Sequential Heck-Type Coupling",
+  "au": "Sourav Pal … Suman De Sarkar",
+  "tag": "Photocatalysis",
+  "ab": "A dinuclear gold photocatalytic approach for strain-release σ-bond metathesis has been developed by combining inner-sphere electron transfer (ISET) and radical ligand transfer (RLT) mechanisms. This strategy facilitates atom-transfer reactions via C−I bond cleavage, radical translocation, and ligand transfer, yielding a wide range of spirocyclobutyl oxindoles with good substrate diversity and atom economy. Additionally, the produced C(sp3)−I bond functions as a versatile handle for selective Heck-type coupling with alkenes. Mechanistic investigations indicate a combined ISET-RLT pathway, where sequential excitation and excited-state aurophilic interactions between high-valent gold centers weaken the Au−I bond and enable ligand transfer. Gram-scale synthesis and further derivatizations highlight the synthetic utility of this methodology.",
+  "doi": "10.1021/acscatal.6c07565",
+  "ab_full": true,
+  "score": 8.7,
+  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c07565/asset/images/medium/cs6c07565_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-02",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-01",
+  "j": "ACS Catal.",
+  "t": "Silylium-Ion-Promoted Regioselective Allylsilylation of Internal Alkynes as an Entry into Divergent Ring-Forming Reactions",
+  "au": "Yunxiao Zhang … Martin Oestreich",
+  "tag": "C–H functionalization",
+  "ab": "The Lewis acid-promoted allylsilylation of internal alkynes with allylsilanes employing counterion-stabilized silylium-ion initiators [Alk3Si(HCB11H5Br6)] opens the door to divergent ring-forming reactions. The β-silicon-stabilized carbenium ion formed in the allylation step of the initial β-silicon-stabilized vinyl cation is sufficiently stable in the absence of any strongly coordinating and as such nucleophilic anions. We report here that this key intermediate either engages in an intramolecular Friedel−Crafts reaction (for diarylacetylenes; left) or enters a reaction cascade of a [1,5]-hydride shift, Z-to-E isomerization, and Nazarov cyclization (for alkyl(aryl)acetylenes with a propargylic C−H bond; right). By this, 1,2-dihydronaphthalenes, corresponding to a (4 + 2) annulation of the diarylacetylene motif with an allylsilane, and highly substituted indenes become available. A combination of electronic and steric effects controls the differentiation between the two sp-hybridized carbon atoms of the alkyne in the β-silicon-stabilized vinyl cation formation, thereby allowing for high regioselectivity when using unsymmetrically substituted alkynes. The 1,2-dihydronaphthalenes can undergo subsequent desilylation reactions and oxidation to eventually arrive at the naphthalene core. The indene products are further elaborated by cross-coupling reactions, including a shortened synthesis of an estrogen receptor ligand.",
+  "doi": "10.1021/acscatal.6c08553",
+  "ab_full": true,
+  "score": 8.8,
+  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08553/asset/images/medium/cs6c08553_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-02",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-01",
+  "j": "ACS Catal.",
+  "t": "Enzymatic Stereodivergent Construction of 1,4-Nonadjacent Stereocenters via Cofactor Relay",
+  "au": "Hongkui Wang … Yang Gu",
+  "tag": "Asymmetric catalysis",
+  "ab": "The precise construction of remote stereocenters underpins modern drug discovery but stands as an enduring challenge in asymmetric synthesis. While synergistic dual catalysis has enabled the assembly of contiguous 1,2-stereocenters, expanding this bimolecular activation strategy to remote 1,4-frameworks introduces undesirable intrinsic geometric and chemical constraints. Herein, we report a programmable, biocatalytic cofactor relay platform that enables the comprehensive stereodivergent synthesis of architectures bearing 1,4-remote stereocenters. Through the modular integration of engineered flavin-dependent “ene”-reductases with nicotinamide-dependent oxidoreductases, streamlined access to all four possible stereoisomers was achieved with up to &gt;99% yield, &gt;99:1 e.r., and &gt;99:1 d.r. Detailed mechanistic investigations, complemented by theoretical calculations, support a ground-state pathway involving single-electron-transfer-induced radical generation and addition via a quaternary electron donor−acceptor complex, followed by proposed flavin mononucleotide semiquinone-mediated stereochemical termination, with strict anaerobic conditions required to minimize oxygen-mediated quenching of radical intermediates. This transition-metal-free approach offers a general paradigm for navigating distal chemical space in privileged, complex molecular scaffolds.",
+  "doi": "10.1021/acscatal.6c06312",
+  "ab_full": true,
+  "score": 7.3,
+  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c06312/asset/images/medium/cs6c06312_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-02",
+  "search_v": 3
+ },
+ {
+  "date": "2026-11-30",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Construction of Fluorinated Stereodyads by Propargylic C–H Functionalization: Asymmetric Synthesis of CF 3 Building Blocks",
+  "au": "Yi‐Ming Wang … Jiao Yu",
+  "tag": "Asymmetric catalysis",
+  "ab": "The stereocontrolled synthesis of molecules bearing consecutive stereocenters at carbons near fluorinated functional groups is valuable for drug discovery efforts but remains a daunting challenge. Here we report a C–H allylation of α‐trifluoromethyl alkynes to directly deliver trifluoromethylated 1,5‐enynes bearing stereocenters α and β to the CF 3 group. Enabled by a dual‐functional iridium catalyst and the discovery of crucial co‐catalysts based on indium and bismuth, the reaction affords access to this synthetically versatile class of polyfunctionalized fluorinated building blocks with excellent regio‐, diastereo‐, and enantiocontrol. Beyond these CF 3 ‐containing products, 1,5‐enynes bearing stereochemically well‐defined trifluoromethylthio, arylthio, and imido substituents could also be generated from the corresponding α‐functionalized alkynes using this approach, demonstrating a general strategy for the stereoselective access to a diverse range of 1,5‐enynes. Ligand‐controlled diastereodivergence and stereoretentive product diversification were also demonstrated, further underscoring the synthetic utility of this approach.",
+  "doi": "10.1002/anie.4316374",
+  "ab_full": true,
+  "score": 13.8,
+  "img": "https://imgs.search.brave.com/TQ3nv6b_hikY1jNIq4IOW-WWcFuLc39eZmtoNsWdAeI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvYTdiYWY3/MTktMmVkMy00ZDVi/LWI2ZDEtYjU3MmE0/M2UwMzQyL2FuaWU3/NTg0Ny1ncmEtMDAw/MS1tLmpwZw",
+  "img_src": "https://onlinelibrary.wiley.com/toc/15213773/0/0"
+ },
+ {
+  "date": "2026-11-30",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Aryne Rebound Enables Site‐Selective Aryne Generation From Aryl Sulfonium Salts",
+  "au": "Lu Deng … Zhe Dong",
+  "tag": "Cycloaddition",
+  "ab": "Arynes provide rapid access to densely substituted arenes, but their synthetic utility depends on generating the reactive intermediate at the intended site. Aryl sulfonium salts are readily accessible precursors, although competing deprotonation on the sulfonium scaffold can produce undesired arynes. Here we report a gem‐diphenyl sulfonium scaffold that suppresses products arising from scaffold deprotonation. Comparisons with thianthrenium salts show the greatest improvements for electron‐rich and electronically unbiased arenes. Deuterium‐labeling experiments, intermolecular sulfide trapping, and density functional theory calculations support an aryne‐rebound mechanism: a scaffold‐derived aryne undergoes rapid intramolecular sulfide recapture, followed by protonation to regenerate the precursor, while the target aryne is trapped productively. This pathway permits high product site‐selectivity even when the initial deprotonation is unselective. The resulting precursors enable [4 + 2] cycloaddition, nucleophilic addition, insertion, and ene reactions, as well as late‐stage modification of structurally complex molecules. Together with electronically directed thianthrenium salts, this approach expands the arynes accessible from monofunctionalized precursors and complements fluoride‐triggered Kobayashi precursors.",
+  "doi": "10.1002/anie.7044179",
+  "ab_full": true,
+  "score": 8.6,
+  "img": "https://imgs.search.brave.com/zwpxqzOc-KXqQLWB04uCTmNMCHecmFGD8GtCF33IZJU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvNTFmNDg4/NWQtNmIyYS00MWI5/LWEyMzgtMDc1ZWY1/OGRjYTRjL2FuaWU3/NTg1OC1ncmEtMDAw/MS1tLmpwZw",
+  "img_src": "https://onlinelibrary.wiley.com/toc/15213773/0/0"
+ },
+ {
   "date": "2026-11-29",
   "j": "J. Am. Chem. Soc.",
   "t": "The M-FLEX Platform for Modular Access to Diverse Nucleoside Analog Modifications and Configurations",
@@ -9,10 +107,8 @@
   "doi": "10.1021/jacs.6c12325",
   "ab_full": true,
   "score": 8.7,
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c12325/asset/images/medium/ja6c12325_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-11-29",
-  "search_v": 3
+  "img": "data/toc/10.1021_jacs.6c12325__search.png",
+  "img_src": "https://pubs.acs.org/jacsat/latest-articles"
  },
  {
   "date": "2026-11-28",
@@ -25,7 +121,9 @@
   "ab_full": true,
   "score": 11.5,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c15471/asset/images/medium/ja6c15471_0001.gif",
-  "search_n": 0
+  "search_n": 1,
+  "search_tried": "2026-12-02",
+  "search_v": 3
  },
  {
   "date": "2026-11-28",
@@ -38,7 +136,9 @@
   "ab_full": true,
   "score": 12.8,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c19623/asset/images/medium/ja6c19623_0001.gif",
-  "search_n": 0
+  "search_n": 1,
+  "search_tried": "2026-12-02",
+  "search_v": 3
  },
  {
   "date": "2026-11-28",
@@ -50,8 +150,8 @@
   "doi": "10.1002/anie.2523020",
   "ab_full": true,
   "score": 12.0,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/7c7e3a1b-1276-440a-9728-57eeb24b026b/anie75906-gra-0001-m.png",
-  "search_n": 0
+  "img": "https://imgs.search.brave.com/OKLPyvFbCSL3f9_At8yL3Xr1pSmwVI7DqjJWiFmaDsI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvNDAwNWFm/NDEtMDdlNy00Njcy/LWE5ZGUtZGE1Mjhl/MWJiNDcyL2FuaWU3/NTkwNi1ncmEtMDAw/NC5wbmc",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2523020"
  },
  {
   "date": "2026-11-28",
@@ -64,7 +164,9 @@
   "ab_full": true,
   "score": 11.8,
   "img": "https://onlinelibrary.wiley.com/cms/asset/3ecdddc2-cb20-40bf-95e3-dea7605f556b/anie75932-gra-0001-m.png",
-  "search_n": 0
+  "search_n": 1,
+  "search_tried": "2026-12-02",
+  "search_v": 3
  },
  {
   "date": "2026-11-28",
@@ -77,7 +179,9 @@
   "ab_full": true,
   "score": 13.8,
   "img": "https://onlinelibrary.wiley.com/cms/asset/1ad4ea05-d675-4261-9477-d6ad5b36bd00/anie75971-gra-0001-m.png",
-  "search_n": 0
+  "search_n": 1,
+  "search_tried": "2026-12-02",
+  "search_v": 3
  },
  {
   "date": "2026-11-28",
@@ -90,7 +194,9 @@
   "ab_full": true,
   "score": 8.7,
   "img": "https://onlinelibrary.wiley.com/cms/asset/faa464e4-9a76-43c7-b843-6d673893fc36/anie75989-gra-0001-m.png",
-  "search_n": 0
+  "search_n": 1,
+  "search_tried": "2026-12-02",
+  "search_v": 3
  },
  {
   "date": "2026-11-28",
@@ -103,7 +209,9 @@
   "ab_full": true,
   "score": 11.4,
   "img": "https://onlinelibrary.wiley.com/cms/asset/003a33fa-6c1b-4548-b938-101a0b29d81b/anie75488-gra-0001-m.png",
-  "search_n": 0
+  "search_n": 1,
+  "search_tried": "2026-12-02",
+  "search_v": 3
  },
  {
   "date": "2026-11-28",
@@ -115,8 +223,8 @@
   "doi": "10.1002/anie.9593573",
   "ab_full": true,
   "score": 10.8,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/b0da4607-5161-4f73-bf73-adb5484f1a1f/anie75954-gra-0001-m.png",
-  "search_n": 0
+  "img": "https://imgs.search.brave.com/uwgJwf1qZIOmsW_EqHmmnsAk2h_t9cb9H0xM-7_fD_M/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvYjBkYTQ2/MDctNTE2MS00Zjcz/LWJmNzMtYWRiNTQ4/NGYxYTFmL2FuaWU3/NTk1NC1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://lifescience.net/entries/945914/aminomutaseinspired-methylene-insertion-for-to-hom"
  },
  {
   "date": "2026-11-28",
@@ -128,8 +236,8 @@
   "doi": "10.1021/acscatal.6c07540",
   "ab_full": true,
   "score": 12.3,
-  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c07540/asset/images/medium/cs6c07540_0001.gif",
-  "search_n": 0
+  "img": "data/toc/10.1021_acscatal.6c07540__search.png",
+  "img_src": "https://pubs.acs.org/accacs/latest-articles"
  },
  {
   "date": "2026-11-27",
@@ -141,10 +249,8 @@
   "doi": "10.1021/jacs.6c18862",
   "ab_full": true,
   "score": 11.3,
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c18862/asset/images/medium/ja6c18862_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-11-27",
-  "search_v": 3
+  "img": "data/toc/10.1021_jacs.6c18862__search.png",
+  "img_src": "https://pubs.acs.org/jacsat/latest-articles"
  },
  {
   "date": "2026-11-27",
@@ -156,8 +262,8 @@
   "doi": "10.1021/jacs.6c14662",
   "ab_full": true,
   "score": 8.5,
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c14662/asset/images/medium/ja6c14662_0001.gif",
-  "search_n": 0
+  "img": "data/toc/10.1021_jacs.6c14662__search.png",
+  "img_src": "https://pubs.acs.org/jacsat/latest-articles"
  },
  {
   "date": "2026-11-26",
@@ -169,8 +275,8 @@
   "doi": "10.1021/jacs.6c18933",
   "ab_full": true,
   "score": 11.3,
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c18933/asset/images/medium/ja6c18933_0001.gif",
-  "search_n": 0
+  "img": "data/toc/10.1021_jacs.6c18933__search.jpg",
+  "img_src": "https://oaepublish.com/articles/cs.2025.111"
  },
  {
   "date": "2026-11-26",
@@ -182,8 +288,8 @@
   "doi": "10.1021/jacs.6c14769",
   "ab_full": true,
   "score": 14.3,
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c14769/asset/images/medium/ja6c14769_0001.gif",
-  "search_n": 0
+  "img": "https://imgs.search.brave.com/rAFOXjKBy4RG0O9ZLAZfRsN_CdU8OrgB1HlXamXgsL8/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9q/YWNzYXQvcGFwLzEw/LjEwMjFfamFjcy42/YzE0NzY5LzEvbV9q/YTZjMTQ3NjlfMDAx/MS5zdmc_RXhwaXJl/cz0xNzk5MTE0MzU3/JlNpZ25hdHVyZT1D/ZWNrRVVEMnE1UFg1/Q3FQcGU4THZJaXlj/NWtmSTR3WFNWUX4w/TnZUa3l6cVlOcExC/WURnTXJGblEwU0Jp/VUdNMVdtbldzVmJW/ZGxpUDRwZy1LRTRk/aWxGQkpsekVmUXdP/bFlpM3dEQmlhSHha/NjJoZHN0dWdLaTk1/RVQ1NHhuS3MxODY1/cWdWa3RaT09lclZr/cEdQTzFLU254cXEy/dDlhdjhnR3pGM0VL/M2lnZ2lYRHJEQXNO/cDliWFhuRTFadXlP/SUV4YUZUaDBSWVZn/TjlhUllRaUdYeEdm/bll6ODhsdWJlNC03/OVU5LVdFZVlHOTdy/aEk2ZmMwMWdkeXNx/TWJoblpzWUJsVmJu/Nzh3UjlrTDRWS2h4/QllNeFZzLUpCcWhy/dU5vYUFyRlREOWVn/OUwzZ01FMHhPMXY2/QUVEbDh6eHpXU1ZD/bXVRfnZHZUZja1p5/NXJLeFFfXyZLZXkt/UGFpci1JZD1BUEtB/SUU1RzVDUkRLNlJE/M1BHQQ",
+  "img_src": "https://pubs.acs.org/jacsat/latest-articles"
  },
  {
   "date": "2026-11-26",
@@ -195,8 +301,8 @@
   "doi": "10.1021/jacs.6c20962",
   "ab_full": true,
   "score": 13.3,
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c20962/asset/images/medium/ja6c20962_0001.gif",
-  "search_n": 0
+  "img": "https://imgs.search.brave.com/_nWqGpZXhwDrDbG0Jp5t1RxEb7YxcNoPvj-oUu5W_NM/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9q/YWNzYXQvcGFwLzEw/LjEwMjFfamFjcy42/YzIwOTYyLzEvbV9q/YTZjMjA5NjJfMDAw/Ny5zdmc_RXhwaXJl/cz0xNzk5MTE0MzU3/JlNpZ25hdHVyZT1m/eXpMbmNOVk5TV2hl/SDBSNE9EcHlFMGVW/WEdvNXFSNXhuaVd6/YkQxR05vTkZjY1Rk/WkM0MDYtSVlaUmlR/ZzJDMEVDZjhHaTRE/YUZobXE4YXVLZmRv/Y2g1V0FiaW1jOEgw/Z3h-eGpwb3AtM3Nz/b1h4UTE2ZWhLc3l0/NjNzMEYzTGVpWElj/N1ptanZPMDhpTHBI/M25NZlA3cE9FZVhM/dXp2aWNZOFJNMGhw/RlNqZXE4blpVOEFM/dGhCcTJXWkFoQjQ5/ZHUtYVpjUmNhQnMt/MTJvM0Z5TUh2aHBR/VWJaSXJQYkZNNmNq/RDZtdGRSWm5GMFZW/dzhQeFdxRHVpM2lW/ODdiakRMUTEtc2ZE/S0hKWEZ6MEFDMXcy/dzFJbzlvSU85RHEz/eGVieFBiTGFWUEtt/WnFFRU5hNWc4TGN6/Y0JkTzFmMWdVWkNB/U0t4cTNVelhOb0R0/NlozMFFfXyZLZXkt/UGFpci1JZD1BUEtB/SUU1RzVDUkRLNlJE/M1BHQQ",
+  "img_src": "https://pubs.acs.org/jacsat/latest-articles"
  },
  {
   "date": "2026-11-26",
@@ -208,8 +314,8 @@
   "doi": "10.1002/anie.9843633",
   "ab_full": true,
   "score": 10.8,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/c9c0f43d-feae-428c-8c21-e89f4fc20261/anie75876-gra-0001-m.png",
-  "search_n": 0
+  "img": "https://imgs.search.brave.com/vgEz0ccPvXjFT86dVlHIT6yHQku4v1jul0dlGYHDn0k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvNzBiNzZi/ZTktMjdmZC00NTM4/LTkyZDAtNjU2NGVh/NTkzMDk1L2FuaWU3/NTg3Ni1ncmEtMDAw/Mi5wbmc",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9843633"
  },
  {
   "date": "2026-11-26",
@@ -221,8 +327,8 @@
   "doi": "10.1021/acscatal.6c06285",
   "ab_full": true,
   "score": 10.3,
-  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c06285/asset/images/medium/cs6c06285_0001.gif",
-  "search_n": 0
+  "img": "data/toc/10.1021_acscatal.6c06285__search.png",
+  "img_src": "https://pubs.acs.org/accacs/latest-articles"
  },
  {
   "date": "2026-11-26",
@@ -234,8 +340,8 @@
   "doi": "10.1021/acscatal.6c06827",
   "ab_full": true,
   "score": 13.1,
-  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c06827/asset/images/medium/cs6c06827_0001.gif",
-  "search_n": 0
+  "img": "https://imgs.search.brave.com/bEs0-0wYWSFt0iFUTqFfyAzOwYNPJHmyAsW22KP9Vks/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9h/Y2NhY3MvcGFwLzEw/LjEwMjFfYWNzY2F0/YWwuNmMwNjgyNy8x/L21fY3MtMjAyNi0w/NjgyNzNfMDAxMC5z/dmc_RXhwaXJlcz0x/Nzk4OTA5MTA2JlNp/Z25hdHVyZT1LTzEw/N0wyNXUxNVpCfjlF/dmJJTU1Tan5OTDgz/alp0RzRoUGtxNGZs/b1BMb0NPOHB6Z2E2/b3RIN3hYTVlqRS10/WlVzbWVQZXVpZmcy/di02d3FPVXp6S1Nt/ZUlMYXB3Mnp4OH5R/R3ZraWlrdXdVdXFa/aVRySGFLZ3lFTTY4/SnhRVnI5Rk9KT3h3/YzU3eDk0V1ZSSFZ4/aTBXNmpUZ2ppTW92/RjhLMHVaOXFoekZU/TXZXOUkzRHJZektm/Mlp-aEl6TDVufnpV/TXVMUktMeElMbXFm/ZTdTdndIRXY4NkF0/aFFmM3lNNHpvempo/a2hyYmNaTzhYS2JS/S2dKSllZb2NxMTF5/c0hqdEJWWGU5dURx/V0pKd3BuR0VwaTJ6/MWh1RE40ZjFHLWlR/N1JzMkZWQXFQRlB3/MUtMY1Rua2czczhu/VnMxam10Qmp5cTI1/cFZ6MXRyc0MyN3Ay/ckFfXyZLZXktUGFp/ci1JZD1BUEtBSUU1/RzVDUkRLNlJEM1BH/QQ",
+  "img_src": "https://pubs.acs.org/accacs/latest-articles"
  },
  {
   "date": "2026-11-25",
@@ -248,7 +354,9 @@
   "ab_full": true,
   "score": 12.8,
   "img": "https://onlinelibrary.wiley.com/cms/asset/bc2b2f23-10f6-4ea1-b338-e8ac46a82edd/anie75826-gra-0001-m.png",
-  "search_n": 0
+  "search_n": 1,
+  "search_tried": "2026-12-02",
+  "search_v": 3
  },
  {
   "date": "2026-11-25",
@@ -261,7 +369,9 @@
   "ab_full": true,
   "score": 11.3,
   "img": "https://onlinelibrary.wiley.com/cms/asset/86689126-22fd-4d8d-8ce3-b6df32c70371/anie75849-gra-0001-m.png",
-  "search_n": 0
+  "search_n": 1,
+  "search_tried": "2026-12-02",
+  "search_v": 3
  },
  {
   "date": "2026-11-24",
@@ -274,8 +384,8 @@
   "ab_full": true,
   "score": 10.3,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c19550/asset/images/medium/ja6c19550_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-11-25",
+  "search_n": 2,
+  "search_tried": "2026-12-02",
   "search_v": 3
  },
  {
@@ -289,8 +399,8 @@
   "ab_full": true,
   "score": 13.7,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c20756/asset/images/medium/ja6c20756_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-11-25",
+  "search_n": 2,
+  "search_tried": "2026-12-02",
   "search_v": 3
  },
  {
@@ -303,10 +413,8 @@
   "doi": "10.1002/anie.3874961",
   "ab_full": true,
   "score": 13.8,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/73752f39-d92e-45af-b762-d65a50801c73/anie75884-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-11-25",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/Tn8st2rJ6ihu-AKhDuM_0ZstmGL7m-mqAvdoTvVAYLA/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvNzM3NTJm/MzktZDkyZS00NWFm/LWI3NjItZDY1YTUw/ODAxYzczL2FuaWU3/NTg4NC1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://lifescience.net/entries/945137/enantioselective-csp3csp3-radical-coupling-through"
  },
  {
   "date": "2026-11-24",
@@ -318,10 +426,8 @@
   "doi": "10.1002/anie.4735947",
   "ab_full": true,
   "score": 10.2,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/1e307628-bb20-4360-b664-ae3733ccce45/anie75848-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-11-25",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/TAk_xfAkIgYM6hMUau1M60LK72Hhdhsw_6AHda1SAJY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvMWUzMDc2/MjgtYmIyMC00MzYw/LWI2NjQtYWUzNzMz/Y2NjZTQ1L2FuaWU3/NTg0OC1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://lifescience.net/entries/945154/enantioselective-enyne-cyclization-to-thermodynami"
  },
  {
   "date": "2026-11-24",
@@ -346,8 +452,8 @@
   "ab_full": true,
   "score": 16.3,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c19159/asset/images/medium/ja6c19159_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-11-25",
+  "search_n": 2,
+  "search_tried": "2026-12-02",
   "search_v": 3
  },
  {
@@ -360,10 +466,8 @@
   "doi": "10.1002/anie.6010930",
   "ab_full": true,
   "score": 14.8,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/16e236e1-725a-4f00-a394-3f910c01253d/anie75786-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-11-25",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/LKQqBxtknGNQ4aEgW0XVTmxJItMXkxSSSjUTlNiWsLE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvMTZlMjM2/ZTEtNzI1YS00ZjAw/LWEzOTQtM2Y5MTBj/MDEyNTNkL2FuaWU3/NTc4Ni1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6010930"
  },
  {
   "date": "2026-11-23",
@@ -375,10 +479,8 @@
   "doi": "10.1002/anie.6303348",
   "ab_full": true,
   "score": 9.9,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/1b5730c3-358c-4ae5-856f-e0545a60f8d2/anie75733-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-11-25",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/C2eLqdLRgOAszw4Mf1qoVyWsMhq2uzYjLtIoembO_L8/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvMWI1NzMw/YzMtMzU4Yy00YWU1/LTg1NmYtZTA1NDVh/NjBmOGQyL2FuaWU3/NTczMy1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6303348"
  },
  {
   "date": "2026-11-23",
@@ -404,8 +506,8 @@
   "ab_full": true,
   "score": 15.2,
   "img": "https://onlinelibrary.wiley.com/cms/asset/431db509-fb76-4d83-81b5-437800719989/anie75831-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-11-25",
+  "search_n": 2,
+  "search_tried": "2026-12-02",
   "search_v": 3
  },
  {
@@ -470,10 +572,8 @@
   "doi": "10.1021/acscatal.6c07642",
   "ab_full": true,
   "score": 13.1,
-  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c07642/asset/images/medium/cs6c07642_0001.gif",
-  "search_n": 2,
-  "search_tried": "2026-11-23",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/8MGg5bUOebqdi_HAiYUiYzG2n-kTaWkljzvY41dzaG0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9h/Y2NhY3MvcGFwLzEw/LjEwMjFfYWNzY2F0/YWwuNmMwNzY0Mi8x/L21fY3MtMjAyNi0w/NzY0MnBfMDAwNC5z/dmc_RXhwaXJlcz0x/Nzk5MTgwNTQzJlNp/Z25hdHVyZT1yc3g3/Q2Z2Tlg1S281bk1J/fjFWdVZkRlhUZXVx/ZEJaTTJURG9UczZN/Ujl-RHhlb1l5OVdx/VDY0UzlsR2U0cTdN/cjhNQ0tuSllOa1hR/RE91VExxQTlXUHZz/NElVcWc5eWdOeEpz/LWJHMGJ-LWl4NXZY/UFNrV05WV3d2NTZV/QVAwd251dDdEdW5Y/MkhhWHlTUFBHTXJl/YmRIfk5-VXV4Y2ds/akZGYnl5T2ZSVC1Q/LTVnSk93Tzdienlx/a0wxUFVQbkRWZ0NY/UUNENUVGc0ZydTJE/dmVaLXFIVGU0S0Yx/bjVCVzl3cm1PLVFC/R09KMThMdHNScGx6/YzF0Ry00fnBYSnpH/WUgtZXNNcVhuQjFH/cVU1S2tpSHNwY0dH/MzdmMlRhN2xWQXBh/c3FnUkxOREpRZE5V/a1V1YnEtNXVDR1N5/RjUzTzJrMC1BeFpI/REhuOWUySTlBbXh2/Y0FfXyZLZXktUGFp/ci1JZD1BUEtBSUU1/RzVDUkRLNlJEM1BH/QQ",
+  "img_src": "https://pubs.acs.org/accacs/article/doi/10.1021/acscatal.6c07642/5474355/Copper-Catalyzed-Atroposelective"
  },
  {
   "date": "2026-11-20",
@@ -486,8 +586,8 @@
   "ab_full": true,
   "score": 8.7,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c07691/asset/images/medium/cs6c07691_0001.gif",
-  "search_n": 2,
-  "search_tried": "2026-11-23",
+  "search_n": 3,
+  "search_tried": "2026-12-02",
   "search_v": 3
  },
  {
@@ -500,10 +600,8 @@
   "doi": "10.1002/anie.9261601",
   "ab_full": true,
   "score": 14.8,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/4d437548-9870-4ac3-bb23-4d51ebfc102f/anie75675-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-11-23",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/rOXa0vNmVwldmiyl4R7ENvjQDeWR_4AYZqxKwBih8EU/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvNGQ0Mzc1/NDgtOTg3MC00YWMz/LWJiMjMtNGQ1MWVi/ZmMxMDJmL2FuaWU3/NTY3NS1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9261601"
  },
  {
   "date": "2026-11-20",
@@ -528,10 +626,8 @@
   "doi": "10.1002/anie.7391422",
   "ab_full": true,
   "score": 11.8,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/460ddc59-f9b0-4764-b02a-2a7aa69a29e4/anie75799-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-11-23",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/zguYMUshB0ooeJVuIA13I6Med9hy9PGDui_n3OhXO0U/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvNDYwZGRj/NTktZjliMC00NzY0/LWIwMmEtMmE3YWE2/OWEyOWU0L2FuaWU3/NTc5OS1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7391422"
  },
  {
   "date": "2026-11-19",
@@ -582,22 +678,9 @@
   "ab_full": true,
   "score": 17.8,
   "img": null,
-  "search_n": 2,
-  "search_tried": "2026-11-23",
+  "search_n": 3,
+  "search_tried": "2026-12-02",
   "search_v": 3
- },
- {
-  "date": "2026-11-18",
-  "j": "J. Am. Chem. Soc.",
-  "t": "Stereodivergent γ-Propargylation of α,β-Unsaturated Aldehydes",
-  "au": "Suman Ghosh … Santanu Mukherjee",
-  "tag": "Asymmetric catalysis",
-  "ab": "Notwithstanding tremendous progress in stereodivergent cooperative catalysis during the past decade, the application of this strategy involving propargylic substitution reaction is scarce. We report herein the first stereodivergent γ-propargylation of α,β-unsaturated aldehydes. With racemic propargylic acetates as the electrophile, this reaction is catalyzed cooperatively by a Cu(I)/Pybox or Cu(I)/phosphine complex and diphenylprolinol silyl ether to deliver γ-propargylic α,β-unsaturated aldehydes, bearing two adjacent stereocenters, with complete regio- (γ- over α-) and (E)-selectivity as well as outstanding diastereo- and enantioselectivity. This strategy leverages the nucleophilicity and enantiofacial selectivity offered by the catalytically generated chiral dienamine, toward electrophilic Cu-allenylidene complex. Despite independent control of the stereochemistry at the respective reactive intermediate by each catalyst, their productive merger is essential for high diastereo- and enantioselectivity. Access to all four stereoisomers of (E)-γ-propargylic α,β-unsaturated aldehydes is demonstrated through simple permutations of secondary amine catalyst and Pybox enantiomers.",
-  "doi": "10.1021/jacs.6c17832",
-  "ab_full": true,
-  "score": 8.3,
-  "img": "https://imgs.search.brave.com/vBATwYcLieBzvdxB4taS0tic6NKn73oi0WNVjDig_OU/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9q/YWNzYXQvcGFwLzEw/LjEwMjFfamFjcy42/YzE3ODMyLzEvbV9q/YTZjMTc4MzJfMDAx/MC5zdmc_RXhwaXJl/cz0xNzk4MTY5MTQ0/JlNpZ25hdHVyZT1p/ZW1pUlN6THJ3LVM2/UVJsMUxqdnFDaWRF/RHJ3WXVpa05SQkdW/VnNMT1dEd2VuRXdw/Qk9pNzVuRlhmNEFV/UDRYY0JDRkJzLURK/Zk1nbEZNWmlZbWxo/djU3a0NIdGFQdlFw/Z2dQOGFkR2tJWDVi/NWhWVjhDMlB3aH5u/U0gxSi1DNUhtZ0Np/UDdGSlFDUGhaakk1/S05DWFI5NG5kTWND/ZXJWdUc5c0FKdWFu/cWd2YldnMy1iU0xD/MXhPS1JTbXZHY1dX/LTVpVVdXUnlGeXZS/bXZycUUtdzJWUktZ/RWEwWWFhV1Brak4x/REF3VkI0d0w5Z3Ry/ZVZiUkNrVFBOMXRr/TVBLMHpzeTV6QS1x/M2ZPR3pMfjZ-aH5-/bWZLV2NWUzZKeWl4/YlNmNjB-M1REOFFh/WG1lcm9xfnBrWnAx/QmpSSkVRN2dTOWFa/NDUtQjJ6TmNjYm1N/eFNoWlFfXyZLZXkt/UGFpci1JZD1BUEtB/SUU1RzVDUkRLNlJE/M1BHQQ",
-  "img_src": "https://pubs.acs.org/jacsat/latest-articles"
  },
  {
   "date": "2026-11-18",
@@ -623,8 +706,8 @@
   "ab_full": true,
   "score": 9.7,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c13261/asset/images/medium/ja6c13261_0001.gif",
-  "search_n": 3,
-  "search_tried": "2026-11-23",
+  "search_n": 4,
+  "search_tried": "2026-12-02",
   "search_v": 3
  },
  {
@@ -664,19 +747,6 @@
   "ab_full": true,
   "score": 15.3,
   "img": "data/toc/10.1021_acscatal.6c06073__search.png",
-  "img_src": "https://pubs.acs.org/accacs/latest-articles"
- },
- {
-  "date": "2026-11-18",
-  "j": "ACS Catal.",
-  "t": "Dual Transition-Metal Electrocatalysis for Allylic Fluoroalkylation of Unactivated Alkenes Using Fluoroalkyl Carboxylic Acids",
-  "au": "Xinyi Wang … Niankai Fu",
-  "tag": "Electrochemistry",
-  "ab": "Allylic fluoroalkylation enables the facile incorporation of medicinally valuable fluoroalkyl motifs into abundant, structurally varied alkenes. Existing strategies, however, predominantly rely on expensive and atom-inefficient fluoroalkylating reagents or stoichiometric redox chemicals for the generation of productive fluoroalkylating intermediates, which severely limit their scalability and practical utility. Here, we report a Fe/Co dual transition-metal electrocatalytic strategy that merges photoelectrochemically driven iron-catalyzed decarboxylation with cobalt-mediated dehydrogenation to achieve allylic C–H fluoroalkylation of unactivated alkenes. Readily accessible fluoroalkyl carboxylic acids serve as the fluoroalkyl sources, without the use of exogenous redox chemicals or the pre-functionalization of fluoroalkyl carboxylic acids. This catalytic system tolerates a wide spectrum of functional groups and smoothly converts unactivated alkenes into synthetically versatile allylic fluoroalkylated products with good efficiency. Its synthetic utility has been demonstrated through the late-stage derivatization of alkenes derived from bioactive molecules.",
-  "doi": "10.1021/acscatal.6c07504",
-  "ab_full": true,
-  "score": 8.3,
-  "img": "https://imgs.search.brave.com/8iXxxg1-2g6SBMkNorRpxvsTUWOXweWajtbL2wktcLA/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9h/Y2NhY3MvcGFwLzEw/LjEwMjFfYWNzY2F0/YWwuNmMwNzUwNC8x/L21fY3MtMjAyNi0w/NzUwNGFfMDAwNy5z/dmc_RXhwaXJlcz0x/Nzk4MjIwOTYxJlNp/Z25hdHVyZT1VZmVP/eE5NUEV2dHZvYzBQ/WTZucWdzeTRuakRq/VXpUYURMTnh6NlZD/TGQ5ZGRQaU56TzBu/SHFCWjNmVW1naHpC/OXR3N0pvM1RIWk9V/VFhaVS1HYVdQdG9w/VmdVa3dYRkxpSVFG/aVJkYjdmRFR-clo2/UDhISX55amxaeFc0/N2NucTZWd0xMalRx/S0ZYT1JIQjJvY1lM/SjFIMUpzVUhaRkJ4/ZndOVUlITEtyY0RD/WHpCaVQ3MXdrdlI4/UEh6dnlJdGFmeEFB/bUJXWDRQV1BZYWFG/YmtpNjNXWHBoTThE/TnVGRXNkOHpQV1NI/T29CVnQ0cVJxck8z/cHBxdnBPYnJaNHhn/NUxKYn56YXNwdWRo/NVRZY0lQa0E2b3hQ/Y0FTZUxYVThoLTdj/RXpGVEsxY24xbHRG/MWRJdnNqUVRxd0s4/QmlCLVVlQXMtY3lZ/MG54V3FqUG5IRGtk/MmdfXyZLZXktUGFp/ci1JZD1BUEtBSUU1/RzVDUkRLNlJEM1BH/QQ",
   "img_src": "https://pubs.acs.org/accacs/latest-articles"
  },
  {
@@ -766,8 +836,8 @@
   "ab_full": true,
   "score": 9.7,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c15220/asset/images/medium/ja6c15220_0001.gif",
-  "search_n": 4,
-  "search_tried": "2026-11-23",
+  "search_n": 5,
+  "search_tried": "2026-12-02",
   "search_v": 3
  },
  {
@@ -781,8 +851,8 @@
   "ab_full": true,
   "score": 10.3,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c15887/asset/images/medium/ja6c15887_0001.gif",
-  "search_n": 4,
-  "search_tried": "2026-11-23",
+  "search_n": 5,
+  "search_tried": "2026-12-02",
   "search_v": 3
  },
  {
@@ -873,10 +943,8 @@
   "doi": "10.1002/anie.7952040",
   "ab_full": true,
   "score": 15.8,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/04bf8795-057f-4a4b-8219-137fb18b55f3/anie75629-gra-0001-m.png",
-  "search_n": 5,
-  "search_tried": "2026-11-23",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/cFlv9MPia9sxABK6lM-wKqXED-9yAY5vYOUmRVuTHIg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvMDRiZjg3/OTUtMDU3Zi00YTRi/LTgyMTktMTM3ZmIx/OGI1NWYzL2FuaWU3/NTYyOS1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7952040"
  },
  {
   "date": "2026-11-14",
@@ -1018,8 +1086,8 @@
   "ab_full": true,
   "score": 9.1,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c06907/asset/images/medium/cs6c06907_0001.gif",
-  "search_n": 5,
-  "search_tried": "2026-11-23",
+  "search_n": 6,
+  "search_tried": "2026-12-02",
   "search_v": 3
  },
  {
