@@ -1,5 +1,23 @@
 [
 {
+"doi": "10.1021/jacs.6c15449",
+"j": "J. Am. Chem. Soc.",
+"t": "Biocatalytic Asymmetric Radical Dearomatization of Electrophilic Heterocyclic and Non-Heterocyclic Arenes",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c07221",
+"j": "ACS Catal.",
+"t": "Designed Imine-Containing Hypervalent Iodine Reagents for Modular Nitrene Transfer Reactions",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08620",
+"j": "ACS Catal.",
+"t": "Light-Driven/Multi-component Radical Relay Organocatalysis: Enantioselective Synthesis of α-Substituted γ-Amino Acids",
+"m": "2026-12"
+},
+{
 "doi": "10.1002/anie.1127059",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Nickel‐Catalyzed Asymmetric Suzuki–Miyaura Cross‐Coupling: Access to Enantioenriched Allylic gem ‐Silylboronates",
@@ -843,12 +861,6 @@
 "doi": "10.1021/jacs.6c14159",
 "j": "J. Am. Chem. Soc.",
 "t": "Pd-Catalyzed Enantioselective [3+3] Annulation of Vinyldiazos with 2-Iodoanilines Enabled by Sadphos",
-"m": "2026-09"
-},
-{
-"doi": "10.1021/jacs.6c16812",
-"j": "J. Am. Chem. Soc.",
-"t": "Bidirectional Alkene-Nucleophile Coupling at a Single Carbon Center Enabled by a Methylene-Bridged Thianthrenium Dication",
 "m": "2026-09"
 },
 {
