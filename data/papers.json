@@ -1,5 +1,257 @@
 [
  {
+  "date": "2026-12-07",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Reconciling the Suzuki-Miyaura Selectivity “Anomaly” in Pd-Catalyzed Cross-Couplings",
+  "au": "Grace M. Ibsen … Sharon R. Neufeldt",
+  "tag": "Cross-coupling",
+  "ab": "Pd-catalyzed Suzuki-Miyaura reactions of bromoaryl triflates can result in selectivity contrary to that of other classes of cross-couplings and of stoichiometric oxidative addition reactions. The anomalous behavior of Suzuki-Miyaura reactions does not fit neatly into the generally accepted mechanism for Pd-catalyzed cross-couplings, in which the nucleophilic coupling partner should not be involved in the oxidative addition step. Here, we reconcile these selectivity differences within the classic cross-coupling mechanism through a series of experiments and computations. We find that, for nearly all bisphosphines examined, the Suzuki-Miyaura reaction’s selectivity diverges from the Kumada coupling under comparable conditions, and this divergence can be attributed at least partially to the formation of bisphosphine mono-oxides under Suzuki-Miyaura conditions. In some cases, the bisphosphine mono-oxide chelates to Pd during oxidative addition, and differences between the bite angles of the bisphosphine and the corresponding mono-oxide account for the anomalous selectivity. In other cases, the selectivity in the Suzuki-Miyaura reaction most likely arises from the high activity of phosphine-ligand-free Pd. Bisphosphine mono-oxides formed in situ may stabilize a reservoir for the “ligand-free” active Pd species. This work demonstrates that bisphosphine oxidation under Suzuki-Miyaura conditions may be more common than was previously appreciated, and it can have significant ramifications on the selectivity of this reaction and the nature of the active catalytic species.",
+  "doi": "10.1021/jacs.6c16859",
+  "ab_full": true,
+  "score": 7.3,
+  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c16859/asset/images/medium/ja6c16859_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-07",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-07",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Enantioselective Total Synthesis of (+)-GB22 Enabled by Skeletal Editing",
+  "au": "Yige Wu … Mingji Dai",
+  "tag": "Total synthesis",
+  "ab": "GB22 is a key family member of the biologically active Galbulimima (GB) alkaloids. Its pentacyclic skeleton features a piperidine cis-fused to a cyclohexane, a bicyclo[3.2.1]octane, a pentasubstituted aromatic ring, and a tertiary bridgehead alcohol. Guided by the logic of single-atom skeletal editing and polarity inversion, we developed a pyrrole-to-pyridine-to-piperidine strategy to successfully complete an enantioselective total synthesis of (+)-GB22. The use of a pyrrole as the precursor of the desired piperidine enabled strategic C–C bond formation to construct the bicyclo[3.2.1]octane with a bridgehead alcohol via a nucleophilic addition of the pyrrole to an indanone. The Ciamician–Dennstedt rearrangement was then utilized to convert the pyrrole to a 3-chloropyridine, which was later reduced to the corresponding piperidine. Other key steps in our synthesis include a Rh-catalyzed C–H alkynylation to functionalize the pyrrole, a Sonogashira reaction to link the functionalized pyrrole with a naphthol derivative, a Pd-catalyzed 5-exo-dig cyclization to close the indanone five-membered ring, and an iridium-catalyzed enantioselective hydrogenation to introduce the first stereocenter of the entire synthesis, which orients the formation of the rest. Toward the end, a Rh/C-catalyzed global hydrogenation significantly increased the sp3 carbon percentage by adding ten hydrogen atoms to an advanced intermediate. Overall, (+)-GB22 was prepared in ten steps in the longest linear sequence from two commercially available aromatic starting materials.",
+  "doi": "10.1021/jacs.6c21160",
+  "ab_full": true,
+  "score": 16.3,
+  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c21160/asset/images/medium/ja6c21160_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-07",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Iterative Si–H Functionalization: Programmable Access to Diverse Organosilanes",
+  "au": "Liexin Wu … Chuan He",
+  "tag": "Synthetic methodology",
+  "ab": "Organosilicon compounds are fundamental to modern chemistry and materials, yet the precise, modular multi‐functionalization of silicon to access its vast “substitutional space” has been a persistent synthetic bottleneck. Conventional routes relying on sequential substitution of polychlorosilanes are plagued by inherent chemoselectivity issues, yielding complex mixtures. Here, we introduce the concept of “iterative Si–H functionalization,” transforming simple trihydrosilanes into programmable, versatile synthons. The linchpin is an iodide‐catalyzed, highly selective chlorination with N‐chlorosuccinimide (NCS), which precisely converts a single Si–H bond to an Si–Cl linkage under mild conditions. The resulting chlorosilane serves as a gateway for immediate substitution with diverse carbon‐ and heteroatom‐based nucleophiles, completing one “H‐to‐C/X” functionalization cycle. This chlorination–substitution sequence can be iterated, enabling the sequential, programmable functionalization of all three sites on silicon to install alkyl, alkenyl, alkynyl, aryl, and heteroatom substituents with control over both combination and order. This method provides a general and efficient route to systematically explore the three‐dimensional substitutional space of silicon from a common precursor, thereby granting broad access to an expanded library of organosilicon molecules, opening new possibilities for materials science, synthetic methodology, and medicinal chemistry.",
+  "doi": "10.1002/anie-26-24722",
+  "ab_full": true,
+  "score": 7.1,
+  "img": "https://imgs.search.brave.com/M3w9YLx3FjRqoAGQfL3Lw06oNyDJtEm7adwR9FLunEk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvYmEzN2Y3/NTYtOTY1NC00N2Y0/LThhOTEtODY2Zjg0/MjkzMTg4L2FuaWU3/NjA0My1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie-26-24722"
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Enantioselective Methyl C−H Trifluoroethylation With Trifluoromethyl Triftosylhydrazones",
+  "au": "Nan Wang … Xihe Bi",
+  "tag": "Total synthesis",
+  "ab": "Enantioselective C(sp 3 )−H functionalization offers a powerful approach to the assembly of chiral organic molecules, yet the enantioselective fluoroalkylation of methyl C(sp 3 )−H bonds remains a long‐standing synthetic challenge. Herein, we report the first regio‐ and enantioselective trifluoroethylation of four categories of activated methyl C−H bonds via carbene insertion, including methyl ethers, N ‐methylamines, methyl‐substituted arenes, and methyl‐substituted alkenes. These transformations proceed efficiently by utilizing finely tuned, sterically encumbered chiral dirhodium catalysts together with bench‐stable trifluoromethyl triftosylhydrazone carbene precursors. A wide array of chiral trifluoroethylated products is afforded in high yields with good to excellent enantioselectivity. This method enables late‐stage functionalization of complex molecular scaffolds and provides a practical synthetic route for the asymmetric total synthesis of the insecticide ( R )‐Flufenprox. Integrated experimental mechanistic studies and density functional theory (DFT) calculations further elucidate the essential origins of the high regio‐ and enantioselectivity of this catalytic transformation.",
+  "doi": "10.1002/anie-26-23723",
+  "ab_full": true,
+  "score": 11.8,
+  "img": null,
+  "search_n": 1,
+  "search_tried": "2026-12-07",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Base‐Free Copper‐Catalyzed Regiodivergent Silaboration of Acyclic Dienes: Enantioselective Synthesis of Allylic 1,4‐Dimetalloids",
+  "au": "Jongsung Lee … Jaesook Yun",
+  "tag": "Asymmetric catalysis",
+  "ab": "Despite recent progress in the catalytic silaboration of π‐compounds, asymmetric variants based on copper catalysis remain underdeveloped compared to noble metal‐catalyzed systems. Herein, we report a base‐free, copper‐catalyzed enantioselective silaboration of acyclic dienes, providing efficient access to chiral allylic 1,4‐silaboration products. The combination of copper(I) thiophene‐2‐carboxylate (CuTC) and electron‐rich phosphine ligands enables the efficient generation of catalytically active Cu–Si species in the absence of an external base, as supported by 31 P NMR spectroscopy and DFT calculations. These mild, base‐free conditions afforded enantioenriched silaborated products with high enantioselectivity by suppressing undesired background reactions. Moreover, regioselectivity can be controlled through ligand selection: a chiral bisphosphine ligand directs the reaction toward enantioenriched allylic 1,4‐dimetalloids, whereas tricyclohexylphosphine (PCy 3 ) promotes the selective formation of the corresponding 3,4‐dimetalloids.",
+  "doi": "10.1002/anie.2559656",
+  "ab_full": true,
+  "score": 11.5,
+  "img": null,
+  "search_n": 1,
+  "search_tried": "2026-12-07",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Nonheme Fe Enzyme‐Catalyzed Enantioselective and Re‐giodivergent C(sp 3 )─H Amidation: Biocatalytic Asymmetric Synthesis of 1,2‐ and 1,3‐Diamine Derivatives",
+  "au": "Hongda Chen … Yang Yang",
+  "tag": "Asymmetric catalysis",
+  "ab": "Asymmetric, site‐selective C─H amidation catalyzed by nonheme Fe enzymes remains underexplored. Here we report the repurposing and directed evolution of the plant‐derived nonheme Fe enzyme 1‐aminocyclopropane‐1‐carboxylic acid oxidase (ACCO) for highly regio‐ and enantioselective C(sp 3 )─H amidation. Engineered ACCO variants catalyzed the asymmetric synthesis of cyclic ureas from readily accessible N‐(benzoyloxy)ureas through the activation of benzylic, allylic, propargylic, and unactivated aliphatic C(sp 3 )─H bonds, including enantioconvergent amidation of racemic tertiary C(sp 3 )─H substrates. Directed evolution generated complementary enzymes that selectively promoted either 1,5‐ or 1,6‐hydrogen atom transfer, enabling catalyst‐controlled, regiodivergent and enantioselective synthesis of 1,2‐ and 1,3‐diamine derivatives from common precursors. The evolved biocatalysts achieved total turnover numbers of up to 4500 and enabled gram‐scale whole‐cell bio‐transformations. Mechanistic investigations supported a stepwise mechanism involving radical intermediates. Kinetic isotope effect measurements and isotopic labeling studies identified C(sp 3 )─H bond cleavage as the rate‐limiting step, while stereochemical analyses revealed that enantioselectivity is determined by C─N bond‐forming radical rebound rather than hydrogen atom transfer. These findings establish nonheme Fe enzymes as a versatile platform for asymmetric and regiodivergent C─H amidation, expanding the catalytic repertoire of nonheme Fe biocatalysis and providing stereoselective access to valuable diamines through new‐to‐nature enzymatic transformations.",
+  "doi": "10.1002/anie.1296422",
+  "ab_full": true,
+  "score": 13.8,
+  "img": null,
+  "search_n": 1,
+  "search_tried": "2026-12-07",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Isolable Phosphine Radical Cations Supported by N‐Heterocyclic Vinyl Scaffolds",
+  "au": "Jieli Lin … Zhongshu Li",
+  "tag": "Radical chemistry",
+  "ab": "Phosphine radical cations (PRCs) are pivotal intermediates in single‐electron transfer (SET) catalysis. Historically, the isolation of structurally characterized tertiary PRCs has relied largely on sterically encumbering triaryl substituents to provide kinetic stability and enforce high spin localization at the central phosphorus atom. In this study, we report an alternative stabilization strategy using N‐heterocyclic vinyl (NHV) substituents. By leveraging the π‐donating ability and remote steric shielding of the NHV scaffolds, we isolated a series of PRCs containing two, one, or zero aryl substituents. Structural and density functional theory (DFT) analyses demonstrate that the stability of these PRCs is governed by a combination of spin delocalization over the phosphorus center and adjacent NHV moieties, together with steric shielding, rather than by confining spin density largely to the central phosphorus atom. This approach expands the chemical space of isolable PRCs beyond aromatic substituents. Furthermore, this design enables diverse reactivity at the phosphorus center, including hydrogen atom abstraction and radical addition to alkene and carbonyl moieties, confirming experimentally both proposed and new reactivity of PRCs.",
+  "doi": "10.1002/anie.6064280",
+  "ab_full": true,
+  "score": 5.2,
+  "img": null,
+  "search_n": 1,
+  "search_tried": "2026-12-07",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Electro–Organocatalytic SOMO Activation for Enantioselective Radical–Polar Crossover Reactions",
+  "au": "Marharyta Laktsevich‐Iskryk … Daniele Mazzarella",
+  "tag": "Asymmetric catalysis",
+  "ab": "The integration of electrochemistry and aminocatalysis offers a powerful approach for asymmetric radical chemistry, yet expanding its scope remains challenging. Here, we report an electro‐organocatalytic SOMO strategy enabling asymmetric formal cycloadditions, as well as oxidative vinylations and arylations of aldehydes in moderate to good yields and high enantioselectivities. Central to this success was replacing sensitive proline‐derived catalysts with an imidazolidinone scaffold and identifying a triarylamine redox additive. Furthermore, cyclic voltammetry reveals that acidic additives protonate the free catalyst, shifting its oxidation potential upward and shielding it from destructive oxidation. This work establishes a versatile synthetic protocol and a mechanistic strategy for catalyst protection under oxidative conditions.",
+  "doi": "10.1002/anie.1283810",
+  "ab_full": true,
+  "score": 11.2,
+  "img": null,
+  "search_n": 1,
+  "search_tried": "2026-12-07",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Nature Synthesis",
+  "t": "Synthesis covered in 2026",
+  "au": "",
+  "tag": "Synthetic methodology",
+  "ab": "Abstract available at the publisher (DOI link).",
+  "doi": "10.1038/s44160-026-01256-5",
+  "ab_full": false,
+  "score": 3.0,
+  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44160-026-01256-5/MediaObjects/44160_2026_1256_Fig1_HTML.png"
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Nature Chemistry",
+  "t": "Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres",
+  "au": "Qingdong Hu … Yang Yang",
+  "tag": "Asymmetric catalysis",
+  "ab": "Abstract available at the publisher (DOI link).",
+  "doi": "10.1038/s41557-026-02279-3",
+  "ab_full": false,
+  "score": 9.0,
+  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41557-026-02279-3/MediaObjects/41557_2026_2279_Fig1_HTML.png"
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Nature Chemistry",
+  "t": "Discovery of electrophilic degraders that exploit SNAr chemistry",
+  "au": "Zhe Zhuang … Nathanael S. Gray",
+  "tag": "Synthetic methodology",
+  "ab": "Abstract available at the publisher (DOI link).",
+  "doi": "10.1038/s41557-026-02278-4",
+  "ab_full": false,
+  "score": 3.0,
+  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41557-026-02278-4/MediaObjects/41557_2026_2278_Fig1_HTML.png"
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Nature Communications",
+  "t": "Nickel-catalyzed enantioselective C(sp3)-C(sp3) cross-coupling of styrenyl aziridines with unactivated olefins",
+  "au": "Yunqi Liu … Yang Gao",
+  "tag": "Asymmetric catalysis",
+  "ab": "Abstract available at the publisher (DOI link).",
+  "doi": "10.1038/s41467-026-79897-5",
+  "ab_full": false,
+  "score": 7.5,
+  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79897-5/MediaObjects/41467_2026_79897_Fig1_HTML.png"
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Nature Communications",
+  "t": "Visible-light-mediated divergent intramolecular cyclization of indole-bicyclo[1.1.0]butanes",
+  "au": "Zhanshuai Xiao … Min Shi",
+  "tag": "Synthetic methodology",
+  "ab": "Abstract available at the publisher (DOI link).",
+  "doi": "10.1038/s41467-026-80610-9",
+  "ab_full": false,
+  "score": 6.5,
+  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80610-9/MediaObjects/41467_2026_80610_Fig1_HTML.png"
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Nature Communications",
+  "t": "Enantioselective radical vinylation of silyl α-C(sp3)–H bonds enabled by a recyclable chiral ketone template",
+  "au": "Jige Liu … Chen Zhu",
+  "tag": "Asymmetric catalysis",
+  "ab": "While asymmetric C( sp³ )–H functionalization offers significant synthetic utility, the selective transformation of sterically congested silyl α -C( sp³ )–H bonds—particularly in the presence of thermodynamically favored β -C( sp³ )–H sites activated by the β -silicon effect—remains a formidable challenge. Herein, we report the first enantioselective radical vinylation of silyl α -C( sp³ )–H bonds, converting silyl protecting groups into valuable, enantioenriched ( E )-allyl silanols. The transformation proceeds under mild redox-neutral photocatalytic conditions with either fac -Ir(ppy) 3 or 2Ts-PTH as the photocatalyst via a sequence of vinyl radical-mediated hydrogen atom transfer (HAT) at the α -C( sp³ )–H bond followed by vinyl migration involving inert C–H and C–C bond cleavage. Chirality is efficiently transferred from a rationally designed, recyclable chiral ketone template, which is self-released during the reaction. This strategy features exclusive α -site selectivity, broad functional group tolerance, and high stereoselectivity.",
+  "doi": "10.1038/s41467-026-79901-y",
+  "ab_full": true,
+  "score": 14.3,
+  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79901-y/MediaObjects/41467_2026_79901_Fig1_HTML.png"
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Nature Communications",
+  "t": "Divergent Au(I)-catalyzed tandem cyclization for the unified synthesis of akuammiline and sarpagine-macroline alkaloids",
+  "au": "Qianhu Chen … Weiqing Xie",
+  "tag": "Synthetic methodology",
+  "ab": "Abstract available at the publisher (DOI link).",
+  "doi": "10.1038/s41467-026-79900-z",
+  "ab_full": false,
+  "score": 5.5,
+  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79900-z/MediaObjects/41467_2026_79900_Fig1_HTML.png"
+ },
+ {
+  "date": "2026-12-07",
+  "j": "Nature",
+  "t": "Photochemical deconstruction of alkenes into alkylating reagents",
+  "au": "Xiaohua Luo … Ming Joo Koh",
+  "tag": "Synthetic methodology",
+  "ab": "Abstract available at the publisher (DOI link).",
+  "doi": "10.1038/s41586-026-11502-7",
+  "ab_full": false,
+  "score": 5.0,
+  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11502-7/MediaObjects/41586_2026_11502_Fig1_HTML.png"
+ },
+ {
+  "date": "2026-12-06",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Concise Chemoenzymatic Total Synthesis of 14-Membered Cyclophane-Type Peptides",
+  "au": "Christopher Slotman … Alexander F. Kiefer",
+  "tag": "Total synthesis",
+  "ab": "14-Membered cyclophane-type peptide alkaloids are a structurally unique class of ribosomally synthesized and post-translationally modified peptides (RiPPs) with diverse biological activities. Limited supply of these plant-derived natural products and challenging chemical synthesis have precluded systematic biological evaluation. Here, we report a modular chemoenzymatic strategy that enables the total synthesis of burpitide natural products lotusine A, spinachristene A, nummularine F, and mauritine C from l-proline in 10–11 steps. Central to this approach is an ancestral sequence reconstruction-guided engineering strategy for proline hydroxylases, which uncovered the evolutionary origins of trans-3/trans-4 regioselectivity and yielded highly soluble, thermostable enzymes with distinct regioselectivity preferences. Targeted mutagenesis afforded a robust hydroxylase capable of the gram-scale production of trans-3-hydroxyproline. Integration of this biocatalytic transformation with a rare photoredox-mediated intramolecular C(sp2)–O macrocyclization established a concise entry to the burpitide scaffold that enables late-stage diversification through simple peptide coupling. Furthermore, we demonstrate that the nonheme Fe(II)/α-ketoglutarate-dependent decarboxylase ZjuDC exhibits broad substrate promiscuity, efficiently catalyzing late-stage enamide installation on artificial macrocyclic substrates and establishing this RiPP-tailoring enzyme as a valuable biocatalyst for synthetic applications. Collectively, this study demonstrates how the synergistic combination of evolutionary enzyme engineering, biocatalysis, and photoredox catalysis provides a general platform for the synthesis and diversification of burpitides.",
+  "doi": "10.1021/jacs.6c21646",
+  "ab_full": true,
+  "score": 17.3,
+  "img": "https://imgs.search.brave.com/Ey2YvhPwsEQ17CojfHYctjeZJ5at_2HYVpbswunKL-M/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9q/YWNzYXQvcGFwLzEw/LjEwMjFfamFjcy42/YzIxNjQ2LzEvbV9q/YTZjMjE2NDZfMDAw/MS5zdmc_RXhwaXJl/cz0xNzk5NjcxNzcz/JlNpZ25hdHVyZT13/OU1BMDdDbGc1RUpL/Z1Jram41YURRfjFJ/SFhDSGdxZTN5UTRR/eUZnc0V6OHpqYXNP/QnNUQTFDZXBOWlk5/ZE92ZS1xenQ3TXJW/cmVvYnozNUh2RTM4/fktBREZxekJ2aXMy/TVBSMmIxQVk1VFUy/WVFXaTJUcmdvOU1X/T2lKUElGSkl-eUhi/MGhoUXo2YXFBNzNw/Qk1GVDBGNFh6SERr/T3NDWjM2c2hLbkRy/amh3TENZbXhqQTVq/TkRmTGI2MFRwfllu/YS1mYnVZc0hRRHJB/LVpFd0FHV1ZlWU9j/ZkQxUkJaUnVGbGxi/cEdTNXlHNU1nOXFJ/Y2ZSV3RoSXJJRDlX/d1JubjR3SX5TSm5D/amljU0NEZjJEaVlu/eFJEUktkRUtzbTVl/dWxPRzRVMzJReHVz/YzRqN0N0eWxuT0h1/NzdIZn5BejBUYmli/blVLSUwxYjJYUjFG/dU4xNWdfXyZLZXkt/UGFpci1JZD1BUEtB/SUU1RzVDUkRLNlJE/M1BHQQ",
+  "img_src": "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c21646/5481948/Concise-Chemoenzymatic-Total-Synthesis-of-14"
+ },
+ {
+  "date": "2026-12-06",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Energy Transfer (EnT) Catalyzed [4+2] Cycloaddition of Non‐Symmetrical Dienes: From Mechanistic Anomaly to Fully Functional Reaction Pathway",
+  "au": "Hannah M. Kortman … John J. Molloy",
+  "tag": "Cycloaddition",
+  "ab": "Harnessing the reactivity of triplet biradicals to selectively access unconventional cycloaddition pathways remains a fundamental challenge in energy transfer (EnT) catalysis. Herein, we demonstrate that systematic variation of diene substitution can redirect the intrinsic [2+2] reactivity of non‐symmetrical dienes toward highly selective [4+2] cycloaddition. Notably, incorporation of a vicinal BPin group invokes a non‐conventional [4+2] pathway providing polysubstituted cyclohexenes with excellent regio‐ and diastereoselectivity. Mechanistic and computational investigations reveal that A‐1,3‐strain and geometric isomerisation shape the conformational landscape of the triplet biradical, accounting for the observed divergent reactivity. These findings establish substitution‐controlled excited‐state conformational dynamics as a key parameter for directing EnT‐mediated cycloadditions beyond conventional [2+2] reactivity.",
+  "doi": "10.1002/anie.7117096",
+  "ab_full": true,
+  "score": 2.8,
+  "img": "https://imgs.search.brave.com/4E1p0k6TOgjfBPKmlOB-9l88epzCPCWs_PaxchmW3nI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvMWE4Mjc0/MDctMmQwNy00Yzdm/LWFjMjMtMzkxMjVl/NzMyN2ZiL2FuaWU3/NTkzNi1maWctMDAw/My1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7117096"
+ },
+ {
+  "date": "2026-12-06",
+  "j": "Nature Communications",
+  "t": "Regio- and diastereoselective annulation of α,β-unsaturated aldimines with 1,3-dienes by rare-earth-catalyzed allylic C(sp3)−H activation",
+  "au": "Tenggang Jiao … Xuefeng Cong",
+  "tag": "Synthetic methodology",
+  "ab": "The catalytic annulation of α,β-unsaturated aldimines with 1,3-dienes via allylic C(sp³)−H activation is of great interest and importance as an efficient route for synthesizing alkenyl-functionalized cycloalkylamines, but has remained undeveloped due to the diverse reactivities and selectivities of these substrates. Herein, we report the regio- and diastereoselective [3 + 2] and [4 + 2] annulations of α,β-unsaturated aldimines with a wide array of 1,3-dienes by half-sandwich rare-earth catalysts, proceeding via allylic C(sp³)−H activation at the β‘- and γ-positions, respectively. Reactivity and selectivity diverged significantly with subtle variations in both catalyst architecture and substrate substituents. This work provides an atom-efficient protocol for the divergent synthesis of a family of alkenyl-functionalized cycloalkylamines, featuring 100% atom efficiency, broad substrate scope, and high regio- and diastereoselectivity. The mechanistic details and the origin of the regio- and diastereoselectivity were elucidated by density functional theory calculations.",
+  "doi": "10.1038/s41467-026-80369-z",
+  "ab_full": true,
+  "score": 13.7,
+  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80369-z/MediaObjects/41467_2026_80369_Fig1_HTML.png"
+ },
+ {
   "date": "2026-12-04",
   "j": "J. Am. Chem. Soc.",
   "t": "Biocatalytic Asymmetric Radical Dearomatization of Electrophilic Heterocyclic and Non-Heterocyclic Arenes",
@@ -23,8 +275,8 @@
   "ab_full": true,
   "score": 5.9,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c07221/asset/images/medium/cs6c07221_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-05",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -38,8 +290,8 @@
   "ab_full": true,
   "score": 14.3,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08620/asset/images/medium/cs6c08620_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-05",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -90,10 +342,8 @@
   "doi": "10.1002/anie.1127059",
   "ab_full": true,
   "score": 11.1,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/3568e6d8-c34b-4e3a-9c9c-8714763214c6/anie75914-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-12-04",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/dDR470n0fOU1AiPuKat4TlU6A-xEa7p8LRtR8lEFGu0/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvMzU2OGU2/ZDgtYzM0Yi00ZTNh/LTljOWMtODcxNDc2/MzIxNGM2L2FuaWU3/NTkxNC1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://lifescience.net/entries/947723/nickelcatalyzed-asymmetric-suzukimiyaura-crosscoup"
  },
  {
   "date": "2026-12-03",
@@ -105,10 +355,8 @@
   "doi": "10.1002/anie.6117440",
   "ab_full": true,
   "score": 8.0,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/92ca735a-f46d-45b2-9f19-17114ff2858c/anie76027-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-12-04",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/6LpbOmmCaFAjkbP-lYdkhn4zbfuJdDTWc2ngdUz-F80/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvOTJjYTcz/NWEtZjQ2ZC00NWIy/LTlmMTktMTcxMTRm/ZjI4NThjL2FuaWU3/NjAyNy1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://lifescience.net/entries/947733/mechanochemical-synthesis-of-ethylamines-from-nitr"
  },
  {
   "date": "2026-12-03",
@@ -121,8 +369,8 @@
   "ab_full": true,
   "score": 12.3,
   "img": "https://onlinelibrary.wiley.com/cms/asset/1bdbeb2d-fe7f-4026-b928-cf7a37ec8f1e/anie76022-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-12-04",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -186,8 +434,8 @@
   "ab_full": true,
   "score": 12.0,
   "img": null,
-  "search_n": 1,
-  "search_tried": "2026-12-04",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -214,8 +462,8 @@
   "ab_full": true,
   "score": 13.3,
   "img": null,
-  "search_n": 1,
-  "search_tried": "2026-12-04",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -229,8 +477,8 @@
   "ab_full": true,
   "score": 11.4,
   "img": null,
-  "search_n": 1,
-  "search_tried": "2026-12-04",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -281,10 +529,8 @@
   "doi": "10.1021/jacs.6c13458",
   "ab_full": true,
   "score": 10.1,
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c13458/asset/images/medium/ja6c13458_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-04",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/i0yfkWg-BwIg3_ITOrahhVr64K_MH56H85bCWe7zmhs/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9q/YWNzYXQvcGFwLzEw/LjEwMjFfamFjcy42/YzEzNDU4LzEvbV9q/YTZjMTM0NThfMDAw/Ni5zdmc_RXhwaXJl/cz0xNzk5NTk3ODQ2/JlNpZ25hdHVyZT1R/VWF3NjREc0pRcHhx/bDZVMWNOQlc0QzB2/aEZFeEE5MnRuRHo3/ZkNOOVpPYU5SRllE/TXhtbksyNDBlZzRV/YTIxT2F5WU5UYjEt/cjlmNkROemMwajRQ/OUxPUlNiUEhYQWFm/eH45Y2pjeEtlSFdi/RkZDN2M1YzNFbnI5/MER6TGVIaFZTQUhC/UFJQQTQwN0JKb0Nu/dEpRazlXQnpwWDZz/NzNCcjFSWmJhV29t/VnpwfmRudm9JeFZp/N2YxQTN0TX55NTBt/NjVPUFRBeFhreDdB/TWduaDJpaFlwZ0dn/QlA2VEZ1bE9RZlh5/fk9wZzIxOGlKVm11/ekdGaTc2UUNZazAy/RkloRS00SmdrejY1/Y0pnYlhQfmZjSmhS/a0ZOWTdIM2c4ak1Y/WX5RaTJIY2FhWEpC/Z3doY016NFIxQnFh/MU5RT3RjaldHNHVG/N1JNM0pTNWt1Rm9Z/b0REandfXyZLZXkt/UGFpci1JZD1BUEtB/SUU1RzVDUkRLNlJE/M1BHQQ",
+  "img_src": "https://pubs.acs.org/jacsat/latest-articles"
  },
  {
   "date": "2026-12-02",
@@ -362,8 +608,8 @@
   "ab_full": true,
   "score": 11.3,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c09390/asset/images/medium/cs6c09390_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-04",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -377,8 +623,8 @@
   "ab_full": true,
   "score": 10.7,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c06521/asset/images/medium/cs6c06521_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-04",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -392,8 +638,8 @@
   "ab_full": true,
   "score": 13.8,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08231/asset/images/medium/cs6c08231_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-04",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -419,10 +665,8 @@
   "doi": "10.1021/acscatal.6c07565",
   "ab_full": true,
   "score": 8.7,
-  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c07565/asset/images/medium/cs6c07565_0001.gif",
-  "search_n": 2,
-  "search_tried": "2026-12-04",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/9_T57hVtP5g0LUbbVoI1cN2FqCUN_slVLqiFHUycqEU/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9h/Y2NhY3MvcGFwLzEw/LjEwMjFfYWNzY2F0/YWwuNmMwNzU2NS8x/L21fY3MtMjAyNi0w/NzU2NWFfMDAxMS5z/dmc_RXhwaXJlcz0x/Nzk5MzExNzUyJlNp/Z25hdHVyZT1WS1dF/Yy1EbkRZOElpTHAt/N05uZDlGQmRXSkZy/QjhBMUpUZkl2U3kz/QjNEMTdnbm1KalU5/d0w3VzBWRVp1Vzdi/TU0ydzdTQWR0TDRO/c2NJQn5WYmIxQXRF/UFJtemJkenpOR0Ex/Ni1yUWxIcmhiaS1V/bzFaVlQwQzZxa2tT/VFdoYUZ-bkphbUx5/YUxCc3lsM1JGN0R-/a0dIMGVJVmJmQUJo/S3AtMmg2WElqRVg3/ZXhieFBkeWRMR0JZ/NHpTcG1EeH5wT2h3/ZjVWQ2FhMW9NaVBB/VlFNTHptZWFoR3E5/YkpmTnE3ZHQybHRI/ekJseXJUSmNBUnhE/cX5uUmlWemEtTFNq/SlJtUzdVdmZWa0Y3/ZkdZV045Vmk3eVdG/WmtjeWV1TDF2QzRV/Z3V-Nk9QTEkyYURi/S3cwVkdKS3JYcnBq/OTJHNG13c2V6dVMz/bjdJeUZwODk4THFO/WFFfXyZLZXktUGFp/ci1JZD1BUEtBSUU1/RzVDUkRLNlJEM1BH/QQ",
+  "img_src": "https://pubs.acs.org/accacs/article-abstract/doi/10.1021/acscatal.6c07565/5478979/Dinuclear-Gold-Photocatalyzed-Atom-Transfer-Bond?redirectedFrom=fulltext"
  },
  {
   "date": "2026-12-01",
@@ -435,8 +679,8 @@
   "ab_full": true,
   "score": 8.8,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08553/asset/images/medium/cs6c08553_0001.gif",
-  "search_n": 2,
-  "search_tried": "2026-12-04",
+  "search_n": 3,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -450,8 +694,8 @@
   "ab_full": true,
   "score": 7.3,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c06312/asset/images/medium/cs6c06312_0001.gif",
-  "search_n": 2,
-  "search_tried": "2026-12-04",
+  "search_n": 3,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -542,8 +786,8 @@
   "ab_full": true,
   "score": 12.8,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c19623/asset/images/medium/ja6c19623_0001.gif",
-  "search_n": 2,
-  "search_tried": "2026-12-04",
+  "search_n": 3,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -765,8 +1009,8 @@
   "ab_full": true,
   "score": 11.3,
   "img": "https://onlinelibrary.wiley.com/cms/asset/86689126-22fd-4d8d-8ce3-b6df32c70371/anie75849-gra-0001-m.png",
-  "search_n": 2,
-  "search_tried": "2026-12-04",
+  "search_n": 3,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -780,8 +1024,8 @@
   "ab_full": true,
   "score": 10.3,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c19550/asset/images/medium/ja6c19550_0001.gif",
-  "search_n": 3,
-  "search_tried": "2026-12-04",
+  "search_n": 4,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -795,8 +1039,8 @@
   "ab_full": true,
   "score": 13.7,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c20756/asset/images/medium/ja6c20756_0001.gif",
-  "search_n": 3,
-  "search_tried": "2026-12-04",
+  "search_n": 4,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -847,10 +1091,8 @@
   "doi": "10.1021/jacs.6c19159",
   "ab_full": true,
   "score": 16.3,
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c19159/asset/images/medium/ja6c19159_0001.gif",
-  "search_n": 3,
-  "search_tried": "2026-12-04",
-  "search_v": 3
+  "img": "data/toc/10.1021_jacs.6c19159__search.png",
+  "img_src": "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c19159/5474841/Enantioselective-Radical-Difunctionalization-of"
  },
  {
   "date": "2026-11-23",
@@ -980,8 +1222,8 @@
   "ab_full": true,
   "score": 8.7,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c07691/asset/images/medium/cs6c07691_0001.gif",
-  "search_n": 4,
-  "search_tried": "2026-12-04",
+  "search_n": 5,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -1072,8 +1314,8 @@
   "ab_full": true,
   "score": 17.8,
   "img": null,
-  "search_n": 4,
-  "search_tried": "2026-12-04",
+  "search_n": 5,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -1474,8 +1716,8 @@
   "ab_full": true,
   "score": 9.1,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c06907/asset/images/medium/cs6c06907_0001.gif",
-  "search_n": 7,
-  "search_tried": "2026-12-04",
+  "search_n": 8,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -1567,8 +1809,8 @@
   "ab_full": true,
   "score": 15.3,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c16335/asset/images/medium/ja6c16335_0001.gif",
-  "search_n": 7,
-  "search_tried": "2026-12-04",
+  "search_n": 8,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -6121,8 +6363,8 @@
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c05099/asset/images/medium/cs6c05099_0001.gif",
   "ab_full": true,
   "score": 9.8,
-  "search_n": 1,
-  "search_tried": "2026-10-25",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -6136,8 +6378,8 @@
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c04930/asset/images/medium/cs6c04930_0001.gif",
   "ab_full": true,
   "score": 11.3,
-  "search_n": 1,
-  "search_tried": "2026-10-25",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -6191,8 +6433,8 @@
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c13616/asset/images/medium/ja6c13616_0001.gif",
   "ab_full": true,
   "score": 15.3,
-  "search_n": 1,
-  "search_tried": "2026-10-25",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -6206,8 +6448,8 @@
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c12595/asset/images/medium/ja6c12595_0001.gif",
   "ab_full": true,
   "score": 10.8,
-  "search_n": 1,
-  "search_tried": "2026-10-25",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -6249,8 +6491,8 @@
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c05226/asset/images/medium/cs6c05226_0001.gif",
   "ab_full": true,
   "score": 9.8,
-  "search_n": 1,
-  "search_tried": "2026-10-25",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -6292,8 +6534,8 @@
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c10875/asset/images/medium/ja6c10875_0001.gif",
   "ab_full": true,
   "score": 9.9,
-  "search_n": 1,
-  "search_tried": "2026-10-25",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {
@@ -6307,8 +6549,8 @@
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c04677/asset/images/medium/cs6c04677_0001.gif",
   "ab_full": true,
   "score": 10.8,
-  "search_n": 1,
-  "search_tried": "2026-10-25",
+  "search_n": 2,
+  "search_tried": "2026-12-07",
   "search_v": 3
  },
  {

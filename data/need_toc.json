@@ -1,5 +1,65 @@
 [
 {
+"doi": "10.1021/jacs.6c16859",
+"j": "J. Am. Chem. Soc.",
+"t": "Reconciling the Suzuki-Miyaura Selectivity “Anomaly” in Pd-Catalyzed Cross-Couplings",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c21160",
+"j": "J. Am. Chem. Soc.",
+"t": "Enantioselective Total Synthesis of (+)-GB22 Enabled by Skeletal Editing",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie-26-24722",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Iterative Si–H Functionalization: Programmable Access to Diverse Organosilanes",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie-26-23723",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Enantioselective Methyl C−H Trifluoroethylation With Trifluoromethyl Triftosylhydrazones",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.2559656",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Base‐Free Copper‐Catalyzed Regiodivergent Silaboration of Acyclic Dienes: Enantioselective Synthesis of Allylic 1,4‐Dimetalloids",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.1296422",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Nonheme Fe Enzyme‐Catalyzed Enantioselective and Re‐giodivergent C(sp 3 )─H Amidation: Biocatalytic Asymmetric Synthesis of 1,2‐ and 1,3‐Diamine Derivatives",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.6064280",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Isolable Phosphine Radical Cations Supported by N‐Heterocyclic Vinyl Scaffolds",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.1283810",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Electro–Organocatalytic SOMO Activation for Enantioselective Radical–Polar Crossover Reactions",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c21646",
+"j": "J. Am. Chem. Soc.",
+"t": "Concise Chemoenzymatic Total Synthesis of 14-Membered Cyclophane-Type Peptides",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.7117096",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Energy Transfer (EnT) Catalyzed [4+2] Cycloaddition of Non‐Symmetrical Dienes: From Mechanistic Anomaly to Fully Functional Reaction Pathway",
+"m": "2026-12"
+},
+{
 "doi": "10.1021/jacs.6c15449",
 "j": "J. Am. Chem. Soc.",
 "t": "Biocatalytic Asymmetric Radical Dearomatization of Electrophilic Heterocyclic and Non-Heterocyclic Arenes",
@@ -255,12 +315,6 @@
 "doi": "10.1002/anie.4735947",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Enantioselective Enyne Cyclization to Thermodynamically Favored Endocyclic Alkenes via a Rhodium‐Migration Relay",
-"m": "2026-11"
-},
-{
-"doi": "10.1021/jacs.6c19159",
-"j": "J. Am. Chem. Soc.",
-"t": "Enantioselective Radical Difunctionalization of Bicyclo[1.1.0]butanes via Carbonyl Catalysis: Access to Multisubstituted Cyclobutanes",
 "m": "2026-11"
 },
 {
