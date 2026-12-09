@@ -1,14 +1,92 @@
 [
 {
-"doi": "10.1021/jacs.6c16859",
+"doi": "10.1021/jacs.6c23398",
 "j": "J. Am. Chem. Soc.",
-"t": "Reconciling the Suzuki-Miyaura Selectivity “Anomaly” in Pd-Catalyzed Cross-Couplings",
+"t": "Facile Late-Stage Carboranylation of Tertiary Amines via a Photoinduced C–N to B–N Swap",
 "m": "2026-12"
 },
 {
-"doi": "10.1021/jacs.6c21160",
+"doi": "10.1002/anie.8212567",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Hydroxy Recognition Directs Dehydrative Epoxidation of Saccharides",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.2925916",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Chiral‐Hydrazide‐Ligand Promoted Copper‐Catalyzed Intramolecular Desymmetrization via C(sp 2 )‐C(sp 3 ) Coupling of Cyclohexanones",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08411",
+"j": "ACS Catal.",
+"t": "Photocatalytic Flavin-Mediated C−H Cyanation Alpha to Nitrogen in Amides",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08469",
+"j": "ACS Catal.",
+"t": "Stereoselective Dearomative [2π + 2σ] Cycloadditions of Indoles Enabled by Triplet-State Iminium Ion Reactivity",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.1466712",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Scalable Synthesis and Structural Diversification of Polythiophosphoramidate Dendrimers",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.3752284",
+"j": "Angew. Chem. Int. Ed.",
+"t": "A Glycosyltransferase From Digitalis purpurea Enables Efficient Synthesis of Bioactive Cardiac Deoxyglycosides",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.3996667",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Zwitterionic Alkylboron Reagents: Coulombic Interactions Enable C2‐Selective Radical Alkylation of Azaarenes",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.4977323",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Enantioconvergent C─N Coupling With Benzophenone Imines for the Synthesis of Primary α ‐Amino Amides",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.8956751",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Enantioselective C(sp 2 )─H Phosphonylation to Access P‐Stereogenic Compounds via Asymmetric Nickel‐Catalyzed Migratory Cross‐Coupling",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.9105102",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Templated on‐DNA Synthesis Using PNA‐Catalyst Conjugates: Improved Site Selectivity, Reaction Rates, and Yields",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie-26-25840",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Cooperative Catalysis‐Enabled Asymmetric Synthesis of Heterohelicenes Bearing Dual Helical and Axial Allene Chirality",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08000",
+"j": "ACS Catal.",
+"t": "Water-Induced Surface-Oxidation of Ruthenium Phosphides Accelerates the Cascade Hydrogenative Ring Opening of Furan Aldehydes via In Situ Metal−Acid Pairs",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c06847",
+"j": "ACS Catal.",
+"t": "Location Modulation of Rh1@POPs-PPh3 for Hydroformylation of Olefins",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c16859",
 "j": "J. Am. Chem. Soc.",
-"t": "Enantioselective Total Synthesis of (+)-GB22 Enabled by Skeletal Editing",
+"t": "Reconciling the Suzuki-Miyaura Selectivity “Anomaly” in Pd-Catalyzed Cross-Couplings",
 "m": "2026-12"
 },
 {
@@ -45,6 +123,18 @@
 "doi": "10.1002/anie.1283810",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Electro–Organocatalytic SOMO Activation for Enantioselective Radical–Polar Crossover Reactions",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c19455",
+"j": "J. Am. Chem. Soc.",
+"t": "Catalytic Deracemization of Phosphorus Stereocenters by Coordination-Gated Photochemical Reset",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08466",
+"j": "ACS Catal.",
+"t": "N-Heterocyclic Carbene Catalysis Enables Stereoselective and Oxidant-Controlled Chemodivergent Formal [10π + 4π] and [4π + 4π] Cycloadditions",
 "m": "2026-12"
 },
 {
@@ -216,12 +306,6 @@
 "m": "2026-11"
 },
 {
-"doi": "10.1021/jacs.6c19623",
-"j": "J. Am. Chem. Soc.",
-"t": "Co-Catalyzed Enantioselective Allylation of 3-Chlorooxindoles with 1,3-Dienes for the Construction of Oxindole Vicinal All-Carbon Quaternary Centers",
-"m": "2026-11"
-},
-{
 "doi": "10.1002/anie.2523020",
 "j": "Angew. Chem. Int. Ed.",
 "t": "A Mechanistic Rationale for Sodium‐Mediated Regiodivergent C–H Functionalisation of Naphthalene",
@@ -297,12 +381,6 @@
 "doi": "10.1021/jacs.6c19550",
 "j": "J. Am. Chem. Soc.",
 "t": "Catalytic Enantiodivergent Neophyl Rearrangement",
-"m": "2026-11"
-},
-{
-"doi": "10.1021/jacs.6c20756",
-"j": "J. Am. Chem. Soc.",
-"t": "Enantioconvergent N -Alkylation of Indoles with Alcohols Promoted by an Axially Chiral Iridacycle",
 "m": "2026-11"
 },
 {
