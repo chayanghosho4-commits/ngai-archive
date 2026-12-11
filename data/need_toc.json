@@ -1,5 +1,107 @@
 [
 {
+"doi": "10.1021/jacs.6c18087",
+"j": "J. Am. Chem. Soc.",
+"t": "Decoupling Stereoconvergence from Substrate Racemization: Pseudo -Dynamic Kinetic Resolution of Sulfinamides",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c14214",
+"j": "J. Am. Chem. Soc.",
+"t": "Steric Protection Enabled Air-Stable α-Amide/Ester Radicals: Concise Synthesis, Broad Scope and Luminescent Behavior",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.anie-26-23269",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Bi‐Catalyzed Coupling of C(sp 3 ) With Weakly Coordinating Triflate and Sulfonimide Anions",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.9542805",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Ligand Relay Catalysis (LRC) Enables Dynamic Kinetic Asymmetric Transformation (DyKAT) of Atropisomeric Biaryls",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie-26-23913",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Ligand‐Evolved Ni‐Catalyzed Enantioselective Si─H Arylation",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c16934",
+"j": "J. Am. Chem. Soc.",
+"t": "An Iridium Photoredox Cycle Fueled by a Rhodium H2–Splitting Cycle",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c17328",
+"j": "J. Am. Chem. Soc.",
+"t": "Substrate-Mediated Heme Reduction Drives Successive Methyl-to-Carboxyl Oxidation by a Distinctive Internal Cytochrome P450",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c18587",
+"j": "J. Am. Chem. Soc.",
+"t": "Fluorine-Enabled Photochemical Generation of Carbonyl Ylide 1,3-Dipoles",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c23039",
+"j": "J. Am. Chem. Soc.",
+"t": "Molybdenum-Catalyzed Enantioselective McMurry Deoxygenative Coupling of Carbonyl Compounds",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c14079",
+"j": "J. Am. Chem. Soc.",
+"t": "An Iron Porphyrin with a Biguanide Group in the 2nd Sphere Orchestrates C–C Bond Formation during the Reduction of both CO and CO2 via an Iron Porphyrin Acetyl ",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c13743",
+"j": "J. Am. Chem. Soc.",
+"t": "Nickel-Catalyzed Directed β-C(sp3)–H Activation for Alkane-to-Alkene Dehydrogenation",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c14586",
+"j": "J. Am. Chem. Soc.",
+"t": "Bioisostere Editing of Bicyclo[1.1.1]pentanes (BCPs) to Bicyclo[2.1.1]hexanes (BCHs) Enabled by the [4 + 1] Reaction of Vinyl BCPs and Carbon Monoxide",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.5668143",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Pharmacophore Scaffold‐Forming Three‐Fragment Double‐Click Assembly Enables Target‐Directed In Situ Synthesis of PHD2 Inhibitors",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.7958437",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Removable Anionic Recognition Enables Enantioselective 1,4‐Dearomative Phosphonation",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.6845671",
+"j": "Angew. Chem. Int. Ed.",
+"t": "A Phosphonium Ylide Based Photo‐Bioorthogonal Reaction Enables Triple‐Lock Turn‐On Labeling",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08385",
+"j": "ACS Catal.",
+"t": "Palladium-Catalyzed Asymmetric Kinetic Resolution of Trisubstituted Allenyl Acetates: Unified Access to Chiral S- and O-Functionalized Allenes Enabling Applicat",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c07130",
+"j": "ACS Catal.",
+"t": "Curvature-Driven Interfacial Water Reorganization Boosts Electrocatalytic Semi-Deuteration of Alkynes",
+"m": "2026-12"
+},
+{
 "doi": "10.1021/jacs.6c23398",
 "j": "J. Am. Chem. Soc.",
 "t": "Facile Late-Stage Carboranylation of Tertiary Amines via a Photoinduced C–N to B–N Swap",
@@ -27,6 +129,12 @@
 "doi": "10.1021/acscatal.6c08469",
 "j": "ACS Catal.",
 "t": "Stereoselective Dearomative [2π + 2σ] Cycloadditions of Indoles Enabled by Triplet-State Iminium Ion Reactivity",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c09695",
+"j": "ACS Catal.",
+"t": "[2.2]Benzoindenophane-Based Chiral Indenyl Rhodium(III)-Catalyzed Enantioselective Aziridination of Unactivated Alkenes",
 "m": "2026-12"
 },
 {
@@ -75,12 +183,6 @@
 "doi": "10.1021/acscatal.6c08000",
 "j": "ACS Catal.",
 "t": "Water-Induced Surface-Oxidation of Ruthenium Phosphides Accelerates the Cascade Hydrogenative Ring Opening of Furan Aldehydes via In Situ Metal−Acid Pairs",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/acscatal.6c06847",
-"j": "ACS Catal.",
-"t": "Location Modulation of Rh1@POPs-PPh3 for Hydroformylation of Olefins",
 "m": "2026-12"
 },
 {
@@ -264,12 +366,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1021/acscatal.6c06521",
-"j": "ACS Catal.",
-"t": "Borate-Enabled Phenoxyimine Cobalt-Catalyzed C(sp2)–C(sp3) Suzuki–Miyaura Cross-Coupling with (Hetero)Arylboroxine Nucleophiles",
-"m": "2026-12"
-},
-{
 "doi": "10.1021/acscatal.6c08231",
 "j": "ACS Catal.",
 "t": "Switchable Nickel-Catalyzed Asymmetric Annulations of 2-Vinylpyridines with 1-Bromo-2-naphthols: Temperature-Controlled Dearomative [2+1] Spiroannulation vs [3+",
@@ -279,12 +375,6 @@
 "doi": "10.1021/acscatal.6c07565",
 "j": "ACS Catal.",
 "t": "Dinuclear Gold-Photocatalyzed Atom-Transfer σ-Bond Metathesis and Sequential Heck-Type Coupling",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/acscatal.6c08553",
-"j": "ACS Catal.",
-"t": "Silylium-Ion-Promoted Regioselective Allylsilylation of Internal Alkynes as an Entry into Divergent Ring-Forming Reactions",
 "m": "2026-12"
 },
 {

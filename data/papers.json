@@ -1,5 +1,333 @@
 [
  {
+  "date": "2026-12-11",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Enantioselective Total Synthesis of Pentalenolactone A Methyl Ester",
+  "au": "Zi-An Zhang … Jie Wang",
+  "tag": "Total synthesis",
+  "ab": "Pentalenolactones are a structurally distinctive family of sesquiterpenoid natural products characterized by a densely functionalized angular triquinane framework and intriguing biological activities. Herein, we report a new skeletal reorganization strategy that converts an ortho-benzoquinone–alkyne precursor (8) into the angular tricyclic pentalenolactone core (7) in a single step. This transformation integrates an intramolecular [4 + 2] cycloaddition, a Cargill-type rearrangement, a retro-Dieckmann ring opening, and a vinylogous Dieckmann cyclization into one cascade, constructing three new rings and two new stereogenic centers with excellent diastereoselectivity. Using this strategy, the first asymmetric total synthesis of pentalenolactone A methyl ester (24) was accomplished in 15 longest linear steps from known phenol 13. This work highlights the potential of skeletal reorganization as a concise strategy for accessing complex polycyclic architectures.",
+  "doi": "10.1021/jacs.6c20665",
+  "ab_full": true,
+  "score": 18.3,
+  "img": "data/toc/10.1021_jacs.6c20665__search.gif",
+  "img_src": "https://pubs.acs.org/jacsat/article-abstract/103/21/6526/555350/Total-synthesis-of-pentalenolactone-E-methyl-ester?redirectedFrom=fulltext"
+ },
+ {
+  "date": "2026-12-11",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Decoupling Stereoconvergence from Substrate Racemization: Pseudo -Dynamic Kinetic Resolution of Sulfinamides",
+  "au": "Xi Zou … Bing Gao",
+  "tag": "Asymmetric catalysis",
+  "ab": "Chemical resolution provides a fundamental approach to converting racemic substrates to enantioenriched products. Kinetic resolution (KR) is constrained by a theoretical 50% yield limit, whereas dynamic kinetic resolution (DKR) overcomes this limitation by coupling in situ substrate racemization with selective stereoisomer transformations. Here we report a pseudo-dynamic kinetic resolution (pseudo-DKR) that achieves stereoconvergence without substrate self-racemization. In this process, an achiral catalyst diverts the kinetically disfavored substrate stereoisomer through a parallel substitution pathway to generate a structurally distinct intermediate. This intermediate remains compatible with the chiral catalytic pathway, allowing complete conversion of both substrate stereoisomers into the same enantioenriched product through interconnected catalytic cycles. The pseudo-DKR enables the transformation of a previously established KR sulfinyl transfer reaction into a stereoconvergent process with enhanced enantioselectivity while extending its scope to both alcohols and amines. These findings reveal an alternative pathway to resolution-based stereoconvergence that offers new insights into the design of related catalytic processes.",
+  "doi": "10.1021/jacs.6c18087",
+  "ab_full": true,
+  "score": 8.5,
+  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c18087/asset/images/medium/ja6c18087_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-11",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-11",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Steric Protection Enabled Air-Stable α-Amide/Ester Radicals: Concise Synthesis, Broad Scope and Luminescent Behavior",
+  "au": "Zenghui Li … Bin Rao",
+  "tag": "Radical chemistry",
+  "ab": "… α-Amide/ester radicals are ubiquitous intermediates to be further transformed in organic chemistry, while those stable enough under an air atmosphere are still underexplored. Herein, air-stable α-amide/ester radicals (A1 and E1) have been successfully achieved, featuring a congested configuration around the α-carbon of the amide/ester with two polychloroarene groups to kinetically protect the carbon radical center. That has been comprehensively verified by single-crystal analysis, DFT calculations of spin density distribution and SOMO energy, as well as control experiments. Over 20 examples from simple to complex alcohols and amines are readily synthesized in a concise step, demonstrating the broad tunability and structural versatility of such α-amide/ester radical systems. Furthermore, luminescence was observed in α-ester radicals bearing electron-donating substituents (methoxybenzene and carbazole). These radicals exhibit red emission (657–764 nm) with photoluminescence quantum yields (PLQYs) of 0.04–11.4%, offering an alternative to the prevalent triarylmethyl radical paradigm. By overcoming the stability challenge, this work presents a novel scaffold for air-stable radicals and facilitates the design of luminescent open-shell materials and related quantum materials.",
+  "doi": "10.1021/jacs.6c14214",
+  "ab_full": true,
+  "score": 5.7,
+  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c14214/asset/images/medium/ja6c14214_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-11",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-11",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Bi‐Catalyzed Coupling of C(sp 3 ) With Weakly Coordinating Triflate and Sulfonimide Anions",
+  "au": "Teresa Faber … Josep Cornella",
+  "tag": "Fluorine chemistry",
+  "ab": "In this article we report on the ability of bismuth to catalyze the coupling between C(sp 3 ) centers and weakly coordinating anions such as triflates and sulfonimides. The protocol uses cyclopropanols as nucleophiles, which, upon –C cleavage, forge a Bi III homoenolate. Oxidation of these intermediates with 1‐fluoro‐2,4,6‐trimethylpyridinium triflate (NFTPT) or N ‐fluorobenzenesulfonimide (NFSI) delivers the C(sp 3 )–OTf or C(sp 3 )–NSI, respectively, in high yields (as judged by NMR or isolated yields, respectively). The protocol is characterized by the nucleofugality of Bi III in catalysis, which manifests the unique redox behavior of Bi.",
+  "doi": "10.1002/anie.anie-26-23269",
+  "ab_full": true,
+  "score": 3.0,
+  "img": "https://imgs.search.brave.com/QlDvTH9Y6U309RsJggHWPsnw0qXTC3BVcWn_GKjkwi0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvNTgxM2Jj/MjUtZGE4OS00YWE5/LThkYjUtZDdlNDUw/ZTZmNGMyL2FuaWU3/NTk3NS1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.anie-26-23269"
+ },
+ {
+  "date": "2026-12-11",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Ligand Relay Catalysis (LRC) Enables Dynamic Kinetic Asymmetric Transformation (DyKAT) of Atropisomeric Biaryls",
+  "au": "Kun Wang … Can Zhu",
+  "tag": "Asymmetric catalysis",
+  "ab": "Dynamic kinetic asymmetric transformation (DyKAT) of atropisomeric heterobiaryls features high efficiency, directly starting from racemic mixtures and offering a theoretical yield of 100%. However, conventional DyKAT is not applicable to atropisomeric biaryls, due to the problematic epimerization in the crowded six‐membered metallacycle bearing a multidentate chiral ligand. Herein, we employed the key ligand relay catalysis (LRC) strategy to address this issue by utilizing a chiral phosphine ligand together with an achiral triarylphosphine (PAr 3 ), thereby developing the palladium‐catalyzed DyKAT of racemic atropisomeric biaryls with arylboronic acids. The achiral ligand promotes ligand exchange, forming a six‐membered palladacycle with a lower rotational barrier, which facilitates rapid atropisomeric epimerization and thus enables DyKAT. Mechanistic studies support a pathway wherein oxidative addition occurs nonselectively, followed by PAr 3 ‐mediated epimerization and enantioselective arylation. The robustness nature of the LRC strategy for the DyKAT reaction is reflected by a broad range of electron‐deficient and electron‐rich arylboronic acids as well as various biaryl electrophiles.",
+  "doi": "10.1002/anie.9542805",
+  "ab_full": true,
+  "score": 8.6,
+  "img": "https://imgs.search.brave.com/tlbdg6Xz99PmcnQv5vXgYl_oVH3_SmJ0veh1cRpOCzc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvZjc3YzYy/MzUtZGNlOS00NDJh/LWFmODEtMDM3NjRh/ZDU2ZjFmL2FuaWU3/NjE1NC1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9542805"
+ },
+ {
+  "date": "2026-12-11",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Ligand‐Evolved Ni‐Catalyzed Enantioselective Si─H Arylation",
+  "au": "Qing Deng … Chuan He",
+  "tag": "Asymmetric catalysis",
+  "ab": "Silicon–carbon bond formation lies at the heart of organosilicon chemistry, enabling the structural diversity that underpins silicon‐containing synthetic intermediates, pharmaceuticals, and functional materials. However, despite the maturity of carbon–carbon cross‐coupling, catalytic sila‐cross‐coupling remains comparatively underdeveloped, particularly in an asymmetric manifold. Here we report a nickel‐catalyzed enantioselective Si─H arylation of dihydrosilanes with aryl iodides, enabled by an evolved phosphine‐oxazoline (PHOX) ligand. This nickel‐based system, refined through systematic ligand evolution that combines electronic modulation of the ligand backbone with steric tuning of the phosphine moiety, enables efficient stereocontrol under mild conditions, affording silicon‐stereogenic arylsilanes in high yields with up to 98:2 er, without requiring sterically demanding substituents on the silane substrate. Mechanistic studies indicate that the reaction proceeds via initial oxidative addition of the aryl iodide to nickel. The method accommodates a broad range of dihydrosilanes and functionalized aryl iodides, and the products can be readily transformed into chiral polycarbosilanes and circularly polarized luminescent materials.",
+  "doi": "10.1002/anie-26-23913",
+  "ab_full": true,
+  "score": 6.1,
+  "img": "https://imgs.search.brave.com/c-PQr0tX_axd_WrIb1ueoR_l0xzR1Vv1zKyAWK4tztw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvZjcwMThm/NTgtYjQ5Ny00YWJk/LTkxZjEtYzNiZTll/YzNhYWMwL2FuaWU3/NjAxOS1ncmEtMDAw/MS1tLmpwZw",
+  "img_src": "https://onlinelibrary.wiley.com/toc/15213773/0/0"
+ },
+ {
+  "date": "2026-12-11",
+  "j": "Nature Synthesis",
+  "t": "Building stable platinum catalysts through reticular control",
+  "au": "Yizhen Chen … Sen Zhang",
+  "tag": "Synthetic methodology",
+  "ab": "Abstract available at the publisher (DOI link).",
+  "doi": "10.1038/s44160-026-01235-w",
+  "ab_full": false,
+  "score": 3.0,
+  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44160-026-01235-w/MediaObjects/44160_2026_1235_Fig1_HTML.png"
+ },
+ {
+  "date": "2026-12-10",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Earth-Abundant Co/Fe Dual Catalysis Enables Stereodivergent Asymmetric One-Pot Sequential Hydrogenation of Conjugated Enones",
+  "au": "Pin-Ke Yu … Chun-Jiang Wang",
+  "tag": "Asymmetric catalysis",
+  "ab": "Bimetallic catalysis has emerged as a powerful strategy for addressing challenging synthetic transformations. Nevertheless, state-of-the-art bimetallic catalytic systems overwhelmingly rely on scarce precious metals, which always suffer from high cost and limited earth abundance. In sharp contrast, the development of robust, earth-abundant bimetallic catalysts based on first-row transition metals remains vastly underdeveloped, representing a compelling yet formidable goal in asymmetric homogeneous catalysis. Herein, we developed an earth-abundant bimetallic Co/Fe catalytic system that enables asymmetric one-pot sequential hydrogenation of readily accessible β-substituted conjugated enones. This cascade catalytic protocol allows streamlined access to structurally diverse chiral alcohols bearing 1,3-nonadjacent stereocenters with exceptional chemoselectivity and stereocontrol (up to 96% yield, &gt;20:1 dr, and &gt;99% ee). Remarkably, stereodivergent synthesis of all four stereoisomers of the target chiral alcohols is readily accomplished with high yields and stereoselectivities by rational tuning of the paired chiral catalyst combinations, thereby establishing an unprecedented paradigm for full stereodivergence in sequential hydrogenation. The synthetic robustness of this protocol is further validated by gram-scale experiments and diverse synthetic transformations, which offer facile and practical access to structurally valuable enantioenriched molecules. This protocol features excellent compatibility of earth-abundant bimetallic cobalt–iron catalysis, broad substrate generality, perfect stereoselective control, scalable synthetic capacity, and diversified postfunctionalization potential. This work advances the development of cost-effective stereoselective hydrogenation based on earth-abundant dual-transition-metal catalysis.",
+  "doi": "10.1021/jacs.6c22021",
+  "ab_full": true,
+  "score": 11.3,
+  "img": "data/toc/10.1021_jacs.6c22021__search.png",
+  "img_src": "https://pubs.acs.org/jacsat/article-abstract/doi/10.1021/jacs.6c22021/5487973/Earth-Abundant-Co-Fe-Dual-Catalysis-Enables?redirectedFrom=fulltext"
+ },
+ {
+  "date": "2026-12-10",
+  "j": "J. Am. Chem. Soc.",
+  "t": "An Iridium Photoredox Cycle Fueled by a Rhodium H2–Splitting Cycle",
+  "au": "Alexander I. Alabugin … Jonas C. Peters",
+  "tag": "Photoredox",
+  "ab": "Hydrogen gas is an atom-economical alternative to the sacrificial reductants that typically sustain photoredox catalysis, but no general strategy exists for coupling H2 oxidation to photodriven electron transfer. We show that the strongly reducing electron-transfer photochemistry of fac-Ir(ppy)3 can be turned over with H2 as the terminal electron and proton source. This is enabled by a specific H2-activating cocatalyst, [RhI(py)4][BArF24], which furnishes acidic RhIII hydrides for proton-coupled reductions while productively cycling Ir through exergonic single-electron transfer. Employing both metals, H2, and blue light, aryl ketones are reduced to dimerized pinacol products via ketyl radical intermediates. The net H2-consuming C–C coupling of acetophenone, though thermodynamically uphill in the ground state, is competitive with simple ketone photohydrogenation, and proceeds without protic buffers, Lewis acids, additional ligands, or ion-pairing salts. Thermochemical calculations of the Rh(py)4 hydride speciation and broken-symmetry DFT modeling of H2 cleavage by a RhII metalloradical pair clarify how this tandem cycle operates. The Rh/Ir system is a rare example of a photoredox catalyst being recharged by a second, distinct metal cocatalyst rather than by a sacrificial organic reagent.",
+  "doi": "10.1021/jacs.6c16934",
+  "ab_full": true,
+  "score": 6.5,
+  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c16934/asset/images/medium/ja6c16934_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-11",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-10",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Substrate-Mediated Heme Reduction Drives Successive Methyl-to-Carboxyl Oxidation by a Distinctive Internal Cytochrome P450",
+  "au": "Heiner G. Weddeling … Robin Teufel",
+  "tag": "Natural products",
+  "ab": "The cytotoxic and antibiotic bacterial aromatic polyketides of the rubromycin family feature an extended polycyclic backbone and hallmark bisbenzannulated [5,6]-spiroketal pharmacophore. Their late-stage biosynthesis involves extensive redox tailoring, including the oxidation of a methyl group to the corresponding carboxylic acid, which is further enzymatically modified, e.g., via methylation or amidation, to yield the various mature rubromycins. Here, we show that this 6-electron oxidation relies on a distinct cytochrome P450−NADPH:quinone reductase (P450−QOR) pair that effectuates the oxidation via three consecutive hydroxylations. Mechanistic and structural investigation of both enzymes revealed that the QOR directly reduces the naphthoquinone moiety of the rubromycin backbone, as also evidenced by the protein structure in complex with NADP+ and its native substrate. Remarkably, the reduced substrate then serves as an essential electron donor to drive P450 oxygenation chemistry─thus showcasing a novel strategy for heme reduction and dioxygen (O2) activation in P450 catalysis. Moreover, structural investigation of the P450 combined with molecular docking imparted first insights into the intricate underlying catalysis that─in addition to the substrate hydroquinone─also depends on reduced ferredoxin as electron donor to facilitate the full 6-electron oxidation. This study uncovers the first “internal” P450 utilizing its substrate as a mandatory electron donor, a strategy that is likely more widespread in natural product biosynthesis.",
+  "doi": "10.1021/jacs.6c17328",
+  "ab_full": true,
+  "score": 1.4,
+  "img": "https://imgs.search.brave.com/5ojxxXohzLetAXjDmU6GJdNslW2d885YfucZqkiYaTI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9q/YWNzYXQvcGFwLzEw/LjEwMjFfamFjcy42/YzE3MzI4LzEvbV9q/YTZjMTczMjhfMDAw/NC5zdmc_RXhwaXJl/cz0xNzk5OTI2NTM2/JlNpZ25hdHVyZT1r/c353M1BZV3NROGRu/M3ppb3Vsa3JsVXlq/SWYzNlZYOTVObmZp/SnFBdlhhRTFFTG1j/SWVJUFR1WW9jMDB3/TEpTWXlhRTNMeUhB/TFR-c00xR3o5RzVy/NWNJY2wwTzhudjlJ/c0FoTmxVempqS3ll/S2E2blg4N3dxVmdu/WjlSOG9VbDY2aDJo/ZHhxQzhJcmx3QWgx/Y2pMVnBXbzRxLTg2/ek5tc0NwWG1na0x0/c0JSdXQwM2U1Smxw/MkloNXl-azBJajV0/QkVQY0t1Z3FZY2FT/T3phOTZYTUZmeXlt/MVpPRnBGMi1DSTFl/QVFHVTZOcGxEYTVY/QzdNUndNUzNvMk5B/NFVITFZiMk5WT0Jl/OFhFSTJMTFcxem03/N215Wnp5ZjFCTHkw/RWt4cmk5WWtxamdG/c3E3WjF0TE92azkt/MURObXNwVGdJQmpy/ZGxOdDA1SnFBMy1v/VFBsbVFfXyZLZXkt/UGFpci1JZD1BUEtB/SUU1RzVDUkRLNlJE/M1BHQQ",
+  "img_src": "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c17328/5488003/Substrate-Mediated-Heme-Reduction-Drives"
+ },
+ {
+  "date": "2026-12-10",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Fluorine-Enabled Photochemical Generation of Carbonyl Ylide 1,3-Dipoles",
+  "au": "Abhilash Pedada … Johannes M. Wahl",
+  "tag": "Cycloaddition",
+  "ab": "The photochemistry of carbonyl compounds underpins a wide range of modern synthetic transformations. However, photoinduced rearrangements, despite their unique potential for skeletal reorganization, remain conspicuously underexplored. Here, we show that fluorine can be used to divert these reactions from established photochemical pathways, enabling the photocyclization of 2-vinyltrifluoroacetophenones to isochromenes. Mechanistic investigations combining experimental, spectroscopic and computational approaches suggest an unusual singlet excited state pathway involving initial cyclization followed by skeletal rearrangement to form carbonyl ylide 1,3-dipoles. These intermediates undergo a final 1,4-proton transfer to give isochromenes. The pronounced increase in polarity upon formation of the carbonyl ylide intermediate, together with its relatively long lifetime, allows interception by electron-deficient dipolarophiles through (3 + 2) cycloadditions. The high efficiency and selectivity of these cycloadditions, combined with their tolerance of water and oxygen, make them promising candidates for photoclick chemistry.",
+  "doi": "10.1021/jacs.6c18587",
+  "ab_full": true,
+  "score": 8.1,
+  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c18587/asset/images/medium/ja6c18587_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-11",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-10",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Molybdenum-Catalyzed Enantioselective McMurry Deoxygenative Coupling of Carbonyl Compounds",
+  "au": "Li-Ya Cao … Chun-Xiang Zhuo",
+  "tag": "Asymmetric catalysis",
+  "ab": "The McMurry reaction constitutes a cornerstone method for the deoxygenative coupling of carbonyl compounds to construct diverse alkenes with unique efficacy for assembling sterically hindered or strained alkenes. Despite considerable progress in the catalytic McMurry reaction, the catalytic enantioselective variant of this transformative reaction has remained elusive. This limitation primarily stems from the formidable challenges in precisely governing stereochemical outcomes during C═C bond formation while maintaining robust catalytic turnover. Herein, we disclose a molybdenum catalyzed (asymmetric) desymmetrizing McMurry deoxygenative coupling of carbonyl compounds. Harnessing a Cp*Mo-catalyst, the desymmetrizing deoxygenative coupling of 1,3-dicarbonyl substrates proceeds efficiently, delivering a wide spectrum of bicyclic and polycyclic scaffolds embedded with quaternary carbon centers. Furthermore, leveraging a chiral salen-Mo catalyst enables the asymmetric desymmetrizing McMurry deoxygenative coupling of prochiral 1,3-diketone substrates, furnishing enone products bearing chiral quaternary carbon centers with generally high yields and enantioselectivities. This asymmetric molybdenum catalytic strategy not only establishes the first example of the catalytic enantioselective McMurry reaction but also unlocks a new avenue for the synthetic application of chiral salen-Mo complexes in asymmetric catalysis.",
+  "doi": "10.1021/jacs.6c23039",
+  "ab_full": true,
+  "score": 13.2,
+  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c23039/asset/images/medium/ja6c23039_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-11",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-10",
+  "j": "J. Am. Chem. Soc.",
+  "t": "π-Interaction-Guided Tuning of Ferrocene Redox Mediators for Shono-Type Allylation of N -Aryl Amines",
+  "au": "Yahui Guo … Joseph Derosa",
+  "tag": "Fluorine chemistry",
+  "ab": "The development of Shono-type oxidation of N-aryl amines is challenged by oxidative instability under direct electrolysis. We demonstrate that electron-transfer (ET)-based ferrocene (Fc) mediators enable Shono-type allylation using potassium allyl trifluoroborate. Computational analysis suggests that mediator–substrate π-interaction can influence electron transfer, leading to our evaluation of phenyl-appended Fc (FcPh). We find that FcPh produces substrate-dependent changes in reaction efficiency despite a minimal potential difference of 20 mV relative to Fc. Qualitative DFT supports competing “out-of-cage” and preassociated “in-cage” SET pathways, while nonaromatic Fc control and aromatic cosolvent studies support a contribution from substrate–mediator π-interactions. These results highlight mediator-based π-interactions as a complementary strategy for tuning Fc-based redox mediators.",
+  "doi": "10.1021/jacs.6c19114",
+  "ab_full": true,
+  "score": 2.1,
+  "img": "data/toc/10.1021_jacs.6c19114__search.png",
+  "img_src": "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c19114/5488117/Interaction-Guided-Tuning-of-Ferrocene-Redox"
+ },
+ {
+  "date": "2026-12-10",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Engineering Hemoprotein Nitrene Transferases for Asymmetric Aminative Semipinacol Rearrangement",
+  "au": "Zi-Qi Li … Frances H. Arnold",
+  "tag": "Asymmetric catalysis",
+  "ab": "Semipinacol rearrangements provide a powerful strategy for the construction of all-carbon quaternary stereocenters through concerted C–C bond cleavage and formation. While electrophile-induced semipinacol rearrangements have enabled highly enantioselective access to β-functionalized carbonyl compounds, no asymmetric aminative semipinacol rearrangement has been established to date. Here, we report the directed evolution of a protoglobin nitrene transferase that enables asymmetric aminative semipinacol rearrangements in whole E. coli cells, a previously unknown biocatalytic function. Using simple hydroxylamine hydrochloride as the nitrogen source, this method provides direct access to unprotected β-amino ketones bearing all-carbon quaternary stereocenters in up to 93% yield and 98.5:1.5 er with water as the only byproduct. Computational studies support an aziridination/1,2-migration cascade initiated by biocatalytic NH nitrene transfer, revealing a mechanistically viable approach to asymmetric aminative semipinacol rearrangement.",
+  "doi": "10.1021/jacs.6c16838",
+  "ab_full": true,
+  "score": 11.3,
+  "img": "data/toc/10.1021_jacs.6c16838__search.png",
+  "img_src": "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c16838/5488126/Engineering-Hemoprotein-Nitrene-Transferases-for"
+ },
+ {
+  "date": "2026-12-10",
+  "j": "J. Am. Chem. Soc.",
+  "t": "An Iron Porphyrin with a Biguanide Group in the 2nd Sphere Orchestrates C–C Bond Formation during the Reduction of both CO and CO2 via an Iron Porphyrin Acetyl Intermediate",
+  "au": "Soumili Ghosh … Abhishek Dey",
+  "tag": "Synthetic methodology",
+  "ab": "Formation of small organic molecules having C–C bonds via direct reduction of CO2 is an important challenge as it removes a greenhouse gas and allows access to energy-rich fuels as well as bulk chemicals for synthesis. Iron porphyrins are efficient catalysts for the reduction of CO2, and the synthetic amenability of porphyrins has allowed inclusion of second-sphere effects which have allowed unprecedented selectivity in CO2 reduction from a single ligand system. However, monometallic iron porphyrins generally do not yield products with C–C bonds as the iron center can only hold one molecule of CO2. An iron porphyrin with distal biguanide in the second sphere is found to reduce CO as well as CO2 to CH3COOH and allows direct synthesis of acetamides. The reaction mechanism investigated with in situ spectroscopy as well as via chemical synthesis indicates that CO2 is first reduced to CO, which is partly dissociated and partly reduced to Fe-CH3 species. CO is then inserted into the Fe-CH3 bond, resulting in an Fe-COCH3 species in a fashion similar to that observed in the active site of carbon monoxide dehydrogenase/acetyl-CoA synthase enzyme. This acetyl intermediate, observed in situ during CO2 reduction, is chemically synthesized via CO insertion into an Fe-CH3 species and characterized using a series of spectroscopic techniques. Nucleophilic attack on the carbonyl center by water and amines releases acetic acid and acetamide, respectively. Density functional theory calculations indicate that the biguanide group stabilizes the transition state involved in CO insertion into the Fe-CH3 bond by hydrogen bonding.",
+  "doi": "10.1021/jacs.6c14079",
+  "ab_full": true,
+  "score": -1.6,
+  "img": "https://imgs.search.brave.com/ChFBFNenwzlu5kjqjbnIJt7W2JwUY_20_y-bKU9j1Ys/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9q/YWNzYXQvcGFwLzEw/LjEwMjFfamFjcy42/YzE0MDc5LzEvbV9q/YTZjMTQwNzlfMDAx/NS5zdmc_RXhwaXJl/cz0xNzk5OTc3NjM4/JlNpZ25hdHVyZT1C/WmJQQk4yQ1pQanlT/d0tQZldGM35KZ1Jv/aUZVc3lZWUV5MFJy/VG5DVzUzb2F6bTVj/N0hWSk1GNnktVjU5/emhIWEl5UTJvMHI4/RGN5S35yYWJjMUNs/R2VNb1I0LVRSRmdM/QTY0eUx-M3dLS1M5/YUtlbDNORW0xUGpl/ZlVKS3JqMjhic3Jt/SzVPcUhuQmcwa0Ja/cWNVRDh4TFlaeEww/TmF4dUpTRHBLMTdo/ZEd3MkRkUmtSMWtM/dWdFcHFZWjd3Q2JH/MzJWelBrS0U5N2dH/TkExbUdMSlFreXNI/YjZ6ckc2bDNHM21v/TGx5cnY0T0hEMFY1/NEdURXVtRWtIckJM/Q1hLU3ptZ3pEYnQx/LUJkdWpjQ3dSS2tt/R1NvVWl4U3o2aURK/WHdYUmMyLVZ0T1Ew/RkNXS2QxamRGbWZB/T1RYVkxseDY4WEZn/SjJZakhSRmg3aX5s/OHVkM1FfXyZLZXkt/UGFpci1JZD1BUEtB/SUU1RzVDUkRLNlJE/M1BHQQ",
+  "img_src": "https://pubs.acs.org/jacsat/article-abstract/doi/10.1021/jacs.6c14079/5488203/An-Iron-Porphyrin-with-a-Biguanide-Group-in-the?redirectedFrom=fulltext"
+ },
+ {
+  "date": "2026-12-10",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Nickel-Catalyzed Directed β-C(sp3)–H Activation for Alkane-to-Alkene Dehydrogenation",
+  "au": "Erwan Brunard … Joanna Wencel-Delord",
+  "tag": "C–H functionalization",
+  "ab": "Direct dehydrogenation of saturated amides offers an atom-economical entry to α,β-unsaturated carbonyl derivatives, yet catalytic approaches typically rely on precious metals, strong oxidants, or enolate-based manifolds. Translating such processes to nickel catalysis is particularly challenging because controlled alkene formation from Ni–alkyl intermediates is hampered by the reluctance of nickel complexes to undergo productive β-hydride elimination. Here we report a nickel-catalyzed, diastereoselective desaturation of amides enabled by directed β-C(sp3)–H activation. Using an 8-aminoquinoline auxiliary, Ni(OTf)2/PPh3, tBuOLi, and an aryl iodide oxidant, a broad range of aryl, alkyl, fatty-acid-derived, β-tertiary, and complex amide substrates are converted to α,β-unsaturated amides in good to excellent yields and with complete diastereocontrol. Mechanistic studies, including deuterium-labeling, kinetic isotope effect measurements, radical-trapping experiments, stoichiometric reactions, and DFT calculations, support an irreversible σ-bond-metathesis-type C–H activation followed by oxidation-induced elimination through a predominant Ni(II)/Ni(IV) manifold. This strategy bypasses classical β-hydride elimination and expands the reactivity landscape of nickel-catalyzed C(sp3)–H functionalization.",
+  "doi": "10.1021/jacs.6c13743",
+  "ab_full": true,
+  "score": 10.3,
+  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c13743/asset/images/medium/ja6c13743_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-11",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-10",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Bioisostere Editing of Bicyclo[1.1.1]pentanes (BCPs) to Bicyclo[2.1.1]hexanes (BCHs) Enabled by the [4 + 1] Reaction of Vinyl BCPs and Carbon Monoxide",
+  "au": "Bing-Wen Li … Zhi-Xiang Yu",
+  "tag": "Skeletal editing",
+  "ab": "Developing methods to synthesize bioisosteres mimicking substituted benzene rings is revolutionizing drug discovery. Many bioisosteres such as bicyclo[1.1.1]pentanes (BCPs) and bicyclo[2.1.1]hexanes (BCHs) have been developed, but methods to synthesize these bioisosteres are limited. Vinyl bicyclo[1.1.1]pentanes (vinyl BCPs) and vinyl bicyclo[2.1.1]hexanones (vinyl BCHones) can be regarded as bioisosteres of di- and trisubstituted benzenes. Although vinyl BCPs can be readily synthesized, the synthesis of vinyl BCHones remains challenging. We therefore proposed a skeletal editing strategy to convert vinyl BCPs into vinyl BCHones via a Rh-catalyzed [4 + 1] reaction of vinyl BCPs with CO. The key to the success of this skeletal editing is that the vinyl group in vinyl BCPs facilitates C–C cleavage of the four-membered ring in the BCP moiety, thereby enabling carbonyl insertion. This reaction has a broad scope, and many functionalized BCHones can be reached. The mechanism of this [4 + 1] reaction has been investigated by DFT calculations.",
+  "doi": "10.1021/jacs.6c14586",
+  "ab_full": true,
+  "score": 12.8,
+  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c14586/asset/images/medium/ja6c14586_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-11",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-10",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Pharmacophore Scaffold‐Forming Three‐Fragment Double‐Click Assembly Enables Target‐Directed In Situ Synthesis of PHD2 Inhibitors",
+  "au": "Yue Wu … Xiaojin Zhang",
+  "tag": "Fluorine chemistry",
+  "ab": "Target‐directed in situ synthesis and direct‐to‐biology approaches have emerged as complementary strategies to accelerate ligand discovery by enabling the efficient generation and evaluation of bioactive molecules. Current approaches are, however, largely limited to linking pharmacophores through a single ligation reaction, restricting molecular complexity and scaffold diversity. Here, we report target‐directed in situ synthesis involving a pharmacophore scaffold‐forming three‐fragment double‐click assembly strategy that enables construction of Fe(II)‐chelating pharmacophore scaffolds for inhibition of the human oxygenase PHD2. This strategy combines sulfur(VI) fluoride exchange and click‐like diazaborine‐forming reactions to assemble a boron‐containing Fe(II)‐chelating scaffold pharmacophore, enabling the efficient discovery of potent PHD2 inhibitors. This work advances target‐directed in situ synthesis from pharmacophore‐linking to pharmacophore‐scaffold formation, providing a new approach to accelerated ligand discovery.",
+  "doi": "10.1002/anie.5668143",
+  "ab_full": true,
+  "score": 4.7,
+  "img": "https://imgs.search.brave.com/X9jpRj99-DvPSibHNn9dGBExqLciX79oXecUM7UpXG8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvMWFkMzU2/YTAtOGQ4Zi00NmNl/LWJjYjQtNDFiMWZi/MWZlZTc1L2FuaWU3/NjAzOC1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.5668143"
+ },
+ {
+  "date": "2026-12-10",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Removable Anionic Recognition Enables Enantioselective 1,4‐Dearomative Phosphonation",
+  "au": "Juno Im … Eun Jeong Yoo",
+  "tag": "Asymmetric catalysis",
+  "ab": "Anion‐binding catalysis controls stereochemistry near catalyst‐bound ion pairs, making stereocontrol at spatially separated sites challenging. Here we report the enantioselective 1,4‐dearomative phosphonation of activated quinolines enabled by a removable anionic recognition element. The chiral thiourea catalyst recognizes the tethered anion to control enantiofacial selectivity during C─P bond formation. Subsequent removal of the tether in the same pot furnishes C4‐phosphonated tetrahydroquinolines. The reaction accommodates diverse quinoline substitution patterns and symmetrical, cyclic, and unsymmetrical silyl phosphites, affording products with up to 95% ee. Unsymmetrical silyl phosphites afford mixtures of diastereomers with high stereoselectivity at C4. A C3‐substituted substrate reacts with high diastereo‐ and enantioselectivity. Control experiments show that C4 addition predominates in the absence of the thiourea catalyst, and calculations of the uncatalyzed pathway indicate a modest kinetic preference for C4 addition. Nonlinear‐effect analysis reveals an essentially linear relationship between catalyst and product ee, and 1 H NMR titration supports catalyst–substrate association. Calculations of the catalyzed pathway suggest that thiourea–anion binding and secondary noncovalent contacts orient the quinolinium framework to favor attack on one face at C4. Thus, a removable anionic recognition element can translate local anion binding into stereocontrol beyond the recognition site.",
+  "doi": "10.1002/anie.7958437",
+  "ab_full": true,
+  "score": 6.8,
+  "img": "https://imgs.search.brave.com/tRJFnZOZyc6t3Dd4nXwIKySK6QuvxfZBL5qsfdB0QVQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvMTY4YjZk/NWQtZjU5NS00N2Vl/LTg0NGUtNzc5M2Jm/ZTkyNDBkL2FuaWU3/NjE2Mi1ncmEtMDAw/MS1tLmpwZw",
+  "img_src": "https://onlinelibrary.wiley.com/toc/15213773/0/0"
+ },
+ {
+  "date": "2026-12-10",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "A Phosphonium Ylide Based Photo‐Bioorthogonal Reaction Enables Triple‐Lock Turn‐On Labeling",
+  "au": "Xi Lin … Jie Feng",
+  "tag": "Fluorine chemistry",
+  "ab": "Bioorthogonal chemistry has revolutionized chemists’ ability to manipulate complex biological systems. However, developing bioorthogonal reaction platforms that offer spatiotemporal precision and minimum background interference remains a formidable challenge. Herein, we report a phosphonium ylide based molecular recombination reaction (PyMR) paradigm, which affords stable phosphonium ylide‐bearing pyrrol‐2‐one. PyMR proceeds under catalyst‐free, photo‐promoted conditions with broad substrate scope, and rapid kinetics. Tandem ethylation following PyMR enables the formation of aggregation‐induced emission (AIE)‐type product 4c for turn‐on fluorescence labeling and imaging in cells or zebrafish embryos under the experimentally evaluated conditions. The PyMR/ethylation/AIE triple‐lock strategy not only expands the fundamental toolkit with a new class of phosphonium ylide chemistry but also establishes a programmable assembly‐trigger platform for designing high signal‐to‐background probes, endpoint biological visualization processes and in situ functional molecule synthesis in living organisms.",
+  "doi": "10.1002/anie.6845671",
+  "ab_full": true,
+  "score": -5.7,
+  "img": "https://imgs.search.brave.com/I2PYdjZAbcMidX0PVoleW8ELY1Y46KnKGwvVmPoqW4s/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvOTJiM2M3/M2UtZjJhNS00MDNm/LTkyZGMtMTNiODRi/YmViOTkyL2FuaWU3/NjA4Ny1ncmEtMDAw/MS1tLmpwZw",
+  "img_src": "https://onlinelibrary.wiley.com/toc/15213773/0/0"
+ },
+ {
+  "date": "2026-12-10",
+  "j": "ACS Catal.",
+  "t": "Designing an Artificial Metalloenzyme for Re(I)-Catalyzed CO2 Photoreduction",
+  "au": "Pujan Ajmera … Tomislav Rovis",
+  "tag": "Photocatalysis",
+  "ab": "The conversion of CO2 into value-added chemicals using sunlight is a major goal in green chemistry. Here, we report the design and modulation of a Re(I)-based artificial metalloenzyme (ArM) for the photocatalytic reduction of CO2 to CO in aqueous solution. By incorporating a biotinylated Re(I)-phenanthroline catalyst into a tetrameric streptavidin scaffold, we achieve a significant enhancement in catalytic turnover compared to a free catalyst. Mutational screening at viable positions Ser112 and Lys121 revealed a range of catalytic activities, highlighting the tunability of the system. Through a combination of molecular dynamics simulations and experimental characterization, we demonstrate that the catalytic turnover number correlates strongly with the accessibility of CO2 to the catalyst's active site, a factor not considered in free solution catalyst design, and further computation reveals the variable activation of a bound CO2 among mutants. This work establishes a design principle for modulating Re(I)-based photocatalysis by leveraging the second coordination sphere of a protein scaffold to confer aqueous stability and control substrate access.",
+  "doi": "10.1021/acscatal.6c06588",
+  "ab_full": true,
+  "score": -3.8,
+  "img": "data/toc/10.1021_acscatal.6c06588__search.png",
+  "img_src": "https://pubs.acs.org/accacs"
+ },
+ {
+  "date": "2026-12-10",
+  "j": "ACS Catal.",
+  "t": "Palladium-Catalyzed Asymmetric Kinetic Resolution of Trisubstituted Allenyl Acetates: Unified Access to Chiral S- and O-Functionalized Allenes Enabling Application in Total Synthesis",
+  "au": "Hongtao Qi … Zhihui Shao",
+  "tag": "Total synthesis",
+  "ab": "Axially chiral α-thio- and α-oxy-functionalized allenes are versatile building blocks in synthetic and medicinal chemistry. However, a unified asymmetric catalytic platform accommodating both heteroatom classes remains elusive, with methods for accessing chiral α-allenyl sulfones largely underdeveloped. In this work, we report a palladium-catalyzed kinetic resolution (KR) of racemic trisubstituted allenyl acetates with diverse sulfur- and oxygen-centered nucleophiles. This unified strategy proceeds through highly regioselective C(sp3)−S and C(sp3)−O bond formations, furnishing axially chiral α-allenyl sulfones and ethers, alongside the recovered allenyl acetates, all with high enantioselectivities. Extending the protocol to disubstituted substrates triggered a substitution-pattern-driven mechanistic switch from KR to a dynamic kinetic asymmetric transformation (DyKAT) pathway. The synthetic utility of this methodology was demonstrated through diverse derivatizations, most notably an oxycycloaddition/stereospecific ring-opening hydrogenolysis sequence. Leveraging this allene-based approach as a conceptually distinct strategic entry, we accomplished the total or formal syntheses of (−)-boivinianin A, (−)-methylaristelegone A, a (+)-anti-dyslipidemia agent, and several other natural products.",
+  "doi": "10.1021/acscatal.6c08385",
+  "ab_full": true,
+  "score": 16.3,
+  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08385/asset/images/medium/cs6c08385_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-11",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-10",
+  "j": "ACS Catal.",
+  "t": "Curvature-Driven Interfacial Water Reorganization Boosts Electrocatalytic Semi-Deuteration of Alkynes",
+  "au": "Bei Zhang … Jianguo Wang",
+  "tag": "Synthetic methodology",
+  "ab": "Electrocatalytic semi-deuteration of alkynes using D2O as the deuterium source provides a promising approach for accessing to deuterated alkenes, yet its efficiency remains limited by sluggish interfacial D2O activation and competing deuterium evolution and over-deuteration pathways. We develop a curvature-engineered Pd nanotip catalyst (Pd NTs/NM) that enables selective semi-deuteration of alkynes by regulating interfacial water organization. The Pd NTs/NM catalyst achieves 96% conversion and 95% selectivity toward deuterated 4-vinylaniline under ambient conditions, while maintaining comparable performance in flow electrolysis and gram-scale synthesis. In situ ATR-SEIRAS and Raman spectroscopy demonstrated that the high-curvature nanotip interface dynamically reorganizes the adsorption and activation of interfacial D2O and regulates its H-bonding network toward more readily dissociable configurations (doubly H-bonded D2O, 2HB-D2O), thereby facilitating D* generation and transfer. The catalyst exhibits broad substrate compatibility toward terminal and internal alkynes and enables efficient semi-deuteration. This work establishes curvature-mediated interfacial water engineering as an effective strategy for controlling electrocatalytic isotope-transfer reactions beyond conventional electronic and compositional regulation.",
+  "doi": "10.1021/acscatal.6c07130",
+  "ab_full": true,
+  "score": 4.0,
+  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c07130/asset/images/medium/cs6c07130_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-11",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-10",
+  "j": "Nature Communications",
+  "t": "Triftosylhydrazones derived from α-Ketoesters as alternatives to α-diazo esters for enantioselective [2+1] cycloaddition",
+  "au": "Yongquan Ning … Xihe Bi",
+  "tag": "Asymmetric catalysis",
+  "ab": "While sulfonylhydrazones have emerged as safer and more operationally practical alternatives to diazo compounds in carbene-transfer chemistry, their utility as α-diazo ester surrogates in transition-metal-catalyzed asymmetric carbene transfer remains largely underexplored. Herein, we report the development of the asymmetric carbene-transfer synthetic platform enabled by α-ketoester-derived triftosylhydrazones. These bench-stable, readily activatable surrogates serve as competent and safer alternatives to traditional α-diazoesters in asymmetric [2 + 1] cycloadditions. By integrating the synthetic versatility of triftosylhydrazones with the high stereocontrol offered by chiral dirhodium catalysis, this system enables efficient, enantioselective carbene transfer toward three distinct classes of unsaturated coupling partners, including allenes, terminal alkynes, and methylene oxazolidinones. This strategy provides divergent access to a range of enantioenriched strained cyclic architectures, namely alkylidenecyclopropanes, cyclopropenes, and spirocyclopropyl oxazolidinones, with generally high enantiocontrol. The synthetic robustness and practicality of the protocol are further corroborated by gram-scale synthesis, late-stage functionalization of complex bioactive scaffolds, and stereoretentive downstream transformations. Density functional theory calculations elucidate the reaction mechanism and stereochemical origin of the high enantioselectivity observed in this asymmetric carbene-transfer process. While sulfonylhydrazones have emerged as safer and more operationally practical alternatives to diazo compounds in carbene-transfer chemistry, their utility as α-diazo ester surrogates in transition-metal catalyzed asymmetric carbene transfer remains largely underexplored. Herein, the authors report the development of an asymmetric carbene-transfer synthetic platform enabled by α-ketoester-derived triftosylhydrazones.",
+  "doi": "10.1038/s41467-026-79945-0",
+  "ab_full": true,
+  "score": 12.3,
+  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79945-0/MediaObjects/41467_2026_79945_Fig1_HTML.png"
+ },
+ {
   "date": "2026-12-09",
   "j": "J. Am. Chem. Soc.",
   "t": "Site-Resolved Decoding of Structure–Glycosylation Crosstalk",
@@ -36,8 +364,8 @@
   "ab_full": true,
   "score": 2.4,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c23398/asset/images/medium/ja6c23398_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-09",
+  "search_n": 2,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -63,9 +391,9 @@
   "doi": "10.1002/anie.2925916",
   "ab_full": true,
   "score": 8.3,
-  "img": null,
-  "search_n": 1,
-  "search_tried": "2026-12-09",
+  "img": "https://onlinelibrary.wiley.com/cms/asset/b9a153ad-30d9-4b54-ba7a-5ffbdbd53d4d/anie75943-gra-0001-m.png",
+  "search_n": 2,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -79,8 +407,8 @@
   "ab_full": true,
   "score": 12.8,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08411/asset/images/medium/cs6c08411_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-09",
+  "search_n": 2,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -94,8 +422,8 @@
   "ab_full": true,
   "score": 10.2,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08469/asset/images/medium/cs6c08469_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-09",
+  "search_n": 2,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -121,6 +449,33 @@
   "ab_full": true,
   "score": 1.6,
   "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79360-5/MediaObjects/41467_2026_79360_Fig1_HTML.png"
+ },
+ {
+  "date": "2026-12-09",
+  "j": "ACS Catal.",
+  "t": "[2.2]Benzoindenophane-Based Chiral Indenyl Rhodium(III)-Catalyzed Enantioselective Aziridination of Unactivated Alkenes",
+  "au": "Xiaofeng Tan … Jun Wang",
+  "tag": "Asymmetric catalysis",
+  "ab": "Aziridines are important in organic and medicinal chemistry. We reveal that [2.2]benzoindenophane-based chiral indenyl rhodium catalysts are highly effective for the enantioselective aziridination of unactivated alkenes with N-pivaloyloxy tosylamides, affording a wide range of chiral aziridine products in up to 99% yield with &gt;99% ee. Interestingly, substrates bearing a nucleophilic heteroatom at the γ- or δ-position gave five- or six-membered O- or N-heterocyclic products rather than aziridines. Notably, the reaction retained the same performance on a gram scale (2.9 g, 98% yield, 96% ee) even with a catalyst loading as low as 0.05 mol %, the lowest reported to date for this transformation. The aziridine products could be converted into useful chiral 2,3-dihydrobenzofuran or tryptamine derivatives in a single step via intra- or intermolecular ring-opening without loss of enantiopurity. Mechanistic studies indicate that the allylic rhodium species is not an intermediate in the aziridination reaction, and a plausible catalytic cycle is proposed. Moreover, a second-generation, more streamlined route has been developed to access our chiral indenyl rhodium catalysts. In this route, the key indanone intermediate was synthesized from [2.2]paracyclophane in only two steps and then resolved with a chiral semioxamazide.",
+  "doi": "10.1021/acscatal.6c09695",
+  "ab_full": true,
+  "score": 12.1,
+  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c09695/asset/images/medium/cs6c09695_0001.gif",
+  "search_n": 1,
+  "search_tried": "2026-12-11",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-09",
+  "j": "Nature Communications",
+  "t": "Rational design of photoredox-switchable chalcogen bonding for high-contrast solar windows",
+  "au": "Sungjun Lim … Tae-Hyuk Kwon",
+  "tag": "Photoredox",
+  "ab": "Chalcogen bonding (ChB) is emerging as a powerful noncovalent interaction due to its σ-hole effect. The positive charge on the pole of the chalcogen atom can be utilized in supramolecular chemistry, anion sensing, and organocatalysis. However, its various applications are limited due to the weak bonding strength and the challenge of creating macroscopic effects. Here, we develop push-pull type photoredox-switchable chalcogen bonding-dyes (ChB-dyes) incorporating oxygen, sulfur, or selenium atoms. These ChB-dyes can spatiotemporally modulate ChB strength through photoinduced redox reactions with iodine species (I − or I 3 − ). The mechanism of photoredox-switchable ChB is thoroughly investigated through spectroscopic and electrochemical methods. Among the ChB-dyes, the selenium-based ChB-dye shows the strongest on/off ChB property with brownish iodine species. Using this dye, we successfully develop photovoltachromic cells with a high contrast of 48% in the visible range (380–780 nm), without requiring a conventional electrochromic layer. This demonstrates their potential as smart solar windows and opens avenues for the application of ChB in materials science.",
+  "doi": "10.1038/s41467-026-79905-8",
+  "ab_full": true,
+  "score": -3.8,
+  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79905-8/MediaObjects/41467_2026_79905_Fig1_HTML.png"
  },
  {
   "date": "2026-12-08",
@@ -197,10 +552,8 @@
   "doi": "10.1002/anie.4977323",
   "ab_full": true,
   "score": 13.0,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/bb35afa6-ec65-4326-be17-6504ed4b57eb/anie76127-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-12-09",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/BJKweZmHq6O5vb-hxAfFi70TxoQA8jXr4ti01wMXqlE/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvYmIzNWFm/YTYtZWM2NS00MzI2/LWJlMTctNjUwNGVk/NGI1N2ViL2FuaWU3/NjEyNy1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://lifescience.net/entries/948973/enantioconvergent-cn-coupling-with-benzophenone-im"
  },
  {
   "date": "2026-12-08",
@@ -212,10 +565,8 @@
   "doi": "10.1002/anie.8956751",
   "ab_full": true,
   "score": 12.3,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/8f225701-ca0a-432a-9930-1714f85a9cba/anie76138-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-12-09",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/Uny-MPLe3cWdVVCgraUzt_D97_CXaYuwKIeUjyXFiyw/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvOGYyMjU3/MDEtY2EwYS00MzJh/LTk5MzAtMTcxNGY4/NWE5Y2JhL2FuaWU3/NjEzOC1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://lifescience.net/entries/948974/enantioselective-csp2h-phosphonylation-to-access-p"
  },
  {
   "date": "2026-12-08",
@@ -240,10 +591,8 @@
   "doi": "10.1002/anie-26-25840",
   "ab_full": true,
   "score": 10.3,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/d19e3e66-609d-4fcf-a4a8-033b381ee606/anie76084-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-12-09",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/Cuwr4TzTP-tQmZO1qowLnVyvO-ikq4wdj7c8xYAy964/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvZDE5ZTNl/NjYtNjA5ZC00ZmNm/LWE0YTgtMDMzYjM4/MWVlNjA2L2FuaWU3/NjA4NC1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://lifescience.net/entries/948984/cooperative-catalysisenabled-asymmetric-synthesis-"
  },
  {
   "date": "2026-12-08",
@@ -256,8 +605,8 @@
   "ab_full": true,
   "score": -0.2,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08000/asset/images/medium/cs6c08000_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-09",
+  "search_n": 2,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -270,10 +619,8 @@
   "doi": "10.1021/acscatal.6c06847",
   "ab_full": true,
   "score": -1.3,
-  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c06847/asset/images/medium/cs6c06847_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-09",
-  "search_v": 3
+  "img": "data/toc/10.1021_acscatal.6c06847__search.png",
+  "img_src": "https://pubs.acs.org/accacs/article-abstract/doi/10.1021/acscatal.6c06847/5482786/Location-Modulation-of-Rh1-POPs-PPh3-for?redirectedFrom=fulltext"
  },
  {
   "date": "2026-12-08",
@@ -334,8 +681,8 @@
   "ab_full": true,
   "score": 7.3,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c16859/asset/images/medium/ja6c16859_0001.gif",
-  "search_n": 2,
-  "search_tried": "2026-12-09",
+  "search_n": 3,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -375,8 +722,8 @@
   "ab_full": true,
   "score": 11.8,
   "img": "https://onlinelibrary.wiley.com/cms/asset/083f8a75-8b22-4fd6-a618-5b588a8414f8/anie76060-gra-0001-m.png",
-  "search_n": 2,
-  "search_tried": "2026-12-09",
+  "search_n": 3,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -389,10 +736,8 @@
   "doi": "10.1002/anie.2559656",
   "ab_full": true,
   "score": 11.5,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/eac24c7d-9037-4550-9054-ea859891927f/anie76081-gra-0001-m.png",
-  "search_n": 2,
-  "search_tried": "2026-12-09",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/-P_krAMIzLpp6YdamDlFmuqOkIdtRPu9XzpdKQko9lc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvZWFjMjRj/N2QtOTAzNy00NTUw/LTkwNTQtZWE4NTk4/OTE5MjdmL2FuaWU3/NjA4MS1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2559656"
  },
  {
   "date": "2026-12-07",
@@ -404,10 +749,8 @@
   "doi": "10.1002/anie.1296422",
   "ab_full": true,
   "score": 13.8,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/a10fc84f-2638-4db8-b400-ea00a8e67b1b/anie76076-gra-0001-m.png",
-  "search_n": 2,
-  "search_tried": "2026-12-09",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/yZoyNj7HHbUrIxl74yE_P3GQ8xZU957iDAz4SGDg09c/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvYTEwZmM4/NGYtMjYzOC00ZGI4/LWI0MDAtZWEwMGE4/ZTY3YjFiL2FuaWU3/NjA3Ni1ncmEtMDAw/MS1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1296422"
  },
  {
   "date": "2026-12-07",
@@ -432,10 +775,8 @@
   "doi": "10.1002/anie.1283810",
   "ab_full": true,
   "score": 11.2,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/369f7189-68f3-45a9-9e56-9a96af944c38/anie76032-gra-0001-m.png",
-  "search_n": 2,
-  "search_tried": "2026-12-09",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/G_-vn7dqu1ti8RXY-_IyWrfMmZTOx_BbUPv6C5057cs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvMTkyMjRi/NDktYmMxMi00MTg2/LWI3YTEtODFiMjkw/M2MxODZmL2FuaWU3/NjAzMi1maWctMDAw/Mi1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1283810"
  },
  {
   "date": "2026-12-07",
@@ -786,8 +1127,8 @@
   "ab_full": true,
   "score": 12.0,
   "img": null,
-  "search_n": 3,
-  "search_tried": "2026-12-09",
+  "search_n": 4,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -814,8 +1155,8 @@
   "ab_full": true,
   "score": 13.3,
   "img": null,
-  "search_n": 3,
-  "search_tried": "2026-12-09",
+  "search_n": 4,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -829,8 +1170,8 @@
   "ab_full": true,
   "score": 11.4,
   "img": null,
-  "search_n": 3,
-  "search_tried": "2026-12-09",
+  "search_n": 4,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -960,8 +1301,8 @@
   "ab_full": true,
   "score": 11.3,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c09390/asset/images/medium/cs6c09390_0001.gif",
-  "search_n": 3,
-  "search_tried": "2026-12-09",
+  "search_n": 4,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -974,10 +1315,8 @@
   "doi": "10.1021/acscatal.6c06521",
   "ab_full": true,
   "score": 10.7,
-  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c06521/asset/images/medium/cs6c06521_0001.gif",
-  "search_n": 3,
-  "search_tried": "2026-12-09",
-  "search_v": 3
+  "img": "data/toc/10.1021_acscatal.6c06521__search.png",
+  "img_src": "https://pubs.acs.org/accacs/latest-articles"
  },
  {
   "date": "2026-12-02",
@@ -1028,10 +1367,8 @@
   "doi": "10.1021/acscatal.6c08553",
   "ab_full": true,
   "score": 8.8,
-  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08553/asset/images/medium/cs6c08553_0001.gif",
-  "search_n": 4,
-  "search_tried": "2026-12-09",
-  "search_v": 3
+  "img": "data/toc/10.1021_acscatal.6c08553__search.png",
+  "img_src": "https://pubs.acs.org/accacs/latest-articles"
  },
  {
   "date": "2026-12-01",
@@ -1355,8 +1692,8 @@
   "ab_full": true,
   "score": 11.3,
   "img": "https://onlinelibrary.wiley.com/cms/asset/86689126-22fd-4d8d-8ce3-b6df32c70371/anie75849-gra-0001-m.png",
-  "search_n": 4,
-  "search_tried": "2026-12-09",
+  "search_n": 5,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -1370,8 +1707,8 @@
   "ab_full": true,
   "score": 10.3,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c19550/asset/images/medium/ja6c19550_0001.gif",
-  "search_n": 5,
-  "search_tried": "2026-12-09",
+  "search_n": 6,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -1566,8 +1903,8 @@
   "ab_full": true,
   "score": 8.7,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c07691/asset/images/medium/cs6c07691_0001.gif",
-  "search_n": 6,
-  "search_tried": "2026-12-09",
+  "search_n": 7,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
@@ -1658,8 +1995,8 @@
   "ab_full": true,
   "score": 17.8,
   "img": null,
-  "search_n": 6,
-  "search_tried": "2026-12-09",
+  "search_n": 7,
+  "search_tried": "2026-12-11",
   "search_v": 3
  },
  {
