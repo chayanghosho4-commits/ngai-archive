@@ -1,5 +1,77 @@
 [
 {
+"doi": "10.1021/jacs.6c21366",
+"j": "J. Am. Chem. Soc.",
+"t": "1,2,3-Trifunctionalization of Alkenes via a Palladium-Migrating Dyotropic Rearrangement",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c13360",
+"j": "J. Am. Chem. Soc.",
+"t": "Droplet Radiochemistry Transforms the Synthesis of 18F-Labeled Nucleosides",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c21223",
+"j": "J. Am. Chem. Soc.",
+"t": "Biocatalytic [3 + 2] Cycloadditions via Asymmetric DNA Catalysis",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c16938",
+"j": "J. Am. Chem. Soc.",
+"t": "Photochemical Clock for Photocatalysis: Engineering Excited States of Photocatalysts to Dictate Energy vs. Electron Transfer",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08395",
+"j": "ACS Catal.",
+"t": "Confined Iridium Catalysis Enables Nitrene-Mediated 1,4-Hydride Transfer for Nucleophilic β-C(sp3)−H Functionalization",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08573",
+"j": "ACS Catal.",
+"t": "Monofluoroalkylation with Chelating-Group-Bearing α-Fluorinated Tertiary Alkyl Bromides for the Construction of Fluorinated Quaternary Carbon Centers",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08980",
+"j": "ACS Catal.",
+"t": "Asymmetric Construction of Contiguous Carbon and Sulfur Stereocenters via Oxy-Sulfilimination of Alkenes under Photoredox and Copper Catalysis",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08883",
+"j": "ACS Catal.",
+"t": "A Unified Strategy to Access Enantioenriched α-Vinyl Aldehydes and Ketones Enabled by Nickel-Catalyzed Asymmetric Reductive Cross-Coupling",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08834",
+"j": "ACS Catal.",
+"t": "Designed Alkynyl Boranes for Rh-Catalyzed Desymmetric B−H Bond Insertion Reaction",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c20965",
+"j": "J. Am. Chem. Soc.",
+"t": "Skeletal Editing of Acyclic All-Carbon Quaternary Stereocenters via Nickel-Catalyzed Dyotropic Rearrangement",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c21012",
+"j": "J. Am. Chem. Soc.",
+"t": "Cage-Confined Enzyme-Mimetic Photocatalysis Enables Reaction-Network Editing for Enantioselective [4 + 2] Photocycloadditions",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c14282",
+"j": "J. Am. Chem. Soc.",
+"t": "Catalyst Enantiomer-Controlled Regioselective Thiocarbonylation of Saccharides by Isothiourea Organocatalysis",
+"m": "2026-12"
+},
+{
 "doi": "10.1021/jacs.6c18087",
 "j": "J. Am. Chem. Soc.",
 "t": "Decoupling Stereoconvergence from Substrate Racemization: Pseudo -Dynamic Kinetic Resolution of Sulfinamides",
@@ -42,12 +114,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1021/jacs.6c14079",
-"j": "J. Am. Chem. Soc.",
-"t": "An Iron Porphyrin with a Biguanide Group in the 2nd Sphere Orchestrates C–C Bond Formation during the Reduction of both CO and CO2 via an Iron Porphyrin Acetyl ",
-"m": "2026-12"
-},
-{
 "doi": "10.1021/jacs.6c13743",
 "j": "J. Am. Chem. Soc.",
 "t": "Nickel-Catalyzed Directed β-C(sp3)–H Activation for Alkane-to-Alkene Dehydrogenation",
@@ -69,12 +135,6 @@
 "doi": "10.1002/anie.7958437",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Removable Anionic Recognition Enables Enantioselective 1,4‐Dearomative Phosphonation",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie.6845671",
-"j": "Angew. Chem. Int. Ed.",
-"t": "A Phosphonium Ylide Based Photo‐Bioorthogonal Reaction Enables Triple‐Lock Turn‐On Labeling",
 "m": "2026-12"
 },
 {
@@ -162,12 +222,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1021/acscatal.6c08000",
-"j": "ACS Catal.",
-"t": "Water-Induced Surface-Oxidation of Ruthenium Phosphides Accelerates the Cascade Hydrogenative Ring Opening of Furan Aldehydes via In Situ Metal−Acid Pairs",
-"m": "2026-12"
-},
-{
 "doi": "10.1021/jacs.6c16859",
 "j": "J. Am. Chem. Soc.",
 "t": "Reconciling the Suzuki-Miyaura Selectivity “Anomaly” in Pd-Catalyzed Cross-Couplings",
@@ -177,12 +231,6 @@
 "doi": "10.1002/anie-26-24722",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Iterative Si–H Functionalization: Programmable Access to Diverse Organosilanes",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie-26-23723",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Enantioselective Methyl C−H Trifluoroethylation With Trifluoromethyl Triftosylhydrazones",
 "m": "2026-12"
 },
 {
@@ -444,12 +492,6 @@
 "m": "2026-11"
 },
 {
-"doi": "10.1002/anie.3721194",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Overriding Polarity Mismatch in Radical Difunctionalization of 1,3‐Dienes",
-"m": "2026-11"
-},
-{
 "doi": "10.1021/jacs.6c19550",
 "j": "J. Am. Chem. Soc.",
 "t": "Catalytic Enantiodivergent Neophyl Rearrangement",
@@ -696,12 +738,6 @@
 "m": "2026-11"
 },
 {
-"doi": "10.1002/anie.7759349",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Direct Photocatalytic Conversion of Ethylene and Water Into Butanol via C─C Coupling and Hydroxylation",
-"m": "2026-11"
-},
-{
 "doi": "10.1002/anie.9987201",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Iron‐Catalyzed C(sp 3 )─C(sp 3 ) Bond Amination—The Nitrogenative Ring Expansion of Cyclobutanes",
@@ -732,27 +768,9 @@
 "m": "2026-11"
 },
 {
-"doi": "10.1002/anie.5669165",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Atroposelective Access to Bicyclic Peptides via an Amide Photocaging Strategy",
-"m": "2026-11"
-},
-{
-"doi": "10.1002/anie.4624585",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Palladium‐Catalyzed Synthesis of Multisubstituted Conjugated Dienes from Unactivated Alkenes",
-"m": "2026-11"
-},
-{
 "doi": "10.1002/anie.8657432",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Nitrogen‐Atom Insertion by Sequential Electrophilic Amination and Ring Expansion Enabled by Sulfilimine‐Substituted Benziodoxolon",
-"m": "2026-11"
-},
-{
-"doi": "10.1002/anie.6203848",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Enantioconvergent and Regioselective Deaminative Alkenylation of α‐Amino Acid Derivatives With Internal Alkynes",
 "m": "2026-11"
 },
 {
@@ -798,21 +816,9 @@
 "m": "2026-10"
 },
 {
-"doi": "10.1002/anie.1059611",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Meta ‐Selective C─H Monofluoroalkylation of Pyridines With Difluoroalkyl Radicals",
-"m": "2026-10"
-},
-{
 "doi": "10.1021/acscatal.6c04416",
 "j": "ACS Catal.",
 "t": "Visible-Light-Driven Dehydrogenative Ketone Synthesis from Unprotected Primary Alcohols and Aryl Bromides",
-"m": "2026-10"
-},
-{
-"doi": "10.1002/anie.6364342",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Enantioselective Synthesis of Chiral 1,4‐Dicarbonyls Bearing All‐Carbon Quaternary Stereocenters via Photoredox/Nickel Dual Catalyzed Tandem Radical Addition/Ox",
 "m": "2026-10"
 },
 {
