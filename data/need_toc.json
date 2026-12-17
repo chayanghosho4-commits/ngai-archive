@@ -1,26 +1,68 @@
 [
 {
+"doi": "10.1021/jacs.6c22307",
+"j": "J. Am. Chem. Soc.",
+"t": "Enantioselective Aryl C–H Functionalization of [2.2]Paracyclophanes",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie-26-23746",
+"j": "Angew. Chem. Int. Ed.",
+"t": "11‐Step Synthesis of (+)‐Roussoellatide",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c22390",
+"j": "J. Am. Chem. Soc.",
+"t": "Photoactivation of a Ferrocene Scaffold Enables Half-Sandwich Iron Nitrene Transfer Catalysis",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c15278",
+"j": "J. Am. Chem. Soc.",
+"t": "A Hybrid Chemoenzymatic Strategy for Site-Defined Synthesis of Glycopeptides Bearing Multiple Distinct O -GalNAc Structures",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c23593",
+"j": "J. Am. Chem. Soc.",
+"t": "Organocatalytic Enantioselective Convergent Synthesis of Dihydrophenalenes via Cycloaddition of Naphthoquinone Methides",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.5938264",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Total Synthesis of Diterpenoid Alkaloid Cossonidine Featuring a Bridgehead Amine–Borane Complexation Paradigm",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c07268",
+"j": "ACS Catal.",
+"t": "Synergistic Photoredox/Chiral Brønsted Acid Catalysis Enables Enantioselective Radical Access to Inherently Chiral Azaheterocycles",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08420",
+"j": "ACS Catal.",
+"t": "Developing Efficient and Hyperthermostable Heme Peroxygenase Enzymes as a Biocatalytic Platform for Selective C−H bond Oxidation Reactions",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c07170",
+"j": "ACS Catal.",
+"t": "Allylic C(sp3)−H Arylation Enabled by Photoinduced HAT/Nickel Dual Catalysis in Continuous Flow",
+"m": "2026-12"
+},
+{
 "doi": "10.1021/jacs.6c21366",
 "j": "J. Am. Chem. Soc.",
 "t": "1,2,3-Trifunctionalization of Alkenes via a Palladium-Migrating Dyotropic Rearrangement",
 "m": "2026-12"
 },
 {
-"doi": "10.1021/jacs.6c13360",
-"j": "J. Am. Chem. Soc.",
-"t": "Droplet Radiochemistry Transforms the Synthesis of 18F-Labeled Nucleosides",
-"m": "2026-12"
-},
-{
 "doi": "10.1021/jacs.6c21223",
 "j": "J. Am. Chem. Soc.",
 "t": "Biocatalytic [3 + 2] Cycloadditions via Asymmetric DNA Catalysis",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/jacs.6c16938",
-"j": "J. Am. Chem. Soc.",
-"t": "Photochemical Clock for Photocatalysis: Engineering Excited States of Photocatalysts to Dictate Energy vs. Electron Transfer",
 "m": "2026-12"
 },
 {
@@ -54,6 +96,24 @@
 "m": "2026-12"
 },
 {
+"doi": "10.1002/anie-26-23660",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Dynamic Kinetic Resolution for the Synthesis of Axially and Centrally Chiral Vinylarenes via Nickel‐Catalyzed Reductive Addition Reaction",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.8546960",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Ball‐Milling‐Accelerated Catalytic Amide Coupling Between Carboxylic Acids and Amines",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.7709097",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Formal C−H Pentafluorosulfanylation of Terminal Alkynes With SF 5 Cl Triggered by Light",
+"m": "2026-12"
+},
+{
 "doi": "10.1021/jacs.6c20965",
 "j": "J. Am. Chem. Soc.",
 "t": "Skeletal Editing of Acyclic All-Carbon Quaternary Stereocenters via Nickel-Catalyzed Dyotropic Rearrangement",
@@ -84,12 +144,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1002/anie.anie-26-23269",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Bi‐Catalyzed Coupling of C(sp 3 ) With Weakly Coordinating Triflate and Sulfonimide Anions",
-"m": "2026-12"
-},
-{
 "doi": "10.1002/anie.9542805",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Ligand Relay Catalysis (LRC) Enables Dynamic Kinetic Asymmetric Transformation (DyKAT) of Atropisomeric Biaryls",
@@ -99,12 +153,6 @@
 "doi": "10.1002/anie-26-23913",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Ligand‐Evolved Ni‐Catalyzed Enantioselective Si─H Arylation",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/jacs.6c17328",
-"j": "J. Am. Chem. Soc.",
-"t": "Substrate-Mediated Heme Reduction Drives Successive Methyl-to-Carboxyl Oxidation by a Distinctive Internal Cytochrome P450",
 "m": "2026-12"
 },
 {
@@ -147,12 +195,6 @@
 "doi": "10.1021/acscatal.6c07130",
 "j": "ACS Catal.",
 "t": "Curvature-Driven Interfacial Water Reorganization Boosts Electrocatalytic Semi-Deuteration of Alkynes",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie.8212567",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Hydroxy Recognition Directs Dehydrative Epoxidation of Saccharides",
 "m": "2026-12"
 },
 {
@@ -273,12 +315,6 @@
 "doi": "10.1021/jacs.6c21646",
 "j": "J. Am. Chem. Soc.",
 "t": "Concise Chemoenzymatic Total Synthesis of 14-Membered Cyclophane-Type Peptides",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie.7117096",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Energy Transfer (EnT) Catalyzed [4+2] Cycloaddition of Non‐Symmetrical Dienes: From Mechanistic Anomaly to Fully Functional Reaction Pathway",
 "m": "2026-12"
 },
 {
@@ -1707,12 +1743,6 @@
 "doi": "10.1021/jacs.6c01586",
 "j": "J. Am. Chem. Soc.",
 "t": "Redox-Gated Tertiary Allylic C–H Oxygenation via Photocatalytic Radical-Polar Crossover",
-"m": "2026-06"
-},
-{
-"doi": "10.1021/acscatal.6c02845",
-"j": "ACS Catal.",
-"t": "Incorporation of C(sp3)-Rich Benzene Bioisosteres via Iron-Catalyzed Photoelectrochemical Decarboxylative C−H Functionalization",
 "m": "2026-06"
 },
 {
