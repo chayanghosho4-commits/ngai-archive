@@ -1,14 +1,56 @@
 [
 {
-"doi": "10.1021/jacs.6c22307",
+"doi": "10.1021/jacs.6c21974",
 "j": "J. Am. Chem. Soc.",
-"t": "Enantioselective Aryl C–H Functionalization of [2.2]Paracyclophanes",
+"t": "Modular Synthesis of Trisubstituted Allylamines via Iron-Catalyzed Transfer Hydroalumination of Propargylamines",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.9949687",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Enantioselective Total Synthesis of Dysambiol and Arenarialins B and C, and Structural Revision of Dysambiol and Arenarialin C",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.2019177",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Chemoenzymatic Access to Stereodefined Phosphorothioate Oligonucleotides by Stereoselective DNA Ligation",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.8507771",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Enantioselective Construction of α‐Amino Ketones From Carboxylic Acids via Metallaphotoredox Catalysis",
 "m": "2026-12"
 },
 {
 "doi": "10.1002/anie-26-23746",
 "j": "Angew. Chem. Int. Ed.",
 "t": "11‐Step Synthesis of (+)‐Roussoellatide",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c22193",
+"j": "J. Am. Chem. Soc.",
+"t": "Site-Selective Insertion of Amino Acids into Amide Bonds",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c06241",
+"j": "ACS Catal.",
+"t": "Polarity-Programmed Strain-Release Photocatalysis Enables Formal [3 + 2] Cycloadditions of Unactivated Vinylcyclopropanes with Acceptor Alkenes",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c07144",
+"j": "ACS Catal.",
+"t": "Stepwise Arene C−H Amidation Enabled by an Ambipolar Phenalenyl-Based Photoredox Catalyst",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08281",
+"j": "ACS Catal.",
+"t": "N -Nucleophile-Controlled α/β-Selective N -Glycosylation of Glycals via Photoredox/Cobalt Dual Catalysis",
 "m": "2026-12"
 },
 {
@@ -39,12 +81,6 @@
 "doi": "10.1021/acscatal.6c07268",
 "j": "ACS Catal.",
 "t": "Synergistic Photoredox/Chiral Brønsted Acid Catalysis Enables Enantioselective Radical Access to Inherently Chiral Azaheterocycles",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/acscatal.6c08420",
-"j": "ACS Catal.",
-"t": "Developing Efficient and Hyperthermostable Heme Peroxygenase Enzymes as a Biocatalytic Platform for Selective C−H bond Oxidation Reactions",
 "m": "2026-12"
 },
 {
@@ -174,12 +210,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1002/anie.5668143",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Pharmacophore Scaffold‐Forming Three‐Fragment Double‐Click Assembly Enables Target‐Directed In Situ Synthesis of PHD2 Inhibitors",
-"m": "2026-12"
-},
-{
 "doi": "10.1002/anie.7958437",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Removable Anionic Recognition Enables Enantioselective 1,4‐Dearomative Phosphonation",
@@ -189,12 +219,6 @@
 "doi": "10.1021/acscatal.6c08385",
 "j": "ACS Catal.",
 "t": "Palladium-Catalyzed Asymmetric Kinetic Resolution of Trisubstituted Allenyl Acetates: Unified Access to Chiral S- and O-Functionalized Allenes Enabling Applicat",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/acscatal.6c07130",
-"j": "ACS Catal.",
-"t": "Curvature-Driven Interfacial Water Reorganization Boosts Electrocatalytic Semi-Deuteration of Alkynes",
 "m": "2026-12"
 },
 {
@@ -225,12 +249,6 @@
 "doi": "10.1002/anie.1466712",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Scalable Synthesis and Structural Diversification of Polythiophosphoramidate Dendrimers",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie.3752284",
-"j": "Angew. Chem. Int. Ed.",
-"t": "A Glycosyltransferase From Digitalis purpurea Enables Efficient Synthesis of Bioactive Cardiac Deoxyglycosides",
 "m": "2026-12"
 },
 {
@@ -408,21 +426,9 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1002/anie.6476571",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Heavy Borirenes as a Platform for an Isolable Borirene‐Derived 1,3‐Dipolar Intermediate and Metal‐Free C–H Activation",
-"m": "2026-12"
-},
-{
 "doi": "10.1002/anie.1058308",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Photo‐Induced Ring Expansion of Pyridines to Azaazulenes",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie-26-24876",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Efficient Catenane Syntheses by Statistical Amplification of Threading",
 "m": "2026-12"
 },
 {
