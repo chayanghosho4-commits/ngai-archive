@@ -1,79 +1,5 @@
 [
 {
-"doi": "10.1021/jacs.6c10840",
-"date": "2026-08-05",
-"t": "Iron-Catalyzed Dealkenylative Borylation of Alkenes via Ozonolysis",
-"top": [
-{
-"title": "",
-"page": "www.organic-chemistry.org",
-"img": "www.organic-chemistry.org"
-},
-{
-"title": "Sustainable iron catalysis enables controllable alkene borylation",
-"page": "phys.org",
-"img": "scx1.b-cdn.net"
-},
-{
-"title": "",
-"page": "synthesisspotlight.com",
-"img": "media.beehiiv.com"
-},
-{
-"title": "",
-"page": "kwonlab.chem.ucla.edu",
-"img": "kwonlab.chem.ucla.edu"
-},
-{
-"title": "Meta-para borylation",
-"page": "en.wikipedia.org",
-"img": "upload.wikimedia.org"
-},
-{
-"title": "",
-"page": "www.organic-chemistry.org",
-"img": "www.organic-chemistry.org"
-}
-]
-},
-{
-"doi": "10.1021/jacs.6c09592",
-"date": "2026-08-05",
-"t": "Palladium-Catalyzed Asymmetric Remote Hydroamination of Internal Alkenes",
-"top": [
-{
-"title": "Fig. 1",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "Scheme 1.",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "Fig. 3",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "",
-"page": "chemicalsciences.lbl.gov",
-"img": "chemicalsciences.lbl.gov"
-},
-{
-"title": "Scheme 3.",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "Fig. 4",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-}
-]
-},
-{
 "doi": "10.1021/jacs.6c11377",
 "date": "2026-08-04",
 "t": "Overriding Intrinsic Site-Selectivity in Nickel(II)-Catalyzed Enantioselective Methylene C(sp3)–H Alkynylation",
@@ -2262,34 +2188,34 @@
 "t": "Organocatalytic Atroposelective Formal C(sp 2 )–H Alk(en)ylation: Enantioselective Synthesis of Class 2 Atropisomeric Quinones",
 "top": [
 {
-"title": "Scheme 1. Synthesis of axially chiral biaryl aldehydes via NHC‐catalyzed intramolecular…",
-"page": "sciencedirect.com",
+"title": "Fig. 1",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "Fig. 1",
+"page": "pubmed.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "Fig. 1",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "Scheme 3. Atroposelective intramolecular (4 + 2) annulation leading to aryl-substituted…",
+"page": "www.sciencedirect.com",
 "img": "ars.els-cdn.com"
 },
 {
+"title": "Fig. 2",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
 "title": "",
-"page": "www.oaepublish.com",
-"img": "image.oaes.cc"
-},
-{
-"title": "Enantioselective synthesis of 3-arylindole atropisomers via organocatalytic indolization of iminoquinones",
-"page": "oaepublish.com",
-"img": "image.oaes.cc"
-},
-{
-"title": "Scheme 52",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "Scheme 5",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "NHC catalyzed synthesis of tricyclic coumarins.",
-"page": "arabjchem.org",
-"img": "arabjchem.org"
+"page": "www.academia.edu",
+"img": "figures.academia-assets.com"
 }
 ]
 },
@@ -2410,34 +2336,34 @@
 "t": "Visible-Light-Induced Enantioselective Three-Component Reactions via Free Carbenes",
 "top": [
 {
-"title": "Graphical abstract: Metal-free, visible-light induced enantioselective three-component dicarbofunctionalization and oxyt",
+"title": "Graphical abstract: Visible-light-induced organocatalytic enantioselective N–H insertion of α-diazoesters enabled by ind",
 "page": "pubs.rsc.org",
 "img": "pubs.rsc.org"
 },
 {
-"title": "Scheme 14.",
+"title": "Fig. 1",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Three-component cross-coupling reactions involving alkenes enabled by visible-light and earth-abundant-metal-catalysis",
-"page": "www.oaepublish.com",
-"img": "image.oaes.cc"
+"title": "figure 1",
+"page": "www.semanticscholar.org",
+"img": "d3i71xaburhd42.cloudfront.net"
 },
 {
-"title": "Scheme 12.",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
+"title": "We have developed a metal-free, visible-light driven chiral phosphoric acid catalyzed asymmetric intermolecular, three-c",
+"page": "pubs.rsc.org",
+"img": "rscj.silverchair-cdn.com"
 },
 {
-"title": "Three-component cross-coupling reactions involving alkenes enabled by visible-light and earth-abundant-metal-catalysis",
-"page": "www.oaepublish.com",
-"img": "image.oaes.cc"
+"title": "Graphic. Refer to the image caption for details.",
+"page": "doi.org",
+"img": "acs.silverchair-cdn.com"
 },
 {
-"title": "Scheme 9.",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
+"title": "Figure2. Substrate scope of visible-light-induced enantioselective radical cross-couplings",
+"page": "www.sciencedirect.com",
+"img": "ars.els-cdn.com"
 }
 ]
 },
@@ -12302,22 +12228,17 @@
 "t": "Cooperative nickel catalysis as a unifying strategy for C(sp 2 )-C(sp 3 ) cross-electrophile coupling",
 "top": [
 {
-"title": "A three-panel figure shows cross-coupling and homo-coupling reactions with nickel-electrocatalyzed cross-electrophile co",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
 "title": "Nickel electrocatalysis couples activated carboxylic acids with secondary alkylamine-derived pyridinium salts to form C(",
 "page": "pubs.rsc.org",
 "img": "rscj.silverchair-cdn.com"
 },
 {
-"title": "graphic file with name nihms-1798278-f0001.jpg",
+"title": "A three-panel figure shows cross-coupling and homo-coupling reactions with nickel-electrocatalyzed cross-electrophile co",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Scheme 1",
+"title": "graphic file with name nihms-1798278-f0001.jpg",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
@@ -12327,9 +12248,14 @@
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "This novel synergistic photoredox-nickel and halogen-atom transfer (XAT) catalysis prompted us to conduct preliminary me",
-"page": "www.academia.edu",
-"img": "figures.academia-assets.com"
+"title": "Graphic. Refer to the image caption for details.",
+"page": "pubs.acs.org",
+"img": "acs.silverchair-cdn.com"
+},
+{
+"title": "Scheme 1",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
 }
 ]
 },
@@ -12349,7 +12275,7 @@
 "img": "www.scripps.edu"
 },
 {
-"title": "",
+"title": "A single chiral catalyst enables seven asymmetric C–H reactions to generate diverse chiral alcohols from feedstock chemi",
 "page": "scripps.edu",
 "img": "www.scripps.edu"
 },
@@ -12365,8 +12291,8 @@
 },
 {
 "title": "",
-"page": "www.mdpi.com",
-"img": "mdpi-res.com"
+"page": "scripps.edu",
+"img": "www.scripps.edu"
 }
 ]
 },
@@ -12381,17 +12307,12 @@
 "img": "rscj.silverchair-cdn.com"
 },
 {
-"title": "Description unavailable",
-"page": "chemistry-europe.onlinelibrary.wiley.com",
-"img": "chemistry-europe.onlinelibrary.wiley.com"
-},
-{
-"title": "Scheme 2",
-"page": "pubmed.ncbi.nlm.nih.gov",
+"title": "Scheme 1",
+"page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Scheme 1",
+"title": "Scheme 2",
 "page": "pubmed.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
@@ -12401,7 +12322,12 @@
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Scheme 1",
+"title": "Scheme 4",
+"page": "pubmed.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "Scheme 3",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 }
@@ -12455,17 +12381,17 @@
 "img": "images.squarespace-cdn.com"
 },
 {
-"title": "",
-"page": "diaogroup.org",
-"img": "images.squarespace-cdn.com"
-},
-{
-"title": "",
-"page": "diaogroup.org",
-"img": "images.squarespace-cdn.com"
-},
-{
 "title": "TOC-768x281.png",
+"page": "diaogroup.org",
+"img": "images.squarespace-cdn.com"
+},
+{
+"title": "",
+"page": "diaogroup.org",
+"img": "images.squarespace-cdn.com"
+},
+{
+"title": "",
 "page": "diaogroup.org",
 "img": "images.squarespace-cdn.com"
 },
@@ -12635,12 +12561,7 @@
 "t": "Reconciling the Suzuki-Miyaura Selectivity “Anomaly” in Pd-Catalyzed Cross-Couplings",
 "top": [
 {
-"title": "Pdn clusters offer unique selectivity and exploitable reactivity in catalysis. Tethering Pd3 clusters to a resin unlocks",
-"page": "pubs.rsc.org",
-"img": "rscj.silverchair-cdn.com"
-},
-{
-"title": "Figure 2. Two fundamental pathways leading to pretransmetalation intermediate C in Suzuki–Miyaura couplings.",
+"title": "",
 "page": "sciencedirect.com",
 "img": "ars.els-cdn.com"
 },
@@ -12650,18 +12571,23 @@
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Description of image",
-"page": "www.yonedalabs.com",
-"img": "www.yonedalabs.com"
+"title": "Scheme 2. Investigating the Chemical Competence of trans-[Pd­(PPh3)2(p-tol)­(Br)] in Suzuki–Miyaura Couplings",
+"page": "sciencedirect.com",
+"img": "ars.els-cdn.com"
 },
 {
-"title": "",
-"page": "www.organic-chemistry.org",
-"img": "www.organic-chemistry.org"
+"title": "Figure 2. Refer to the image caption for details.",
+"page": "pubs.acs.org",
+"img": "acs.silverchair-cdn.com"
 },
 {
-"title": "Fig. 1",
-"page": "pmc.ncbi.nlm.nih.gov",
+"title": "Figure 2. Two fundamental pathways leading to pretransmetalation intermediate C in Suzuki–Miyaura couplings.",
+"page": "sciencedirect.com",
+"img": "ars.els-cdn.com"
+},
+{
+"title": "Scheme 2",
+"page": "pubmed.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 }
 ]
@@ -12968,7 +12894,22 @@
 "t": "Photocatalytic Flavin-Mediated C−H Cyanation Alpha to Nitrogen in Amides",
 "top": [
 {
+"title": "Figure 2",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
 "title": "graphic file with name cs3c05785_0005.jpg",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "Figure 3",
+"page": "pubmed.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "Figure 3",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
@@ -12978,24 +12919,9 @@
 "img": "acs.silverchair-cdn.com"
 },
 {
-"title": "Figure 2",
+"title": "Figure 1",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "Graphic. Refer to the image caption for details.",
-"page": "pubs.acs.org",
-"img": "acs.silverchair-cdn.com"
-},
-{
-"title": "Figure 2",
-"page": "pubmed.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "The caption contains a description of this image.",
-"page": "pubs.rsc.org",
-"img": "rscj.silverchair-cdn.com"
 }
 ]
 },
@@ -13232,11 +13158,6 @@
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Fig. 2",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
 "title": "Fig. 1",
 "page": "pubmed.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
@@ -13247,14 +13168,19 @@
 "img": "www.science.org"
 },
 {
+"title": "Fig. 2",
+"page": "pubmed.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
 "title": "Fig. 4",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "",
-"page": "science.org",
-"img": "www.science.org"
+"title": "Fig. 2",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
 }
 ]
 },
@@ -13412,33 +13338,33 @@
 "t": "Nickel-Catalyzed Directed β-C(sp3)–H Activation for Alkane-to-Alkene Dehydrogenation",
 "top": [
 {
-"title": "Figure 1",
-"page": "beilstein-journals.org",
-"img": "www.beilstein-journals.org"
-},
-{
-"title": "Figure 1",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "Scheme 1. Refer to the image caption for details.",
-"page": "pubs.acs.org",
+"title": "Scheme 3. Refer to the image caption for details.",
+"page": "doi.org",
 "img": "acs.silverchair-cdn.com"
 },
 {
-"title": "graphic file with name c8sc01735b-u3.jpg",
+"title": "Figure 1",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Scheme 10",
-"page": "beilstein-journals.org",
-"img": "www.beilstein-journals.org"
+"title": "Scheme 13.",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Scheme 4. Refer to the image caption for details.",
-"page": "pubs.acs.org",
+"title": "Figure 4.",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "Fig. 4",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "Figure 1. Refer to the image caption for details.",
+"page": "doi.org",
 "img": "acs.silverchair-cdn.com"
 }
 ]
@@ -13560,19 +13486,19 @@
 "t": "[2.2]Benzoindenophane-Based Chiral Indenyl Rhodium(III)-Catalyzed Enantioselective Aziridination of Unactivated Alkenes",
 "top": [
 {
-"title": "",
-"page": "organic-chemistry.org",
-"img": "www.organic-chemistry.org"
-},
-{
-"title": "",
-"page": "organic-chemistry.org",
-"img": "www.organic-chemistry.org"
-},
-{
 "title": "Description unavailable",
 "page": "onlinelibrary.wiley.com",
 "img": "onlinelibrary.wiley.com"
+},
+{
+"title": "",
+"page": "organic-chemistry.org",
+"img": "www.organic-chemistry.org"
+},
+{
+"title": "",
+"page": "organic-chemistry.org",
+"img": "www.organic-chemistry.org"
 },
 {
 "title": "Scheme 2",
@@ -13580,7 +13506,7 @@
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Scheme 2",
+"title": "Figure 2",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
@@ -13597,23 +13523,23 @@
 "t": "1,2,3-Trifunctionalization of Alkenes via a Palladium-Migrating Dyotropic Rearrangement",
 "top": [
 {
-"title": "Scheme 1.",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
 "title": "Three-component cross-coupling reactions involving alkenes enabled by visible-light and earth-abundant-metal-catalysis",
 "page": "www.oaepublish.com",
 "img": "image.oaes.cc"
 },
 {
 "title": "Scheme 1.",
-"page": "pubmed.ncbi.nlm.nih.gov",
+"page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Scheme 1",
+"title": "Figure 1",
 "page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "Scheme 1.",
+"page": "pubmed.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
@@ -13622,9 +13548,9 @@
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "graphic file with name nihms-2163051-t0002.jpg",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
+"title": "Three-component cross-coupling reactions involving alkenes enabled by visible-light and earth-abundant-metal-catalysis",
+"page": "www.oaepublish.com",
+"img": "image.oaes.cc"
 }
 ]
 },
@@ -13676,7 +13602,17 @@
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
+"title": "Asymmetric catalysis with DNA hybrid catalysts",
+"page": "phys.org",
+"img": "scx1.b-cdn.net"
+},
+{
 "title": "Scheme 1",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "Fig. 2",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
@@ -13686,19 +13622,9 @@
 "img": "rscj.silverchair-cdn.com"
 },
 {
-"title": "Fig. 2",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "Figure 2",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "Scheme 1. Asymmetric 1,3-Dipolar Cycloadditions Catalyzed by Metal Complexes",
-"page": "sciencedirect.com",
-"img": "ars.els-cdn.com"
+"title": "image",
+"page": "advanced.onlinelibrary.wiley.com",
+"img": "advanced.onlinelibrary.wiley.com"
 }
 ]
 },
@@ -13824,12 +13750,12 @@
 "img": "www.chinesechemsoc.org"
 },
 {
-"title": "Fig. 4",
+"title": "graphic file with name ja3c00744_0009.jpg",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "graphic file with name ja3c00744_0009.jpg",
+"title": "Fig. 4",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
@@ -13839,9 +13765,9 @@
 "img": "www.chinesechemsoc.org"
 },
 {
-"title": "graphic file with name d6sc07607f-ga.webp",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
+"title": "Molecules 31 02616 sch006",
+"page": "mdpi.com",
+"img": "mdpi-res.com"
 },
 {
 "title": "SCHEME 1",
@@ -13856,14 +13782,9 @@
 "t": "A Unified Strategy to Access Enantioenriched α-Vinyl Aldehydes and Ketones Enabled by Nickel-Catalyzed Asymmetric Reductive Cross-Coupling",
 "top": [
 {
-"title": "graphic file with name ja-2014-08067c_0004.jpg",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "Figure 1",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
+"title": "Graphic. Refer to the image caption for details.",
+"page": "doi.org",
+"img": "acs.silverchair-cdn.com"
 },
 {
 "title": "figure 1",
@@ -13871,17 +13792,22 @@
 "img": "figures.semanticscholar.org"
 },
 {
-"title": "Graphic. Refer to the image caption for details.",
-"page": "doi.org",
-"img": "acs.silverchair-cdn.com"
-},
-{
-"title": "Graphic. Refer to the image caption for details.",
-"page": "doi.org",
-"img": "acs.silverchair-cdn.com"
+"title": "Figure 1",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
 },
 {
 "title": "Scheme 2. Refer to the image caption for details.",
+"page": "doi.org",
+"img": "acs.silverchair-cdn.com"
+},
+{
+"title": "graphic file with name ja-2014-08067c_0004.jpg",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "Graphic. Refer to the image caption for details.",
 "page": "doi.org",
 "img": "acs.silverchair-cdn.com"
 }
@@ -14004,19 +13930,14 @@
 "t": "Catalyst Enantiomer-Controlled Regioselective Thiocarbonylation of Saccharides by Isothiourea Organocatalysis",
 "top": [
 {
-"title": "An isothiourea-catalysed addition of thio/selenoureas to α,β-unsaturated esters generates iminothia/iminoselenazinanones",
-"page": "pubs.rsc.org",
-"img": "rscj.silverchair-cdn.com"
-},
-{
-"title": "Fig. 1. General representation of isothiourea catalysis (pKaH in DMSO).11",
-"page": "sciencedirect.com",
-"img": "ars.els-cdn.com"
-},
-{
 "title": "Image 1",
 "page": "sciencedirect.com",
 "img": "ars.els-cdn.com"
+},
+{
+"title": "An isothiourea-catalysed addition of thio/selenoureas to α,β-unsaturated esters generates iminothia/iminoselenazinanones",
+"page": "pubs.rsc.org",
+"img": "rscj.silverchair-cdn.com"
 },
 {
 "title": "The caption contains a description of this image.",
@@ -14024,14 +13945,19 @@
 "img": "rscj.silverchair-cdn.com"
 },
 {
-"title": "Scheme 3",
+"title": "The caption contains a description of this image.",
+"page": "pubs.rsc.org",
+"img": "rscj.silverchair-cdn.com"
+},
+{
+"title": "Scheme 1",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Alt-text is not available for this image.",
-"page": "pubs.rsc.org",
-"img": "rscj.silverchair-cdn.com"
+"title": "Fig. 1. General representation of isothiourea catalysis (pKaH in DMSO).11",
+"page": "sciencedirect.com",
+"img": "ars.els-cdn.com"
 }
 ]
 },
@@ -14152,33 +14078,33 @@
 "t": "A Hybrid Chemoenzymatic Strategy for Site-Defined Synthesis of Glycopeptides Bearing Multiple Distinct O -GalNAc Structures",
 "top": [
 {
-"title": "Graphical abstract: Chemoenzymatic synthesis of glycopeptides bearing rare N-glycan sequences with or without bisecting ",
-"page": "pubs.rsc.org",
-"img": "pubs.rsc.org"
-},
-{
-"title": "Scheme 1",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "Scheme 3",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "A glycopeptide bearing a bisecting glucosamine, a rare N-glycan branch, and two LewisX trisaccharides was synthesized fo",
+"title": "The caption contains a description of this image.",
 "page": "pubs.rsc.org",
 "img": "rscj.silverchair-cdn.com"
 },
 {
-"title": "Scheme 1. Chemoenzymatic assembly of biantennary N-glycans",
-"page": "www.sciencedirect.com",
-"img": "ars.els-cdn.com"
+"title": "Scheme 2",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Scheme 2",
-"page": "ncbi.nlm.nih.gov",
+"title": "The caption contains a description of this image.",
+"page": "pubs.rsc.org",
+"img": "rscj.silverchair-cdn.com"
+},
+{
+"title": "Scheme 6",
+"page": "pubmed.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "Alt-text is not available for this image.",
+"page": "pubs.rsc.org",
+"img": "rscj.silverchair-cdn.com"
+},
+{
+"title": "Scheme 1",
+"page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 }
 ]
@@ -14194,19 +14120,19 @@
 "img": "chemistry-europe.onlinelibrary.wiley.com"
 },
 {
-"title": "Details are in the caption following the image",
-"page": "chemistry-europe.onlinelibrary.wiley.com",
-"img": "chemistry-europe.onlinelibrary.wiley.com"
-},
-{
-"title": "image",
-"page": "chemistry-europe.onlinelibrary.wiley.com",
-"img": "chemistry-europe.onlinelibrary.wiley.com"
-},
-{
 "title": "",
 "page": "scribd.com",
 "img": "imgv2-1-f.scribdassets.com"
+},
+{
+"title": "Figure 1. Refer to the image caption for details.",
+"page": "doi.org",
+"img": "acs.silverchair-cdn.com"
+},
+{
+"title": "",
+"page": "www.sciencedirect.com",
+"img": "ars.els-cdn.com"
 },
 {
 "title": "Scheme 1. Organocatalytic Asymmetric Cycloadditions of ortho-Alkenyl Phenols: (a)…",
@@ -14448,24 +14374,24 @@
 "t": "Modular Synthesis of Trisubstituted Allylamines via Iron-Catalyzed Transfer Hydroalumination of Propargylamines",
 "top": [
 {
+"title": "Iron(iii) was proved to be an efficient catalyst for the three-component coupling reaction of aromatic terminal alkynes,",
+"page": "pubs.rsc.org",
+"img": "rscj.silverchair-cdn.com"
+},
+{
 "title": "Scheme 1",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "graphic file with name d2sc02160a-ga.jpg",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
+"title": "Scheme 1. Three-component coupling for the synthesis of propargylamine and its mechanism",
+"page": "sciencedirect.com",
+"img": "ars.els-cdn.com"
 },
 {
-"title": "graphic file with name d2sc02160a-u2.jpg",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
-"title": "Scheme 4",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
+"title": "image file: d2sc02160a-u2.tif",
+"page": "pubs.rsc.org",
+"img": "pubs.rsc.org"
 },
 {
 "title": "image file: d2sc02160a-u1.tif",
@@ -14473,9 +14399,9 @@
 "img": "pubs.rsc.org"
 },
 {
-"title": "Iron(iii) was proved to be an efficient catalyst for the three-component coupling reaction of aromatic terminal alkynes,",
-"page": "pubs.rsc.org",
-"img": "rscj.silverchair-cdn.com"
+"title": "Scheme 17",
+"page": "sciencedirect.com",
+"img": "ars.els-cdn.com"
 }
 ]
 },
@@ -14559,34 +14485,34 @@
 "t": "Enantioselective Construction of α‐Amino Ketones From Carboxylic Acids via Metallaphotoredox Catalysis",
 "top": [
 {
-"title": "",
-"page": "sioc-journal.cn",
-"img": "sioc-journal.cn"
+"title": "Scheme 1.",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "",
-"page": "organic-chemistry.org",
-"img": "www.organic-chemistry.org"
+"title": "Scheme 1. Different strategies for preparing the α‐amino ketones",
+"page": "sciencedirect.com",
+"img": "ars.els-cdn.com"
 },
 {
-"title": "Graphic. Refer to the image caption for details.",
-"page": "pubs.acs.org",
-"img": "acs.silverchair-cdn.com"
+"title": "Unlabelled Image",
+"page": "sciencedirect.com",
+"img": "ars.els-cdn.com"
 },
 {
-"title": "Scheme 1. Refer to the image caption for details.",
-"page": "pubs.acs.org",
-"img": "acs.silverchair-cdn.com"
-},
-{
-"title": "",
-"page": "organic-chemistry.org",
-"img": "www.organic-chemistry.org"
+"title": "Scheme 2",
+"page": "pubmed.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
 },
 {
 "title": "Metallaphotoredox-enabled aminocarboxylation of alkenes with CO2",
 "page": "communities.springernature.com",
 "img": "communities.springernature.com"
+},
+{
+"title": "",
+"page": "organic-chemistry.org",
+"img": "www.organic-chemistry.org"
 }
 ]
 },
@@ -14601,29 +14527,29 @@
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Scheme 3.",
-"page": "pmc.ncbi.nlm.nih.gov",
-"img": "cdn.ncbi.nlm.nih.gov"
-},
-{
 "title": "Description unavailable",
 "page": "chemistry-europe.onlinelibrary.wiley.com",
 "img": "chemistry-europe.onlinelibrary.wiley.com"
 },
 {
-"title": "",
-"page": "science.org",
-"img": "www.science.org"
+"title": "Fig. 2",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "",
-"page": "science.org",
-"img": "www.science.org"
+"title": "Scheme 3.",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Fig. 1",
-"page": "sciencedirect.com",
-"img": "ars.els-cdn.com"
+"title": "The caption contains a description of this image.",
+"page": "pubs.rsc.org",
+"img": "rscj.silverchair-cdn.com"
+},
+{
+"title": "The caption contains a description of this image.",
+"page": "pubs.rsc.org",
+"img": "rscj.silverchair-cdn.com"
 }
 ]
 },
@@ -14670,34 +14596,34 @@
 "t": "Stepwise Arene C−H Amidation Enabled by an Ambipolar Phenalenyl-Based Photoredox Catalyst",
 "top": [
 {
-"title": "Molecules 27 00517 g040",
-"page": "mdpi.com",
-"img": "mdpi-res.com"
-},
-{
 "title": "Scheme 28",
 "page": "pmc.ncbi.nlm.nih.gov",
 "img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "Scheme 1. Regioselective radical functionalization of arenes",
-"page": "sciencedirect.com",
-"img": "ars.els-cdn.com"
+"title": "Molecules 27 00517 g039",
+"page": "mdpi.com",
+"img": "mdpi-res.com"
 },
 {
-"title": "",
-"page": "ijpsjournal.com",
-"img": "www.ijpsjournal.com"
+"title": "Figure 1. Refer to the image caption for details.",
+"page": "pubs.acs.org",
+"img": "acs.silverchair-cdn.com"
 },
 {
-"title": "",
-"page": "sciencedirect.com",
-"img": "ars.els-cdn.com"
+"title": "Fig. 1",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
 },
 {
-"title": "",
-"page": "cell.com",
-"img": "www.cell.com"
+"title": "graphic file with name c7sc01700f-ga.jpg",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "graphic file with name c7sc02773g-ga.jpg",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
 }
 ]
 },
@@ -14707,7 +14633,12 @@
 "t": "N -Nucleophile-Controlled α/β-Selective N -Glycosylation of Glycals via Photoredox/Cobalt Dual Catalysis",
 "top": [
 {
-"title": "Graphic. Refer to the image caption for details.",
+"title": "Graphical abstract for: Allylic C(sp3)−H Arylation Enabled by Photoinduced HAT/Nickel Dual Catalysis in Continuous Flow",
+"page": "pubs.acs.org",
+"img": "acs.silverchair-cdn.com"
+},
+{
+"title": "Graphical abstract for: Confined Iridium Catalysis Enables Nitrene-Mediated 1,4-Hydride Transfer for Nucleophilic β-C(sp",
 "page": "pubs.acs.org",
 "img": "acs.silverchair-cdn.com"
 },
@@ -14717,24 +14648,93 @@
 "img": "d2cbg94ubxgsnp.cloudfront.net"
 },
 {
-"title": "Scheme 6",
-"page": "chinesechemsoc.org",
-"img": "www.chinesechemsoc.org"
+"title": "",
+"page": "sioc-journal.cn",
+"img": "sioc-journal.cn"
 },
+{
+"title": "Scheme 2. Refer to the image caption for details.",
+"page": "doi.org",
+"img": "acs.silverchair-cdn.com"
+},
+{
+"title": "Graphic. Refer to the image caption for details.",
+"page": "pubs.acs.org",
+"img": "acs.silverchair-cdn.com"
+}
+]
+},
+{
+"doi": "10.1021/jacs.6c24237",
+"date": "2026-12-21",
+"t": "Enantioselective Synthesis of β-CF3-Stereogenic Tertiary Anilines via C–H Alkylation Catalyzed by Axially Chiral Iridium Porphyrins",
+"top": [
 {
 "title": "Scheme 1. Refer to the image caption for details.",
 "page": "pubs.acs.org",
 "img": "acs.silverchair-cdn.com"
 },
 {
-"title": "Figure 3. Refer to the image caption for details.",
+"title": "Graphic. Refer to the image caption for details.",
 "page": "pubs.acs.org",
 "img": "acs.silverchair-cdn.com"
 },
 {
+"title": "Enantioselective Synthesis of Tertiary Allylic Fluorides by Iridium-Catalyzed Allylic Fluoroalkylation",
+"page": "hartwig.cchem.berkeley.edu",
+"img": "hartwig.cchem.berkeley.edu"
+},
+{
+"title": "Scheme 2. Refer to the image caption for details.",
+"page": "pubs.acs.org",
+"img": "acs.silverchair-cdn.com"
+},
+{
+"title": "Graphic. Refer to the image caption for details.",
+"page": "pubs.acs.org",
+"img": "acs.silverchair-cdn.com"
+},
+{
+"title": "1",
+"page": "pubmed.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+}
+]
+},
+{
+"doi": "10.1021/acscatal.6c08471",
+"date": "2026-12-21",
+"t": "N-Heterocyclic Carbene-Catalyzed Oxygen Atom Transfer of Nitroarenes Enabling Radical Cyclization to C3-Oxyfunctionalized Indoles",
+"top": [
+{
 "title": "",
-"page": "sioc-journal.cn",
-"img": "sioc-journal.cn"
+"page": "organic-chemistry.org",
+"img": "www.organic-chemistry.org"
+},
+{
+"title": "Enantioselective synthesis of 6-(Indole-2-yl)-3,4-dihydropyran-2-one skeletons by N -Heterocyclic carbene-catalyzed asym",
+"page": "www.oaepublish.com",
+"img": "image.oaes.cc"
+},
+{
+"title": "Figure 1",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "graphic file with name ja-2014-080739_0010.jpg",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
+},
+{
+"title": "",
+"page": "organic-chemistry.org",
+"img": "www.organic-chemistry.org"
+},
+{
+"title": "graphic file with name ja-2014-080739_0009.jpg",
+"page": "pmc.ncbi.nlm.nih.gov",
+"img": "cdn.ncbi.nlm.nih.gov"
 }
 ]
 }

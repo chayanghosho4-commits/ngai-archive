@@ -1,5 +1,17 @@
 [
 {
+"doi": "10.1021/jacs.6c24237",
+"j": "J. Am. Chem. Soc.",
+"t": "Enantioselective Synthesis of β-CF3-Stereogenic Tertiary Anilines via C–H Alkylation Catalyzed by Axially Chiral Iridium Porphyrins",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08471",
+"j": "ACS Catal.",
+"t": "N-Heterocyclic Carbene-Catalyzed Oxygen Atom Transfer of Nitroarenes Enabling Radical Cyclization to C3-Oxyfunctionalized Indoles",
+"m": "2026-12"
+},
+{
 "doi": "10.1021/jacs.6c21974",
 "j": "J. Am. Chem. Soc.",
 "t": "Modular Synthesis of Trisubstituted Allylamines via Iron-Catalyzed Transfer Hydroalumination of Propargylamines",
@@ -36,12 +48,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1021/acscatal.6c06241",
-"j": "ACS Catal.",
-"t": "Polarity-Programmed Strain-Release Photocatalysis Enables Formal [3 + 2] Cycloadditions of Unactivated Vinylcyclopropanes with Acceptor Alkenes",
-"m": "2026-12"
-},
-{
 "doi": "10.1021/acscatal.6c07144",
 "j": "ACS Catal.",
 "t": "Stepwise Arene C−H Amidation Enabled by an Ambipolar Phenalenyl-Based Photoredox Catalyst",
@@ -51,12 +57,6 @@
 "doi": "10.1021/acscatal.6c08281",
 "j": "ACS Catal.",
 "t": "N -Nucleophile-Controlled α/β-Selective N -Glycosylation of Glycals via Photoredox/Cobalt Dual Catalysis",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/jacs.6c22390",
-"j": "J. Am. Chem. Soc.",
-"t": "Photoactivation of a Ferrocene Scaffold Enables Half-Sandwich Iron Nitrene Transfer Catalysis",
 "m": "2026-12"
 },
 {
@@ -84,12 +84,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1021/acscatal.6c07170",
-"j": "ACS Catal.",
-"t": "Allylic C(sp3)−H Arylation Enabled by Photoinduced HAT/Nickel Dual Catalysis in Continuous Flow",
-"m": "2026-12"
-},
-{
 "doi": "10.1021/jacs.6c21366",
 "j": "J. Am. Chem. Soc.",
 "t": "1,2,3-Trifunctionalization of Alkenes via a Palladium-Migrating Dyotropic Rearrangement",
@@ -99,12 +93,6 @@
 "doi": "10.1021/jacs.6c21223",
 "j": "J. Am. Chem. Soc.",
 "t": "Biocatalytic [3 + 2] Cycloadditions via Asymmetric DNA Catalysis",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/acscatal.6c08395",
-"j": "ACS Catal.",
-"t": "Confined Iridium Catalysis Enables Nitrene-Mediated 1,4-Hydride Transfer for Nucleophilic β-C(sp3)−H Functionalization",
 "m": "2026-12"
 },
 {
@@ -303,12 +291,6 @@
 "doi": "10.1002/anie.1296422",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Nonheme Fe Enzyme‐Catalyzed Enantioselective and Re‐giodivergent C(sp 3 )─H Amidation: Biocatalytic Asymmetric Synthesis of 1,2‐ and 1,3‐Diamine Derivatives",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie.6064280",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Isolable Phosphine Radical Cations Supported by N‐Heterocyclic Vinyl Scaffolds",
 "m": "2026-12"
 },
 {
@@ -1797,12 +1779,6 @@
 "doi": "10.1021/jacs.6c09865",
 "j": "J. Am. Chem. Soc.",
 "t": "Quaternary N -Heterobenzylic Carbon Centers via Allene-Mediated C–H Functionalization of Azines/Azoles: Ruthenium-Catalyzed Dearomative Addition-Hydrogen Auto-T",
-"m": "2026-06"
-},
-{
-"doi": "10.1021/jacs.6c09846",
-"j": "J. Am. Chem. Soc.",
-"t": "Nickel-Catalyzed Enantioselective Coupling Reactions of Fluorinated Sorbamides with Aldehydes Affording Anti -Configured β-Di(tri)fluoromethyl Alcohol Derivativ",
 "m": "2026-06"
 },
 {
