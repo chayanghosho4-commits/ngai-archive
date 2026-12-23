@@ -1,5 +1,35 @@
 [
 {
+"doi": "10.1021/jacs.6c23706",
+"j": "J. Am. Chem. Soc.",
+"t": "Direct Synthesis of Complex-Type N-Glycopeptides Employing a Protist Oligosaccharyltransferase",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c20131",
+"j": "J. Am. Chem. Soc.",
+"t": "Pd-Catalyzed meta -C–H Sulfenylation with an Electrophilic S–N Reagent",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c20920",
+"j": "J. Am. Chem. Soc.",
+"t": "Formal Methylation of Alkenes",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c09130",
+"j": "ACS Catal.",
+"t": "Divergent Formal Two-Carbon Insertion of Alcohols",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08159",
+"j": "ACS Catal.",
+"t": "Synthesis of Chiral ChCF3 Molecules Bearing Adjacent α,β-Stereocenters Enabled by Copper-Catalyzed Regio- and Stereoselective Allylboration of 1-ChCF3-Alkenes",
+"m": "2026-12"
+},
+{
 "doi": "10.1021/jacs.6c24237",
 "j": "J. Am. Chem. Soc.",
 "t": "Enantioselective Synthesis of β-CF3-Stereogenic Tertiary Anilines via C–H Alkylation Catalyzed by Axially Chiral Iridium Porphyrins",
@@ -12,9 +42,15 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1021/jacs.6c21974",
-"j": "J. Am. Chem. Soc.",
-"t": "Modular Synthesis of Trisubstituted Allylamines via Iron-Catalyzed Transfer Hydroalumination of Propargylamines",
+"doi": "10.1002/anie.8640086",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Enantioselective Intramolecular Radical C─H Fluorination of N ‐Fluoroamides by Non‐Enzymatic Chiral Iron Catalysis",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.7515392",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Fluorinated Biphenyl Radical Cations: A Tunable High‐Potential Redox Platform at the Boundary of Electron Transfer and Ligand‐Forming Oxidation",
 "m": "2026-12"
 },
 {
@@ -108,12 +144,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1021/acscatal.6c08883",
-"j": "ACS Catal.",
-"t": "A Unified Strategy to Access Enantioenriched α-Vinyl Aldehydes and Ketones Enabled by Nickel-Catalyzed Asymmetric Reductive Cross-Coupling",
-"m": "2026-12"
-},
-{
 "doi": "10.1021/acscatal.6c08834",
 "j": "ACS Catal.",
 "t": "Designed Alkynyl Boranes for Rh-Catalyzed Desymmetric B−H Bond Insertion Reaction",
@@ -159,12 +189,6 @@
 "doi": "10.1021/jacs.6c18087",
 "j": "J. Am. Chem. Soc.",
 "t": "Decoupling Stereoconvergence from Substrate Racemization: Pseudo -Dynamic Kinetic Resolution of Sulfinamides",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/jacs.6c14214",
-"j": "J. Am. Chem. Soc.",
-"t": "Steric Protection Enabled Air-Stable α-Amide/Ester Radicals: Concise Synthesis, Broad Scope and Luminescent Behavior",
 "m": "2026-12"
 },
 {
@@ -231,12 +255,6 @@
 "doi": "10.1021/acscatal.6c09695",
 "j": "ACS Catal.",
 "t": "[2.2]Benzoindenophane-Based Chiral Indenyl Rhodium(III)-Catalyzed Enantioselective Aziridination of Unactivated Alkenes",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie.1466712",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Scalable Synthesis and Structural Diversification of Polythiophosphoramidate Dendrimers",
 "m": "2026-12"
 },
 {
@@ -324,12 +342,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1021/acscatal.6c07221",
-"j": "ACS Catal.",
-"t": "Designed Imine-Containing Hypervalent Iodine Reagents for Modular Nitrene Transfer Reactions",
-"m": "2026-12"
-},
-{
 "doi": "10.1021/acscatal.6c08620",
 "j": "ACS Catal.",
 "t": "Light-Driven/Multi-component Radical Relay Organocatalysis: Enantioselective Synthesis of α-Substituted γ-Amino Acids",
@@ -396,21 +408,9 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1021/jacs.6c20752",
-"j": "J. Am. Chem. Soc.",
-"t": "Stereoconservative Heteroatomic Nucleophilic Substitution",
-"m": "2026-12"
-},
-{
 "doi": "10.1002/anie.9062933",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Redox Catalysis in Diene‐Transmissive Diels–Alder Sequences: Stepwise Cycloadditions With C(sp 3 )–N Atropisomerism",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie.1058308",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Photo‐Induced Ring Expansion of Pyridines to Azaazulenes",
 "m": "2026-12"
 },
 {
