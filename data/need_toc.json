@@ -1,5 +1,47 @@
 [
 {
+"doi": "10.1021/jacs.6c25011",
+"j": "J. Am. Chem. Soc.",
+"t": "Electrochemical Transcarbonylation of Carboxylic Acids for the Synthesis of Chiral Ketones",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c09099",
+"j": "ACS Catal.",
+"t": "Iron-Catalyzed Site-Selective C(sp2)–H Primary Amination of Electron-Deficient Arenes",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c20539",
+"j": "J. Am. Chem. Soc.",
+"t": "Strain-Driven Cyclization/Triatropic Rearrangement Cascade for Polycycle Construction and Total Synthesis of Dysiherbol A",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie-26-25654",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Unlocking New Reactivity of Cyclopropanes: Synergistic Photoredox and Bromide Catalysis Enabled Cycloadditions",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie-26-25468",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Synthesis of Cyclopropylphosphonium Salts Through [2+1] Annulation Between Alkenylsulfonium Salts and Carbonyl‐Stabilized Phosphonium Ylides",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c07881",
+"j": "ACS Catal.",
+"t": "Transition-Metal-Catalyzed Hydrodimerization of Alkenes with Alkynes",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08531",
+"j": "ACS Catal.",
+"t": "Asymmetric Dearomatization of Anilines via a One-Pot Chiral Phosphoric Acid-Catalyzed Ugi and Himbert Reaction",
+"m": "2026-12"
+},
+{
 "doi": "10.1021/jacs.6c23706",
 "j": "J. Am. Chem. Soc.",
 "t": "Direct Synthesis of Complex-Type N-Glycopeptides Employing a Protist Oligosaccharyltransferase",
@@ -9,6 +51,54 @@
 "doi": "10.1021/jacs.6c20131",
 "j": "J. Am. Chem. Soc.",
 "t": "Pd-Catalyzed meta -C–H Sulfenylation with an Electrophilic S–N Reagent",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c18670",
+"j": "J. Am. Chem. Soc.",
+"t": "Consecutive Hydrodefluorination for the Regioselective Synthesis of Partially Fluorinated Arenes",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c21293",
+"j": "J. Am. Chem. Soc.",
+"t": "Electric Field-Driven Synthesis of Dioxetanes via Formal [2 + 2] Cycloaddition of O2 with C═C Bonds for Lipid Characterization",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie-26-23429",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Iron/Cobalt Cooperative Catalysis Enabled Selective Chloro‐Difluoromethylation of Alkenes via Radical Ligand Transfer and Constant‐Voltage‐Driven Electrolysis",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.4847684",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Asymmetric Suzuki–Miyaura Allylation With Tertiary Allylic Alcohols Toward Axial Chirality",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie-26-24189",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Acetylene as a C2 Bridge for Modular 1,4‐Dicarbonyl Synthesis",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.1910911",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Photoexcited Pd‐Catalyzed Intermolecular Amide‐Heck Coupling of Carbamoyl Chlorides",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie-26-24937",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Unified Total Synthesis of Seco‐ and Disecopregnane Steroids 2‐Deoxyamplexicogenin A and Glaucogenin D",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c07435",
+"j": "ACS Catal.",
+"t": "Nickel-Catalyzed Decyanative Aminomethylation of Propargylic Esters Enabled by a Captodative Activation Strategy",
 "m": "2026-12"
 },
 {
@@ -57,12 +147,6 @@
 "doi": "10.1002/anie.9949687",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Enantioselective Total Synthesis of Dysambiol and Arenarialins B and C, and Structural Revision of Dysambiol and Arenarialin C",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie.2019177",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Chemoenzymatic Access to Stereodefined Phosphorothioate Oligonucleotides by Stereoselective DNA Ligation",
 "m": "2026-12"
 },
 {
@@ -144,12 +228,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1021/acscatal.6c08834",
-"j": "ACS Catal.",
-"t": "Designed Alkynyl Boranes for Rh-Catalyzed Desymmetric B−H Bond Insertion Reaction",
-"m": "2026-12"
-},
-{
 "doi": "10.1002/anie-26-23660",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Dynamic Kinetic Resolution for the Synthesis of Axially and Centrally Chiral Vinylarenes via Nickel‐Catalyzed Reductive Addition Reaction",
@@ -159,12 +237,6 @@
 "doi": "10.1002/anie.8546960",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Ball‐Milling‐Accelerated Catalytic Amide Coupling Between Carboxylic Acids and Amines",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie.7709097",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Formal C−H Pentafluorosulfanylation of Terminal Alkynes With SF 5 Cl Triggered by Light",
 "m": "2026-12"
 },
 {
@@ -198,12 +270,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1002/anie-26-23913",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Ligand‐Evolved Ni‐Catalyzed Enantioselective Si─H Arylation",
-"m": "2026-12"
-},
-{
 "doi": "10.1021/jacs.6c23039",
 "j": "J. Am. Chem. Soc.",
 "t": "Molybdenum-Catalyzed Enantioselective McMurry Deoxygenative Coupling of Carbonyl Compounds",
@@ -219,12 +285,6 @@
 "doi": "10.1021/jacs.6c14586",
 "j": "J. Am. Chem. Soc.",
 "t": "Bioisostere Editing of Bicyclo[1.1.1]pentanes (BCPs) to Bicyclo[2.1.1]hexanes (BCHs) Enabled by the [4 + 1] Reaction of Vinyl BCPs and Carbon Monoxide",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie.7958437",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Removable Anionic Recognition Enables Enantioselective 1,4‐Dearomative Phosphonation",
 "m": "2026-12"
 },
 {
@@ -276,27 +336,9 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1002/anie.9105102",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Templated on‐DNA Synthesis Using PNA‐Catalyst Conjugates: Improved Site Selectivity, Reaction Rates, and Yields",
-"m": "2026-12"
-},
-{
 "doi": "10.1002/anie-26-25840",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Cooperative Catalysis‐Enabled Asymmetric Synthesis of Heterohelicenes Bearing Dual Helical and Axial Allene Chirality",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/jacs.6c16859",
-"j": "J. Am. Chem. Soc.",
-"t": "Reconciling the Suzuki-Miyaura Selectivity “Anomaly” in Pd-Catalyzed Cross-Couplings",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie-26-24722",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Iterative Si–H Functionalization: Programmable Access to Diverse Organosilanes",
 "m": "2026-12"
 },
 {
@@ -315,12 +357,6 @@
 "doi": "10.1002/anie.1283810",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Electro–Organocatalytic SOMO Activation for Enantioselective Radical–Polar Crossover Reactions",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/jacs.6c19455",
-"j": "J. Am. Chem. Soc.",
-"t": "Catalytic Deracemization of Phosphorus Stereocenters by Coordination-Gated Photochemical Reset",
 "m": "2026-12"
 },
 {
@@ -363,12 +399,6 @@
 "doi": "10.1002/anie.5893597",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Decoupling Carbon–Halogen Bond Activation From Photoexcitation Enables Radical Translocation Beyond Aryl Iodides",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/acscatal.6c07161",
-"j": "ACS Catal.",
-"t": "Pathway Partitioning in a PLP-Dependent Enzyme Enables Deaminative Cγ−C Bond Formation",
 "m": "2026-12"
 },
 {
