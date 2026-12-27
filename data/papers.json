@@ -1,5 +1,74 @@
 [
  {
+  "date": "2026-12-26",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Unexpected [4 + 2] Selectivity in Gold-Mediated Dearomative Pyrrole–Alkene Cycloaddition to Access 7-Azanorbornenes",
+  "au": "Junying Wang … Catherine S. J. Cazin",
+  "tag": "Dearomatization",
+  "ab": "Direct intermolecular dearomative cycloadditions of pyrroles with alkenes would provide concise access to 7-azanorbornene architectures, but this reactivity remains challenging because pyrrole dearomatization must occur with control over regio- and stereochemical outcome. Herein, we report a gold-mediated energy transfer dearomative cycloaddition of protected pyrrole-derived substrates with alkenes that proceeds with unanticipated [4 + 2] selectivity. The transformation converts planar pyrrole derivatives and a range of unactivated, functionalized, cyclic, and structurally complex alkenes into highly functionalized azabicyclo[2.2.1] frameworks under mild photochemical conditions. Millimole-scale synthesis and representative hydrolysis and hydrogenation reactions demonstrate the synthetic utility of the resulting 7-azanorbornenes. Mechanistic studies and DFT calculations support triplet energy transfer and account for the observed [4 + 2] selectivity over the competing [2 + 2] pathway.",
+  "doi": "10.1021/jacs.6c20437",
+  "ab_full": true,
+  "score": 13.6,
+  "img": "data/toc/10.1021_jacs.6c20437__search.png",
+  "img_src": "https://pubs.acs.org/jacsat/latest-articles"
+ },
+ {
+  "date": "2026-12-26",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Asymmetric Synthesis of Stelliferin D, Globostelletins C and D",
+  "au": "Hong-Yi Yuan … Zhen Yang",
+  "tag": "Asymmetric catalysis",
+  "ab": "The first asymmetric synthesis of stelliferin D, a member of the isomalabaricanes triterpenoid, was achieved in 13 steps from commercially available sclareolide. The approach is distinguished by two key transformations: an engineered P450BM3-catalyzed regio- and stereoselective C–H oxidation for installation of the C3-β hydroxyl group, and a nickel-mediated alkylative cyclization of ynals for the construction of the trans–syn–trans 6/6/5 core and the tetrasubstituted C13═C14 alkene with exceptional regio- and stereocontrol. Furthermore, late-stage diversification of a common alkynyl intermediate allows stereodivergent access to globostelletins C and D. This modular strategy offers a concise and versatile route to structurally and geometrically diverse isomalabaricane terpenoids.",
+  "doi": "10.1021/jacs.6c18968",
+  "ab_full": true,
+  "score": 14.3,
+  "img": "https://imgs.search.brave.com/-DGCcnn9MHSx2FUNtLKmXzt4uiQW1t0fmuEBVmuFkz4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9q/YWNzYXQvcGFwLzEw/LjEwMjFfamFjcy42/YzE4OTY4LzEvbV9q/YTZjMTg5NjhfMDAw/NC5zdmc_RXhwaXJl/cz0xODAxMzcwMTAz/JlNpZ25hdHVyZT1C/dWhpb2lJV1NSLXMx/RnhyaGVRcVJvMDcx/Mlhwa0M2OUVlQkht/WVpiUEpvMH5YVW43/ME96dUNSbW9qVVpB/R1E4ampZVmNQMjYw/ZWVRUDBmV3dyNH53/WHVTalhrakdnYW51/U3VkWk9ETVEzMkx0/OW9HY2NDRWVFd2tV/WE8tVDhReWE3U0h4/MktMa3U0SGgxb2V3/RUcyNy1BTUl4VVpC/aHh-Vnd4d1JldlR5/Zm16d01MWGRKZjRx/U1gxdUk2TDhhbW5Y/ZG1qM35Ca1hubnI0/TzN-eC15QjU4cnFn/SHQ0eFdmRXM5SjNn/LUlzQmpBNndmbnI3/cEt1M1RlaVlKdGJ4/REdDMGZld0JNeWNG/UzdHQnpuenVIYnJY/aXg1NTZRTmRiQXpF/dks5WFYtMFBEaTVY/ZjJjdllmZWNIUGxz/MVhxWFd5WVFRQzJp/RXd3ajg5Y2R0eUgz/aFJHZlFfXyZLZXkt/UGFpci1JZD1BUEtB/SUU1RzVDUkRLNlJE/M1BHQQ",
+  "img_src": "https://pubs.acs.org/jacsat/latest-articles"
+ },
+ {
+  "date": "2026-12-26",
+  "j": "J. Am. Chem. Soc.",
+  "t": "Enantioselective Anti-Michael-Type Coupling of Olefins with Aryl Halides via Paired Electrocatalysis",
+  "au": "Long Zou … Qingquan Lu",
+  "tag": "Asymmetric catalysis",
+  "ab": "Asymmetric electrosynthesis has recently become an important means of constructing chiral molecular architectures, although asymmetric paired electrocatalysis based on the integration of two distinct catalysts at both electrodes remains a formidable challenge. Herein, we report a novel paired cobalt–nickel electrocatalytic system allowing dynamic anion-modulated potential regulation of the cobalt center that mitigates the long-standing short-circuit issue associated with electrolysis. Leveraging this system, an unprecedent approach to the highly enantioselective anti-Michael-type hydroarylation of α,β-unsaturated olefins based on a distinct radical pathway was developed. A broad array of aryl and azaheteroaryl halides (X = Cl, Br, I) was shown to readily react under remarkably mild conditions, furnishing a diverse set of α-arylated products, including esters, phosphonates, alkynes, arenes, and silanes, with high to excellent yields and enantioselectivities. The synthetic utility of this protocol was further demonstrated by the efficient preparation of numerous pharmaceuticals and biologically active molecules.",
+  "doi": "10.1021/jacs.6c22224",
+  "ab_full": true,
+  "score": 8.6,
+  "img": "data/toc/10.1021_jacs.6c22224__search.png",
+  "img_src": "https://pubs.acs.org/jacsat/latest-articles"
+ },
+ {
+  "date": "2026-12-26",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Polytetrafluoroethylene for Mechanochemical Halogen‐Atom Transfer: En Route to Thioethers",
+  "au": "Jingbo Yu … Weike Su",
+  "tag": "Natural products",
+  "ab": "We report a sustainable mechanochemical platform for C–S bond construction that repurposes commodity polytetrafluoroethylene (PTFE) as a recyclable mechanoradical reservoir. Upon mechanical activation, PTFE‐derived radicals trigger direct halogen atom transfer of organic halides, generating carbon‐centered radicals that couple with disulfides to furnish structurally diverse thioethers, including (hetero)aryl–alkyl, alkyl–alkyl, and (hetero)aryl–(hetero)aryl architectures. The methodology enables late‐stage functionalization of complex pharmaceuticals and natural products, as well as the direct synthesis of thioether‐containing drugs and a PROTAC candidate. When alkenyl or alkynyl sulfones are employed as radical acceptors, trace iron leached from milling equipment acts as an in situ reductant to achieve dual functionalization of organic halides, concurrently generating functionalized alkenes or alkynes and thioethers while valorizing the conventionally wasted sulfonyl moiety. The protocol is readily scaled up by twin‐screw reactive extrusion for continuous lansoprazole thioether synthesis, with post‐reaction residues repurposed as reactive fluorinating agents. This work establishes a general and scalable mechanochemical radical platform that redefines commodity polymers as sustainable reagents in synthetic chemistry.",
+  "doi": "10.1002/anie.6098938",
+  "ab_full": true,
+  "score": 9.3,
+  "img": "https://onlinelibrary.wiley.com/cms/asset/cccfd389-ddde-49e4-a8ca-ad2f0d2d3940/anie76399-gra-0001-m.png",
+  "search_n": 1,
+  "search_tried": "2026-12-27",
+  "search_v": 3
+ },
+ {
+  "date": "2026-12-26",
+  "j": "Angew. Chem. Int. Ed.",
+  "t": "Highly Enantioselective Synthesis of Styrene Isosteres Through Late‐Stage Ligand Modification",
+  "au": "Dan Liu … Zhuangzhi Shi",
+  "tag": "Asymmetric catalysis",
+  "ab": "Saturated isosteres of aromatic rings have emerged as privileged motifs for expanding three‐dimensional chemical space in medicinal chemistry. Despite their potential, enantioselective access to substituted styrene isosteres remains largely unresolved. Herein, we report a highly enantioselective palladium‐catalyzed coupling of vinyl bromides with a meso ‐diboron reagent derived from norbornadiene, enabling direct access to olefin‐substituted boron‐containing nortricyclanes. A key feature of this strategy is the rapid generation of stereochemically diverse oxaphosphole ligands through late‐stage modification enabled by rhodium‐catalyzed P(III)‐directed C–H activation, allowing systematic optimization of the ligand environment for this challenging asymmetric transformation. The resulting system tolerates a broad range of vinyl bromides, delivering the corresponding nortricyclanes in high yields and excellent enantioselectivities. By addressing a longstanding challenge in the asymmetric synthesis of chiral styrene isosteres, this work expands the accessible chemical space of stereochemically defined arene surrogates and highlights late‐stage ligand modification as an effective strategy for accelerating catalyst discovery.",
+  "doi": "10.1002/anie.2430368",
+  "ab_full": true,
+  "score": 14.8,
+  "img": "https://onlinelibrary.wiley.com/cms/asset/18e0b88f-1bfc-4abb-b6a0-361ff85246dc/anie76394-gra-0001-m.png",
+  "search_n": 1,
+  "search_tried": "2026-12-27",
+  "search_v": 3
+ },
+ {
   "date": "2026-12-25",
   "j": "J. Am. Chem. Soc.",
   "t": "Electrochemical Transcarbonylation of Carboxylic Acids for the Synthesis of Chiral Ketones",
@@ -9,10 +78,8 @@
   "doi": "10.1021/jacs.6c25011",
   "ab_full": true,
   "score": 10.0,
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c25011/asset/images/medium/ja6c25011_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-25",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/Yh6uY-F5Eu-ZTqbXHuQ0yTW6qQkLdXHnLESiVu-KBII/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9q/YWNzYXQvcGFwLzEw/LjEwMjFfamFjcy42/YzI1MDExLzEvbV9q/YTZjMjUwMTFfMDAw/Ni5zdmc_RXhwaXJl/cz0xODAxMzcwMTAz/JlNpZ25hdHVyZT1K/QkpkYzZ0ZEg5MGkt/fmZ2fnlWZzk2UGdr/YkZyMU9WUUVCemY4/WFJJQXU0VFdTa0hn/VUxocm10Z0VUYXY5/VzRROXBZN2xYbGdZ/am1XLX45OW51NFBa/OH4xaDQ1UlVqfmtZ/Vm1jcFdaOHdsUjNp/MEdOeVpKeklaVHRS/Z29LfkNzR2NmTlgt/OEh0YkVSWn5pcXYx/MTQ4Wm9DVU9HWnh1/OUFBS1dOSWdnUX4z/dEowRVB5VFI2S2hv/bW9Ic1BXSENNaFpH/TkJKcDFkOVVXN0Zo/ZTZvQndCYk9KVEJj/Mmp4WVhyUUhpU1VR/UX5DNlVBUGR5V0Nn/VHR6Mn5QNGdtYWdh/TVI3c0V4czc4di1l/OEw2dXZiOUZldVQz/RUEyRGtuN3ZwZUVj/cVJNUVNVcmJQSDUz/ck0xcGhGfkN6bFRF/N1VmQ216aXBBV3Q2/VEhpNjZXfjJQRTZI/NU0zb0FfXyZLZXkt/UGFpci1JZD1BUEtB/SUU1RzVDUkRLNlJE/M1BHQQ",
+  "img_src": "https://pubs.acs.org/jacsat/latest-articles"
  },
  {
   "date": "2026-12-25",
@@ -25,8 +92,8 @@
   "ab_full": true,
   "score": 12.5,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c09099/asset/images/medium/cs6c09099_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-25",
+  "search_n": 2,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -65,10 +132,8 @@
   "doi": "10.1002/anie-26-25654",
   "ab_full": true,
   "score": 9.0,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/2ca80a28-1d76-4c2e-ad42-39ac54733bbd/anie76365-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-12-25",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/lAsa0m4gsAb5hnyqZ0cX-mpUUgPH6A9C3yjpTa7CwIo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvOGEwY2Ew/YTEtMjIzNy00ZGU5/LWJkMTYtMjY5NDFl/YzlkMjNhL2FuaWU3/NjM2NS1ncmEtMDAw/Mi5wbmc",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie-26-25654"
  },
  {
   "date": "2026-12-24",
@@ -80,10 +145,8 @@
   "doi": "10.1002/anie-26-25468",
   "ab_full": true,
   "score": 14.8,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/1ba26d88-177c-4083-af25-0c9f37cee85c/anie76405-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-12-25",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/9FLwd1La7b2eFzpYgIS_Hts__sJrNFhpg0HAIaoztxI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvZWUxMTc2/ZDMtYzJiMi00NDA3/LWEwNjEtMGE2NTU5/YzFiMjE2L2FuaWU3/NjQwNS1maWctMDAw/Mi1tLnBuZw",
+  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie-26-25468"
  },
  {
   "date": "2026-12-24",
@@ -96,8 +159,8 @@
   "ab_full": true,
   "score": 7.7,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c07881/asset/images/medium/cs6c07881_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-25",
+  "search_n": 2,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -111,8 +174,8 @@
   "ab_full": true,
   "score": 14.3,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08531/asset/images/medium/cs6c08531_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-25",
+  "search_n": 2,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -126,8 +189,8 @@
   "ab_full": true,
   "score": 7.9,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c23706/asset/images/medium/ja6c23706_0001.gif",
-  "search_n": 2,
-  "search_tried": "2026-12-25",
+  "search_n": 3,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -140,10 +203,8 @@
   "doi": "10.1021/jacs.6c20131",
   "ab_full": true,
   "score": 8.8,
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c20131/asset/images/medium/ja6c20131_0001.gif",
-  "search_n": 2,
-  "search_tried": "2026-12-25",
-  "search_v": 3
+  "img": "https://imgs.search.brave.com/qbQrXIntmMwfKdZ5OyYCCqXFZX-o0WZ6QZ9Zqa3okUk/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9q/YWNzYXQvcGFwLzEw/LjEwMjFfamFjcy42/YzIwMTMxLzEvbV9q/YTZjMjAxMzFfMDAw/Ni5zdmc_RXhwaXJl/cz0xODAxMTA1ODg2/JlNpZ25hdHVyZT0x/ejA0eWNBYXhVfjFu/NGYzbHE0azBUUExL/YUV6elp2M09tWmQ0/UnltTnpaVk05cksz/bmVjMS1kQ1FmVjI3/T09xRmtTWldjaXFL/RG5lSjBEeHFJSk1S/N2JnRjVodmNaRWlW/eTl4d2JiRUw1QWhr/VEJKVUlZRWRCRDF6/dGhBSUd2aW1wTDFs/c2RsNUdNZEdheG9J/SWtoN3RRNjJRTTFs/dW1ITFNvN3cyLUR5/VXQzYUJnOGJ-OGhT/NTA3aVNyZmVHUTAz/dFZMamxmS05zYWF3/eVl6MHRacEpNUElW/NXRibUZUVWNUZWtE/Y2QxV2YtR1ZMazlN/WkwwRzkwNGVza1Ez/WU9xQllDQmZLaWFC/LXpVcDc0bnZGa2p-/SDRzM01-WXJ3SHZF/Tkg2aGhXMmVEWEJl/LTJFeDlvdmdSeHdP/aGtLZkd3bGxEdXJ1/SjB2Y2dpeG5URnV3/MnduNVFfXyZLZXkt/UGFpci1JZD1BUEtB/SUU1RzVDUkRLNlJE/M1BHQQ",
+  "img_src": "https://pubs.acs.org/jacsat/article-abstract/doi/10.1021/jacs.6c20131/5498846/Pd-Catalyzed-meta-C-H-Sulfenylation-with-an?redirectedFrom=fulltext"
  },
  {
   "date": "2026-12-23",
@@ -155,10 +216,8 @@
   "doi": "10.1021/jacs.6c18670",
   "ab_full": true,
   "score": 13.5,
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c18670/asset/images/medium/ja6c18670_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-25",
-  "search_v": 3
+  "img": "data/toc/10.1021_jacs.6c18670__search.png",
+  "img_src": "https://pubs.acs.org/jacsat/latest-articles"
  },
  {
   "date": "2026-12-23",
@@ -171,8 +230,8 @@
   "ab_full": true,
   "score": 10.0,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c21293/asset/images/medium/ja6c21293_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-25",
+  "search_n": 2,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -212,8 +271,8 @@
   "ab_full": true,
   "score": 10.2,
   "img": "https://onlinelibrary.wiley.com/cms/asset/f357c7ff-1268-4bb0-bd78-a38c98cce910/anie76380-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-12-25",
+  "search_n": 2,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -228,21 +287,6 @@
   "score": 7.8,
   "img": "https://imgs.search.brave.com/7wnnQdCKIp9-IHKkVFYU_IIG2wfSo1scbmJMMbrzBcY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvNDcwOTQ5/Y2ItMjllMC00YThi/LWJlYmUtNTI1MTU4/ZTc2MTgwL2FuaWU3/NjM3Ny1ncmEtMDAw/MS1tLnBuZw",
   "img_src": "https://lifescience.net/entries/953718/acetylene-as-a-c2-bridge-for-modular-14dicarbonyl-"
- },
- {
-  "date": "2026-12-23",
-  "j": "Angew. Chem. Int. Ed.",
-  "t": "Photoexcited Pd‐Catalyzed Intermolecular Amide‐Heck Coupling of Carbamoyl Chlorides",
-  "au": "Vidhyadhar Patil … Debabrata Maiti",
-  "tag": "Synthetic methodology",
-  "ab": "The synthesis of α , β ‐unsaturated amides remain a challenge in organic synthesis, as traditional methods often rely on multi‐step protocols, toxic carbon monoxide, or poor stereoselectivity. While the Mizoroki−Heck reaction is a cornerstone of C(sp 2 )−C(sp 2 ) bond formation, the intermolecular coupling of alkenes with carbamoyl species has remained elusive due to the thermodynamic instability of metal−carbamoyl complexes and their propensity for decarbonylation. Herein, we report the first photoexcited palladium‐catalyzed intermolecular carbamoylative Heck reaction of carbamoyl chlorides with vinyl arenes. By utilizing light activation, we circumvent the challenges of migratory insertion and decarbonylation, enabling the direct construction of highly functionalized unsaturated amides under mild, room‐temperature conditions. This protocol provides excellent stereocontrol for monosubstituted vinyl arenes and utilizes readily available carbamoyl chlorides, offering a highly atom‐economical and versatile strategy for accessing valuable amide motifs.",
-  "doi": "10.1002/anie.1910911",
-  "ab_full": true,
-  "score": 7.5,
-  "img": "https://onlinelibrary.wiley.com/cms/asset/66a1c0a3-d71c-4c7b-a51b-27f181da180f/anie76335-gra-0001-m.png",
-  "search_n": 1,
-  "search_tried": "2026-12-25",
-  "search_v": 3
  },
  {
   "date": "2026-12-23",
@@ -268,22 +312,9 @@
   "ab_full": true,
   "score": 10.3,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c07435/asset/images/medium/cs6c07435_0001.gif",
-  "search_n": 1,
-  "search_tried": "2026-12-25",
+  "search_n": 2,
+  "search_tried": "2026-12-27",
   "search_v": 3
- },
- {
-  "date": "2026-12-22",
-  "j": "J. Am. Chem. Soc.",
-  "t": "Formal Methylation of Alkenes",
-  "au": "Guang Chen … Hai-Jun Zhang",
-  "tag": "Synthetic methodology",
-  "ab": "The magic methyl effect is well established in medicinal chemistry, but despite its significance, extending this principle to alkenes remains a formidable challenge. Here we report a strategy for formal methylation of alkenes through the strategic merger of Baran reductive olefin coupling with Norrish type II fragmentation. The reaction enables a formal H-to-Me transformation of monosubstituted terminal alkenes, converting them into 2-methyl-substituted terminal alkenes in a one-pot process under air. The transformation features broad substrate scope and excellent functional group tolerance, enabling late-stage methylation of complex bioactive molecules. Biological studies of magnolol and its methylated analogues further demonstrated the potential of formal alkene methylation to modulate biological activity.",
-  "doi": "10.1021/jacs.6c20920",
-  "ab_full": true,
-  "score": 7.5,
-  "img": "https://imgs.search.brave.com/7IDWZpEz8IsapSiuRT7XIHQgkG-k-jhIes2lnl8n22U/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9q/YWNzYXQvcGFwLzEw/LjEwMjFfamFjcy42/YzIwOTIwLzEvbV9q/YTZjMjA5MjBfMDAw/Ny5zdmc_RXhwaXJl/cz0xODAwOTg0NDk2/JlNpZ25hdHVyZT1w/fnI2d2FNVjJvMUhW/OVJaamk5a2lxbG9N/ejZRckNmNy0xTWNz/VUZnWVlCUzVCSENX/WmpKSXRuZDJHSHFk/fllsc0RTZ1JMVkQ3/UmN0eXBSUWxPVmV1/aGZhWEVNU2drM0hK/dVpydng1ZUdkLVJW/YnRKSDExRmM3dHpz/c3ZMa2dWbTE1Z21M/djA0VmRBZzR1SXk0/OFB6eHI4RjFrVmUy/TzVQM35SOFpDQUll/SjAwck1jaFdKUjdC/UkdDZnhHcDFxZzNC/N09ULXlGcGZsQWR1/RXlQMnhOMjhvUGlx/WTdlZlZ3dEwtTUFi/aEpGMWlIcTYxYzBC/ZVlGamNIUkNHNXZJ/MmFLYU1FNnZqcXFP/N1JXQVZYQ2RoTldw/aHB-ZFFVNmRteUZJ/Tlcwcmd1VlFBY2wz/SEVBU0lFS0pBaUhn/bVl2RFdHQ0NBdHpR/cTBTNWRmbndYc0ts/UFBoR2dfXyZLZXkt/UGFpci1JZD1BUEtB/SUU1RzVDUkRLNlJE/M1BHQQ",
-  "img_src": "https://pubs.acs.org/jacsat/article-abstract/doi/10.1021/jacs.6c20920/5497867/Formal-Methylation-of-Alkenes?redirectedFrom=fulltext"
  },
  {
   "date": "2026-12-22",
@@ -296,8 +327,8 @@
   "ab_full": true,
   "score": 7.7,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c09130/asset/images/medium/cs6c09130_0001.gif",
-  "search_n": 2,
-  "search_tried": "2026-12-25",
+  "search_n": 3,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -311,8 +342,8 @@
   "ab_full": true,
   "score": 14.3,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08159/asset/images/medium/cs6c08159_0001.gif",
-  "search_n": 2,
-  "search_tried": "2026-12-25",
+  "search_n": 3,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -338,8 +369,8 @@
   "ab_full": true,
   "score": 15.3,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c24237/asset/images/medium/ja6c24237_0001.gif",
-  "search_n": 3,
-  "search_tried": "2026-12-25",
+  "search_n": 4,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -353,8 +384,8 @@
   "ab_full": true,
   "score": 13.8,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08471/asset/images/medium/cs6c08471_0001.gif",
-  "search_n": 3,
-  "search_tried": "2026-12-25",
+  "search_n": 4,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -380,22 +411,9 @@
   "ab_full": true,
   "score": 12.3,
   "img": "https://onlinelibrary.wiley.com/cms/asset/921d5b1c-f7a3-442c-b85c-746ee9afa041/anie76259-gra-0001-m.png",
-  "search_n": 2,
-  "search_tried": "2026-12-25",
+  "search_n": 3,
+  "search_tried": "2026-12-27",
   "search_v": 3
- },
- {
-  "date": "2026-12-21",
-  "j": "Angew. Chem. Int. Ed.",
-  "t": "Fluorinated Biphenyl Radical Cations: A Tunable High‐Potential Redox Platform at the Boundary of Electron Transfer and Ligand‐Forming Oxidation",
-  "au": "Konstantin Kloiber … Ingo Krossing",
-  "tag": "Radical chemistry",
-  "ab": "Strong redox reagents are essential for electron‐transfer reactions and are typically discussed only in terms of their formal redox potential, E°’ . By contrast, as defined here, their chemical reactivity is equally determined by whether the reduced reagent remains a spectator, with the oxidant acting as a true deelectronator, or participates in product formation as a ligand‐forming oxidant. Here, the radical cation salts of di‐, tetra‐ and hexafluorinated biphenyl (biphenyl F ) constitute a tunable redox platform bridging these two regimes. Four biphenyl F radical cations were synthesized. With E°’ values ranging from 1.53 to 2.12 V vs Fc +/0 (cyclic voltammetry in 1,2,3,4‐F 4 C 6 H 2 (4FB)), they approach the practical stability limits imposed by the solvents (fluorobenzenes) and/or the counterion [Al(OR F ) 4 ] – (R F = C(CF 3 ) 3 ). The π‐radical cations with partial quinoidal character were characterized by single‐crystal x‐ray diffraction, EPR, and vibrational spectroscopy, as well as high‐level quantum chemical calculations. Initial reactivity studies demonstrate that even the simplest member [F‐C 6 H 4 ‐C 6 H 4 ‐F] + ( E°’ = 1.53 V) can function either as a ligand‐forming oxidant, affording Ga + , [Hg 3 ] 2+ and Cu + salts that coordinate biphenyl F as a ligand, or as a true deelectronator, as demonstrated by the synthesis of [Fe(CO) 5 ] + and nickel carbonyl cation salts, in which the neutral biphenyl F remains non‐interacting. Thus, this work establishes biphenyl F radical cation salts as a versatile high‐potential reagent platform in which redox power, counterion compatibility, and weak ligand‐forming ability can be finely balanced within a single molecular framework.",
-  "doi": "10.1002/anie.7515392",
-  "ab_full": true,
-  "score": 7.4,
-  "img": "https://imgs.search.brave.com/D7PO1imLK6n88rFutAslxY6_r4bc8RtE55yOc2Wnm3M/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vbmxp/bmVsaWJyYXJ5Lndp/bGV5LmNvbS9jbXMv/YXNzZXQvMTBmNDcz/YWEtNzI3Mi00NjJi/LWJlNjUtM2I1MmEy/MDUyNzZjL2FuaWU3/NjExNS1ncmEtMDAw/Mi5wbmc",
-  "img_src": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7515392"
  },
  {
   "date": "2026-12-19",
@@ -485,8 +503,8 @@
   "ab_full": true,
   "score": 7.9,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c22193/asset/images/medium/ja6c22193_0001.gif",
-  "search_n": 4,
-  "search_tried": "2026-12-25",
+  "search_n": 5,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -499,10 +517,8 @@
   "doi": "10.1021/acscatal.6c07144",
   "ab_full": true,
   "score": 10.2,
-  "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c07144/asset/images/medium/cs6c07144_0001.gif",
-  "search_n": 4,
-  "search_tried": "2026-12-25",
-  "search_v": 3
+  "img": "data/toc/10.1021_acscatal.6c07144__search.png",
+  "img_src": "https://pubs.acs.org/accacs/article-abstract/doi/10.1021/acscatal.6c07144/5496159/Stepwise-Arene-C-H-Amidation-Enabled-by-an?redirectedFrom=fulltext"
  },
  {
   "date": "2026-12-17",
@@ -515,8 +531,8 @@
   "ab_full": true,
   "score": 9.3,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08281/asset/images/medium/cs6c08281_0001.gif",
-  "search_n": 4,
-  "search_tried": "2026-12-25",
+  "search_n": 5,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -530,8 +546,8 @@
   "ab_full": true,
   "score": 10.5,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c15278/asset/images/medium/ja6c15278_0001.gif",
-  "search_n": 5,
-  "search_tried": "2026-12-25",
+  "search_n": 6,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -544,10 +560,8 @@
   "doi": "10.1021/jacs.6c23593",
   "ab_full": true,
   "score": 11.3,
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c23593/asset/images/medium/ja6c23593_0001.gif",
-  "search_n": 5,
-  "search_tried": "2026-12-25",
-  "search_v": 3
+  "img": "data/toc/10.1021_jacs.6c23593__search.png",
+  "img_src": "https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c23593/5495695/Organocatalytic-Enantioselective-Convergent"
  },
  {
   "date": "2026-12-16",
@@ -635,8 +649,8 @@
   "ab_full": true,
   "score": 11.3,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c21366/asset/images/medium/ja6c21366_0001.gif",
-  "search_n": 5,
-  "search_tried": "2026-12-25",
+  "search_n": 6,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -650,8 +664,8 @@
   "ab_full": true,
   "score": 8.7,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c21223/asset/images/medium/ja6c21223_0001.gif",
-  "search_n": 5,
-  "search_tried": "2026-12-25",
+  "search_n": 6,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -717,8 +731,8 @@
   "ab_full": true,
   "score": 12.3,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08980/asset/images/medium/cs6c08980_0001.gif",
-  "search_n": 5,
-  "search_tried": "2026-12-25",
+  "search_n": 6,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -809,8 +823,8 @@
   "ab_full": true,
   "score": 7.8,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c14282/asset/images/medium/ja6c14282_0001.gif",
-  "search_n": 5,
-  "search_tried": "2026-12-25",
+  "search_n": 6,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -876,8 +890,8 @@
   "ab_full": true,
   "score": 8.5,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c18087/asset/images/medium/ja6c18087_0001.gif",
-  "search_n": 7,
-  "search_tried": "2026-12-25",
+  "search_n": 8,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -956,8 +970,8 @@
   "ab_full": true,
   "score": 10.3,
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c13743/asset/images/medium/ja6c13743_0001.gif",
-  "search_n": 7,
-  "search_tried": "2026-12-25",
+  "search_n": 8,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -1035,8 +1049,8 @@
   "ab_full": true,
   "score": 12.8,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c08411/asset/images/medium/cs6c08411_0001.gif",
-  "search_n": 8,
-  "search_tried": "2026-12-25",
+  "search_n": 9,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -1063,8 +1077,8 @@
   "ab_full": true,
   "score": 12.1,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c09695/asset/images/medium/cs6c09695_0001.gif",
-  "search_n": 7,
-  "search_tried": "2026-12-25",
+  "search_n": 8,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -1260,18 +1274,6 @@
   "ab_full": false,
   "score": 9.0,
   "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41557-026-02279-3/MediaObjects/41557_2026_2279_Fig1_HTML.png"
- },
- {
-  "date": "2026-12-07",
-  "j": "Nature Communications",
-  "t": "Nickel-catalyzed enantioselective C(sp3)-C(sp3) cross-coupling of styrenyl aziridines with unactivated olefins",
-  "au": "Yunqi Liu … Yang Gao",
-  "tag": "Asymmetric catalysis",
-  "ab": "Abstract available at the publisher (DOI link).",
-  "doi": "10.1038/s41467-026-79897-5",
-  "ab_full": false,
-  "score": 7.5,
-  "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79897-5/MediaObjects/41467_2026_79897_Fig1_HTML.png"
  },
  {
   "date": "2026-12-07",
@@ -1479,8 +1481,8 @@
   "ab_full": true,
   "score": 11.4,
   "img": null,
-  "search_n": 9,
-  "search_tried": "2026-12-23",
+  "search_n": 10,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -1546,8 +1548,8 @@
   "ab_full": true,
   "score": 11.3,
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c09390/asset/images/medium/cs6c09390_0001.gif",
-  "search_n": 8,
-  "search_tried": "2026-12-23",
+  "search_n": 9,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -1600,19 +1602,6 @@
   "ab_full": true,
   "score": 8.8,
   "img": "data/toc/10.1021_acscatal.6c08553__search.png",
-  "img_src": "https://pubs.acs.org/accacs/latest-articles"
- },
- {
-  "date": "2026-12-01",
-  "j": "ACS Catal.",
-  "t": "Enzymatic Stereodivergent Construction of 1,4-Nonadjacent Stereocenters via Cofactor Relay",
-  "au": "Hongkui Wang … Yang Gu",
-  "tag": "Asymmetric catalysis",
-  "ab": "The precise construction of remote stereocenters underpins modern drug discovery but stands as an enduring challenge in asymmetric synthesis. While synergistic dual catalysis has enabled the assembly of contiguous 1,2-stereocenters, expanding this bimolecular activation strategy to remote 1,4-frameworks introduces undesirable intrinsic geometric and chemical constraints. Herein, we report a programmable, biocatalytic cofactor relay platform that enables the comprehensive stereodivergent synthesis of architectures bearing 1,4-remote stereocenters. Through the modular integration of engineered flavin-dependent “ene”-reductases with nicotinamide-dependent oxidoreductases, streamlined access to all four possible stereoisomers was achieved with up to &gt;99% yield, &gt;99:1 e.r., and &gt;99:1 d.r. Detailed mechanistic investigations, complemented by theoretical calculations, support a ground-state pathway involving single-electron-transfer-induced radical generation and addition via a quaternary electron donor−acceptor complex, followed by proposed flavin mononucleotide semiquinone-mediated stereochemical termination, with strict anaerobic conditions required to minimize oxygen-mediated quenching of radical intermediates. This transition-metal-free approach offers a general paradigm for navigating distal chemical space in privileged, complex molecular scaffolds.",
-  "doi": "10.1021/acscatal.6c06312",
-  "ab_full": true,
-  "score": 7.3,
-  "img": "https://imgs.search.brave.com/nqR3euRc479mkVjeJKF4LCps_HujmHZ28Rij9axJy74/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9h/Y2NhY3MvcGFwLzEw/LjEwMjFfYWNzY2F0/YWwuNmMwNjMxMi8x/L21fY3MtMjAyNi0w/NjMxMnNfMDAwNi5z/dmc_RXhwaXJlcz0x/Nzk5NzQ3MjcyJlNp/Z25hdHVyZT1NMDE0/SjB2a01mM3JUZGJj/fnQydi13U1JPWlRO/eVdSZHJhREpvSnVJ/SHdwQ0NYMEhhc0w3/OUVtMGt3THhXZXQ0/dS1ZVjBJWWdlNFlK/S2xRTXhydnBBa1hV/T0JpUG43ZWFLclBM/akVTa3MxRWRleUZa/cHFKcVBjSFhLUzNk/YngxWTNLc29ZYUxo/NUVLTGdPblpGUUZB/ZlJDfjNMcFJ5Qlo4/YktQQWZkdGRLU1c5/NzhOU2tqc2JkRH5o/emwxVHBMZjY5LW4t/SVNjTE5TTGstUH5l/NjVnSEc5TmZPZDZu/WjJmcHJwSzRZNGJD/SE1yVTZIQ2JBcEtU/cC1QUXpuc0gwNzZT/STI5dW9iUlVBY350/MWJndE04RFptTzNK/TmtsY0FJeENlRGxq/ekdaLUVDZVZkUXZO/Q0xpYkw1c0JMaElN/cjMzMU1WbW1Uby03/MXo0VzVQUENnRVdG/d3dfXyZLZXktUGFp/ci1JZD1BUEtBSUU1/RzVDUkRLNlJEM1BH/QQ",
   "img_src": "https://pubs.acs.org/accacs/latest-articles"
  },
  {
@@ -10813,8 +10802,8 @@
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c01703/asset/images/medium/cs6c01703_0001.gif",
   "ab_full": true,
   "score": 12.3,
-  "search_n": 1,
-  "search_tried": "2026-10-26",
+  "search_n": 2,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -10826,11 +10815,9 @@
   "ab": "Glycosylation of drug molecules offers an effective strategy to modulate pharmacological properties, and late-stage C–H glycosylation represents an appealing yet challenging strategy for direct molecular diversification. Current chemical and enzymatic methods often exhibit strong substrate dependence and limited control over site- and stereoselectivity, restricting their general applicability. Here, we describe a general platform that integrates highly site-selective aromatic C–H thianthrenation with stereoretentive palladium-catalyzed glycosyl cross-coupling, enabling access to both α- and β- C -glycosylated drug derivatives, including direct coupling with fully unprotected sugars. By exploiting complementary direct C–H and C–B thianthrenation pathways, this strategy enables regiodivergent synthesis of a broad range of C -glycosylated drug analogs. Within the context of organothianthrenium chemistry, this work establishes a stereospecific C(sp 3 )–C(sp 2 ) cross-coupling mode for glycosyl nucleophile. In vivo studies in Caenorhabditis elegans reveal that C- glycosylation of small-molecule drugs can substantially modulate antitumor efficacy and neuroprotection. Moreover, glycosyl stannanes are shown to exhibit intrinsic antitumor activity and therapeutic potential in Huntington’s disease models. Collectively, this late-stage C–H glycosylation platform provides a general and precise strategy for drug glycodiversification, accelerating sugar-based drug discovery and expanding the toolbox for late-stage functionalization of pharmaceutical molecules.",
   "doi": "10.1021/jacs.6c03690",
   "ab_full": true,
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c03690/asset/images/medium/ja6c03690_0001.gif",
+  "img": "https://imgs.search.brave.com/OPbOkq-BqEEM2iDM-YVDmDljewZF99xnM0oUh9Mzmhw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9q/YWNzYXQvMTQ4LzI1/LzEwLjEwMjFfamFj/cy42YzAzNjkwLzIv/bV9qYTZjMDM2OTBf/MDAxMS5zdmc_RXhw/aXJlcz0xNzk3NTYx/MTE3JlNpZ25hdHVy/ZT1mT1VvNVNUVDR0/fm1RM05EUVlGSlNr/eGJLcUViVjFPcjlE/NkNoMFd4anVISkUt/bG5RaXZDdG5ETE0x/dnRqVmptNkFHa0k2/UnYzR3lybDBJdjVm/VG9ZOGhHQ3hxTTJN/YVBNR0tnd1BKUHdC/VlY1S3VxOVdGOEJZ/bVI4NUx5SWtSTEtw/M3FoOGxrVnZEakhX/Ymszfk5ZeGtGU1JF/Q2M3UkJrVnRVREJK/dmtlcHNwekNxa09S/SFZUekxxNEZKbDJY/akd2UFRyb3B1NHk5/bVJYM3hVNnJzLTJN/UUFoQXFEUndCaWJi/MUlWTDVmVVBkcmlh/ZGxlN2d3NHJOT2xO/azRqbHNQcGRDbC1L/NEt4Wm94TjYzVXZw/MWlvN1Z1WHQ4YUgx/OXIyZ0RSNnBROVpP/WGF1WjMwbkVXUjZ-/cURrczczVEt-aDNM/cThLakZMYUhCRUlI/LWlxSml0eEFfXyZL/ZXktUGFpci1JZD1B/UEtBSUU1RzVDUkRL/NlJEM1BHQQ",
   "score": 12.8,
-  "search_n": 1,
-  "search_tried": "2026-10-26",
-  "search_v": 3
+  "img_src": "https://pubs.acs.org/jacsat/article-abstract/148/25/25788/5162746/Stereoretentive-and-Regioselective-Late-Stage-C-H?redirectedFrom=fulltext"
  },
  {
   "date": "2026-06-18",
@@ -10883,8 +10870,8 @@
   "img": "https://pubs.acs.org/cms/10.1021/acscatal.6c02704/asset/images/medium/cs6c02704_0001.gif",
   "ab_full": true,
   "score": 15.3,
-  "search_n": 1,
-  "search_tried": "2026-10-26",
+  "search_n": 2,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -10930,8 +10917,8 @@
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c03890/asset/images/medium/ja6c03890_0001.gif",
   "ab_full": true,
   "score": 12.3,
-  "search_n": 1,
-  "search_tried": "2026-10-26",
+  "search_n": 2,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -10942,12 +10929,10 @@
   "tag": "Natural products",
   "ab": "High Resolution Image Download MS PowerPoint Slide Medium-sized bridged heterocycles are highly attractive structural motifs in bioactive natural products and medicinal chemistry. However, their broader exploration remains limited due to the lack of concise and modular synthetic strategies, as their synthesis is challenged by unfavorable enthalpic and entropic constraints. Herein, we report an energy transfer (EnT)-catalyzed intermolecular (5 + 4) dearomative cycloaddition of furans with vinyl cyclopropanes, providing direct access to ( Z )-10-oxabicyclo[5.2.1]deca-3,8-diene scaffolds in a single step. Visible light triplet sensitization unlocks a distinct diene-type 1,4-biradical activation mode in furans. This triplet-state reactivity enables intermolecular higher-order (5 + 4) cycloadditions that remain inaccessible under conventional thermal activation. Mechanistic investigations support an energy transfer pathway and provide insights into the origin of the observed regioselectivity. The resulting partially unsaturated cycloadducts offer multiple synthetic handles for downstream functionalization, enabling rapid and modular incorporation of heterobicyclo[5.2.1]alkane motifs and highlighting their potential as versatile building blocks in synthetic chemistry.",
   "doi": "10.1021/jacs.6c00671",
-  "img": "https://pubs.acs.org/cms/10.1021/jacs.6c00671/asset/images/medium/ja6c00671_0001.gif",
+  "img": "https://imgs.search.brave.com/yrNXj1-YYiAvUXUD0_d9w3mSAzK8aRn8dQyFkuZRc6A/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hY3Mu/c2lsdmVyY2hhaXIt/Y2RuLmNvbS9hY3Mv/Y29udGVudF9wdWJs/aWMvam91cm5hbC9q/YWNzYXQvMTQ4LzI1/LzEwLjEwMjFfamFj/cy42YzAwNjcxLzIv/bV9qYTZjMDA2NzFf/MDAwNS5zdmc_RXhw/aXJlcz0xNzk5MTU0/Njk4JlNpZ25hdHVy/ZT1oME1EWkRKT04w/dXdGMGVNVzJUem0y/aWNTSWlQeUUzWnU4/QTBBeGE0eGxUTkxz/WEt2SzhTaldySGZs/VmVDaG40M05QUlFY/NnFONFlHd1FaQTd2/UDhqUzlvTC0za1NK/VVRGcGY4UEVjeDRS/dG9xWWJvZlI4eTBZ/YXg5RkpDcGcyVjU1/YX5DSWRBT2trWUZi/LUgwOVBhQVp-b2tm/N0lqZWZpeVU5TWhV/bW9LUGUySXl3aUhy/NVpRUHhDOFk5NENh/cktkU2NHbHZRWmg1/WUFZbklxbX5YTUlS/Q1ZoSUNsejNZMWFL/WERFOExqcVRLdVFo/NW9LdGlnS2FEMm9l/b25pVlhRRUJ0SGtZ/U1l-ZVBnaVJwQjFm/Q2M2eHg3eG5qNHlh/SndaUktaM2VWUFJu/MHNSS0pkdnR-WnVp/Z0FraDMwS0Y2aTR1/WUFFWXMxeGYzdDZj/S2Z1cDVqVHdfXyZL/ZXktUGFpci1JZD1B/UEtBSUU1RzVDUkRL/NlJEM1BHQQ",
   "ab_full": true,
   "score": 13.3,
-  "search_n": 1,
-  "search_tried": "2026-10-26",
-  "search_v": 3
+  "img_src": "https://pubs.acs.org/jacsat/article/148/25/25469/5157441/Accessing-Medium-Sized-Bridged-Heterocycles-via"
  },
  {
   "date": "2026-06-15",
@@ -11000,8 +10985,8 @@
   "ab_full": true,
   "score": 10.0,
   "img": null,
-  "search_n": 1,
-  "search_tried": "2026-10-26",
+  "search_n": 2,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {
@@ -11015,8 +11000,8 @@
   "img": "https://pubs.acs.org/cms/10.1021/jacs.6c09073/asset/images/medium/ja6c09073_0001.gif",
   "ab_full": true,
   "score": 13.8,
-  "search_n": 1,
-  "search_tried": "2026-10-26",
+  "search_n": 2,
+  "search_tried": "2026-12-27",
   "search_v": 3
  },
  {

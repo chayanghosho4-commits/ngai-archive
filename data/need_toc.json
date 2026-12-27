@@ -1,5 +1,23 @@
 [
 {
+"doi": "10.1021/jacs.6c18968",
+"j": "J. Am. Chem. Soc.",
+"t": "Asymmetric Synthesis of Stelliferin D, Globostelletins C and D",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.6098938",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Polytetrafluoroethylene for Mechanochemical Halogen‐Atom Transfer: En Route to Thioethers",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.2430368",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Highly Enantioselective Synthesis of Styrene Isosteres Through Late‐Stage Ligand Modification",
+"m": "2026-12"
+},
+{
 "doi": "10.1021/jacs.6c25011",
 "j": "J. Am. Chem. Soc.",
 "t": "Electrochemical Transcarbonylation of Carboxylic Acids for the Synthesis of Chiral Ketones",
@@ -54,12 +72,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1021/jacs.6c18670",
-"j": "J. Am. Chem. Soc.",
-"t": "Consecutive Hydrodefluorination for the Regioselective Synthesis of Partially Fluorinated Arenes",
-"m": "2026-12"
-},
-{
 "doi": "10.1021/jacs.6c21293",
 "j": "J. Am. Chem. Soc.",
 "t": "Electric Field-Driven Synthesis of Dioxetanes via Formal [2 + 2] Cycloaddition of O2 with C═C Bonds for Lipid Characterization",
@@ -84,12 +96,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1002/anie.1910911",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Photoexcited Pd‐Catalyzed Intermolecular Amide‐Heck Coupling of Carbamoyl Chlorides",
-"m": "2026-12"
-},
-{
 "doi": "10.1002/anie-26-24937",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Unified Total Synthesis of Seco‐ and Disecopregnane Steroids 2‐Deoxyamplexicogenin A and Glaucogenin D",
@@ -99,12 +105,6 @@
 "doi": "10.1021/acscatal.6c07435",
 "j": "ACS Catal.",
 "t": "Nickel-Catalyzed Decyanative Aminomethylation of Propargylic Esters Enabled by a Captodative Activation Strategy",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/jacs.6c20920",
-"j": "J. Am. Chem. Soc.",
-"t": "Formal Methylation of Alkenes",
 "m": "2026-12"
 },
 {
@@ -138,12 +138,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1002/anie.7515392",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Fluorinated Biphenyl Radical Cations: A Tunable High‐Potential Redox Platform at the Boundary of Electron Transfer and Ligand‐Forming Oxidation",
-"m": "2026-12"
-},
-{
 "doi": "10.1002/anie.9949687",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Enantioselective Total Synthesis of Dysambiol and Arenarialins B and C, and Structural Revision of Dysambiol and Arenarialin C",
@@ -168,12 +162,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1021/acscatal.6c07144",
-"j": "ACS Catal.",
-"t": "Stepwise Arene C−H Amidation Enabled by an Ambipolar Phenalenyl-Based Photoredox Catalyst",
-"m": "2026-12"
-},
-{
 "doi": "10.1021/acscatal.6c08281",
 "j": "ACS Catal.",
 "t": "N -Nucleophile-Controlled α/β-Selective N -Glycosylation of Glycals via Photoredox/Cobalt Dual Catalysis",
@@ -183,12 +171,6 @@
 "doi": "10.1021/jacs.6c15278",
 "j": "J. Am. Chem. Soc.",
 "t": "A Hybrid Chemoenzymatic Strategy for Site-Defined Synthesis of Glycopeptides Bearing Multiple Distinct O -GalNAc Structures",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/jacs.6c23593",
-"j": "J. Am. Chem. Soc.",
-"t": "Organocatalytic Enantioselective Convergent Synthesis of Dihydrophenalenes via Cycloaddition of Naphthoquinone Methides",
 "m": "2026-12"
 },
 {
@@ -459,12 +441,6 @@
 "doi": "10.1021/acscatal.6c07565",
 "j": "ACS Catal.",
 "t": "Dinuclear Gold-Photocatalyzed Atom-Transfer σ-Bond Metathesis and Sequential Heck-Type Coupling",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/acscatal.6c06312",
-"j": "ACS Catal.",
-"t": "Enzymatic Stereodivergent Construction of 1,4-Nonadjacent Stereocenters via Cofactor Relay",
 "m": "2026-12"
 },
 {
