@@ -1,5 +1,59 @@
 [
 {
+"doi": "10.1021/jacs.6c20979",
+"j": "J. Am. Chem. Soc.",
+"t": "Mechanistic Investigation of a Cu-Catalyzed Cross-Coupling of Alcohols with Diaryliodonium Salts: Correlating Electronic Effects with Ligand Field Inversion",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie-26-27377",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c19893",
+"j": "J. Am. Chem. Soc.",
+"t": "One-Carbon Deletion of Primary Alcohols by Ce/Co-Catalyzed Dehydroxymethylative Olefination",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/jacs.6c20953",
+"j": "J. Am. Chem. Soc.",
+"t": "Recasting Acid Organocatalysts for a Suite of Radical Reactions",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie-26-24099",
+"j": "Angew. Chem. Int. Ed.",
+"t": "β‐Germanium Radical Effect Enables Site‐Selective Photocatalytic C(sp 3 )–H Aminoalkylation of Organogermanes",
+"m": "2026-12"
+},
+{
+"doi": "10.1002/anie.5688962",
+"j": "Angew. Chem. Int. Ed.",
+"t": "Redox‐Triggered Regioselective Remodeling of a Macrocycle Into a Photocatalytically Active Heterocycles‐Based Radical Dication",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c09385",
+"j": "ACS Catal.",
+"t": "Iron-Catalyzed Cine -Reductive Cross-coupling of Alkenyl Tosylates via 1,2-Hydrogen Atom Transfer",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c08171",
+"j": "ACS Catal.",
+"t": "(1,4,7-Triazacyclononane)nickel-Catalyzed C(sp3)–C(sp3) Kumada Cross-Coupling Reactions: Scope and Ligand Development",
+"m": "2026-12"
+},
+{
+"doi": "10.1021/acscatal.6c07250",
+"j": "ACS Catal.",
+"t": "Remote Asymmetric Induction in Rh(II)-Catalyzed C(sp2)−H Amination of Conformationally Flexible Substrates",
+"m": "2026-12"
+},
+{
 "doi": "10.1021/jacs.6c18968",
 "j": "J. Am. Chem. Soc.",
 "t": "Asymmetric Synthesis of Stelliferin D, Globostelletins C and D",
@@ -48,21 +102,9 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1021/acscatal.6c07881",
-"j": "ACS Catal.",
-"t": "Transition-Metal-Catalyzed Hydrodimerization of Alkenes with Alkynes",
-"m": "2026-12"
-},
-{
 "doi": "10.1021/acscatal.6c08531",
 "j": "ACS Catal.",
 "t": "Asymmetric Dearomatization of Anilines via a One-Pot Chiral Phosphoric Acid-Catalyzed Ugi and Himbert Reaction",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/jacs.6c23706",
-"j": "J. Am. Chem. Soc.",
-"t": "Direct Synthesis of Complex-Type N-Glycopeptides Employing a Protist Oligosaccharyltransferase",
 "m": "2026-12"
 },
 {
@@ -90,12 +132,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1002/anie-26-24189",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Acetylene as a C2 Bridge for Modular 1,4‐Dicarbonyl Synthesis",
-"m": "2026-12"
-},
-{
 "doi": "10.1002/anie-26-24937",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Unified Total Synthesis of Seco‐ and Disecopregnane Steroids 2‐Deoxyamplexicogenin A and Glaucogenin D",
@@ -105,12 +141,6 @@
 "doi": "10.1021/acscatal.6c07435",
 "j": "ACS Catal.",
 "t": "Nickel-Catalyzed Decyanative Aminomethylation of Propargylic Esters Enabled by a Captodative Activation Strategy",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/acscatal.6c09130",
-"j": "ACS Catal.",
-"t": "Divergent Formal Two-Carbon Insertion of Alcohols",
 "m": "2026-12"
 },
 {
@@ -153,12 +183,6 @@
 "doi": "10.1002/anie-26-23746",
 "j": "Angew. Chem. Int. Ed.",
 "t": "11‐Step Synthesis of (+)‐Roussoellatide",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/jacs.6c22193",
-"j": "J. Am. Chem. Soc.",
-"t": "Site-Selective Insertion of Amino Acids into Amide Bonds",
 "m": "2026-12"
 },
 {
@@ -216,12 +240,6 @@
 "m": "2026-12"
 },
 {
-"doi": "10.1002/anie.8546960",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Ball‐Milling‐Accelerated Catalytic Amide Coupling Between Carboxylic Acids and Amines",
-"m": "2026-12"
-},
-{
 "doi": "10.1021/jacs.6c20965",
 "j": "J. Am. Chem. Soc.",
 "t": "Skeletal Editing of Acyclic All-Carbon Quaternary Stereocenters via Nickel-Catalyzed Dyotropic Rearrangement",
@@ -231,12 +249,6 @@
 "doi": "10.1021/jacs.6c21012",
 "j": "J. Am. Chem. Soc.",
 "t": "Cage-Confined Enzyme-Mimetic Photocatalysis Enables Reaction-Network Editing for Enantioselective [4 + 2] Photocycloadditions",
-"m": "2026-12"
-},
-{
-"doi": "10.1021/jacs.6c14282",
-"j": "J. Am. Chem. Soc.",
-"t": "Catalyst Enantiomer-Controlled Regioselective Thiocarbonylation of Saccharides by Isothiourea Organocatalysis",
 "m": "2026-12"
 },
 {
@@ -369,12 +381,6 @@
 "doi": "10.1002/anie.1127059",
 "j": "Angew. Chem. Int. Ed.",
 "t": "Nickel‐Catalyzed Asymmetric Suzuki–Miyaura Cross‐Coupling: Access to Enantioenriched Allylic gem ‐Silylboronates",
-"m": "2026-12"
-},
-{
-"doi": "10.1002/anie.6117440",
-"j": "Angew. Chem. Int. Ed.",
-"t": "Mechanochemical Synthesis of Ethylamines From Nitrogen and Ethanol",
 "m": "2026-12"
 },
 {
